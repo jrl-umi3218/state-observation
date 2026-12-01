@@ -16,6 +16,7 @@
               "doc"
             ];
             src = lib.cleanSource ./.;
+            dontWrapQtApps = true; # FIXME: should not have been needed
             nativeBuildInputs = [
               pkgs-final.doxygen
               pkgs-final.graphviz
