@@ -1,3 +1,9 @@
+state-observation (1.8.0-1debian1) unstable; urgency=medium
+
+  * New release: version 1.8.0
+
+ -- Arnaud TANGUY <arn.tanguy@gmail.com>  Tue, 01 Dec 2026 11:27:29 +0100
+
 state-observation (1.7.2-1debian1) unstable; urgency=medium
 
   * New release: version 1.7.2
