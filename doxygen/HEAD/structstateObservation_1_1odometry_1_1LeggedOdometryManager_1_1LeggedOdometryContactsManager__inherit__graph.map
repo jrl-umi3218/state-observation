@@ -1,0 +1,5 @@
+<map id="stateObservation::odometry::LeggedOdometryManager::LeggedOdometryContactsManager" name="stateObservation::odometry::LeggedOdometryManager::LeggedOdometryContactsManager">
+<area shape="rect" id="Node000001" title="&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;—Contacts Manager&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;—" alt="" coords="5,81,261,143"/>
+<area shape="rect" id="Node000002" href="$structstateObservation_1_1measurements_1_1ContactsManager.html" title=" " alt="" coords="65,5,201,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,49,136,81,130,81,130,49"/>
+</map>

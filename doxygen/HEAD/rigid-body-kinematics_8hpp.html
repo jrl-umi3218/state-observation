@@ -111,12 +111,12 @@ $(function(){initNavTree('rigid-body-kinematics_8hpp.html','',''); });
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for rigid-body-kinematics.hpp:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="rigid-body-kinematics_8hpp__incl.svg" width="1639" height="351"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="rigid-body-kinematics_8hpp__incl.svg" width="1739" height="351"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="rigid-body-kinematics_8hpp__dep__incl.svg" width="2350" height="452"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="rigid-body-kinematics_8hpp__dep__incl.svg" width="3304" height="452"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="rigid-body-kinematics_8hpp_source.html">Go to the source code of this file.</a></p>
@@ -176,6 +176,9 @@ void&#160;</td><td class="memItemRight"><b>stateObservation::kine::integrateKine
 <tr class="memitem:a863a3b576b3e9f738e4363df6a626417" id="r_a863a3b576b3e9f738e4363df6a626417"><td class="memItemLeft"><a id="a863a3b576b3e9f738e4363df6a626417" name="a863a3b576b3e9f738e4363df6a626417"></a>
 <a class="el" href="namespacestateObservation.html#a76df2159abbf28e45b50358d0edab068">Matrix3</a>&#160;</td><td class="memItemRight"><b>stateObservation::kine::rotationVectorToRotationMatrix</b> (const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;v)</td></tr>
 <tr class="memdesc:a863a3b576b3e9f738e4363df6a626417"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transforms the rotation vector into rotation matrix. <br /></td></tr>
+<tr class="memitem:a7f6631f02adfdfc90ef4bc3e7ff911d0" id="r_a7f6631f02adfdfc90ef4bc3e7ff911d0"><td class="memItemLeft"><a id="a7f6631f02adfdfc90ef4bc3e7ff911d0" name="a7f6631f02adfdfc90ef4bc3e7ff911d0"></a>
+<a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a>&#160;</td><td class="memItemRight"><b>stateObservation::kine::SO3LeftJacobianTimes</b> (const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;rotVec, const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;v)</td></tr>
+<tr class="memdesc:a7f6631f02adfdfc90ef4bc3e7ff911d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes V(rotVec) * v, where V is the left Jacobian of SO(3): V(r) = I + (1 - cos|r|)/|r|^2 [r]x + (|r| - sin|r|)/|r|^3 [r]x^2. It is used for the integration on SE(3), and remains accurate for small rotations. <br /></td></tr>
 <tr class="memitem:a1f5d46cdaa166617af8af94aa26961ea" id="r_a1f5d46cdaa166617af8af94aa26961ea"><td class="memItemLeft"><a id="a1f5d46cdaa166617af8af94aa26961ea" name="a1f5d46cdaa166617af8af94aa26961ea"></a>
 <a class="el" href="namespacestateObservation.html#a1d5e7448fab378f14e92403b1c2ef5b2">Quaternion</a>&#160;</td><td class="memItemRight"><b>stateObservation::kine::rotationVectorToQuaternion</b> (const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;v)</td></tr>
 <tr class="memdesc:a1f5d46cdaa166617af8af94aa26961ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transforms the rotation vector into quaternion. <br /></td></tr>
@@ -218,6 +221,7 @@ double&#160;</td><td class="memItemRight"><b>stateObservation::kine::scalarCompo
 <tr class="memitem:ab1fa595baef1bf6f4663e205b401b8cc" id="r_ab1fa595baef1bf6f4663e205b401b8cc"><td class="memItemLeft"><a id="ab1fa595baef1bf6f4663e205b401b8cc" name="ab1fa595baef1bf6f4663e205b401b8cc"></a>
 <a class="el" href="namespacestateObservation.html#a76df2159abbf28e45b50358d0edab068">Matrix3</a>&#160;</td><td class="memItemRight"><b>stateObservation::kine::skewSymmetric2</b> (const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;v)</td></tr>
 <tr class="memdesc:ab1fa595baef1bf6f4663e205b401b8cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">transform a 3d vector into a squared skew symmetric 3x3 matrix <br /></td></tr>
+<tr class="memitem:a4368e62aa5c5b95b9b9cf26ebf096995" id="r_a4368e62aa5c5b95b9b9cf26ebf096995"><td class="memItemLeft"><a class="el" href="namespacestateObservation.html#a76df2159abbf28e45b50358d0edab068">Matrix3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4368e62aa5c5b95b9b9cf26ebf096995">stateObservation::kine::v_matrix</a> (const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;rotVec)</td></tr>
 <tr class="memitem:a6c27cf34048bb34167cbcc6853f73750" id="r_a6c27cf34048bb34167cbcc6853f73750"><td class="memItemLeft"><a id="a6c27cf34048bb34167cbcc6853f73750" name="a6c27cf34048bb34167cbcc6853f73750"></a>
 <a class="el" href="namespacestateObservation.html#a9d339a150bf05286eca83bc588349afe">Vector6</a>&#160;</td><td class="memItemRight"><b>stateObservation::kine::homogeneousMatrixToVector6</b> (const <a class="el" href="namespacestateObservation.html#a009f7f7e8b38b3cecc561738ad60eb52">Matrix4</a> &amp;M)</td></tr>
 <tr class="memdesc:a6c27cf34048bb34167cbcc6853f73750"><td class="mdescLeft">&#160;</td><td class="mdescRight">transforms a homogeneous matrix into 6d vector (position theta mu) <br /></td></tr>
@@ -305,7 +309,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00310">310</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00318">318</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 
 </div>
 </div>
@@ -543,6 +547,32 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Transform the roll pitch yaw into rotation matrix ( R = Ry*Rp*Rr) </p>
+
+</div>
+</div>
+<a id="a4368e62aa5c5b95b9b9cf26ebf096995" name="a4368e62aa5c5b95b9b9cf26ebf096995"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4368e62aa5c5b95b9b9cf26ebf096995">&#9670;&#160;</a></span>v_matrix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Matrix3 stateObservation::kine::v_matrix </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rotVec</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>computes the V matrix used for the integration of the local linear velocity into the local position using SE(3) formalism. Allows to take the evolution of the orientation over dt into account. </p>
 
 </div>
 </div>
@@ -1260,7 +1290,7 @@ false when not </dd></dl>
 
 <p>relative tolereance to the square of quaternion norm. </p>
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00352">352</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00360">360</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 
 </div>
 </div>

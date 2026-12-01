@@ -1,9 +1,10 @@
 var classstateObservation_1_1BidimElasticInvPendulum =
 [
+    [ "BidimElasticInvPendulumInput", "classstateObservation_1_1BidimElasticInvPendulum_1_1BidimElasticInvPendulumInput.html", null ],
     [ "BidimElasticInvPendulum", "classstateObservation_1_1BidimElasticInvPendulum.html#ad5c168dc348f72a07d789627d2a40020", null ],
     [ "~BidimElasticInvPendulum", "classstateObservation_1_1BidimElasticInvPendulum.html#afe5d039637848bb4ae9c6b9c4039c72b", null ],
-    [ "stateDynamics", "classstateObservation_1_1BidimElasticInvPendulum.html#aca2141883dc74798df28c538a30ec1f9", null ],
-    [ "measureDynamics", "classstateObservation_1_1BidimElasticInvPendulum.html#a93bd8b67e879259107e63aea509a0184", null ],
+    [ "stateDynamics", "classstateObservation_1_1BidimElasticInvPendulum.html#a1d996ffc027d3f108a28658b5dbba5d1", null ],
+    [ "measureDynamics", "classstateObservation_1_1BidimElasticInvPendulum.html#aed24557a8d7b3409296dc7a24da8662c", null ],
     [ "setProcessNoise", "classstateObservation_1_1BidimElasticInvPendulum.html#ab16091ad379fba5a251f25f40ad8426f", null ],
     [ "resetProcessNoise", "classstateObservation_1_1BidimElasticInvPendulum.html#ab32c0d5aa38ba05ebef475170d98c890", null ],
     [ "getProcessNoise", "classstateObservation_1_1BidimElasticInvPendulum.html#addb7ae7befeb01ff3a64ee9f8bd73abf", null ],

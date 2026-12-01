@@ -1,137 +1,152 @@
 <map id="/build/source/include/state&#45;observation/tools/definitions.hpp" name="/build/source/include/state&#45;observation/tools/definitions.hpp">
-<area shape="rect" id="Node000001" title="Definitions of types and some structures." alt="" coords="1699,5,1875,67"/>
-<area shape="rect" id="Node000002" href="$dynamical-system-functor-base_8hpp_source.html" title=" " alt="" coords="1513,368,1763,447"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1702,76,1652,105,1601,143,1558,188,1540,214,1527,243,1517,282,1519,299,1527,319,1545,345,1569,366,1565,370,1541,348,1522,322,1514,300,1511,281,1522,241,1536,212,1554,185,1598,139,1649,101,1699,72"/>
-<area shape="rect" id="Node000010" href="$kinetics-observer_8hpp.html" title="Unified Kinetics estimator." alt="" coords="2136,630,2377,692"/>
-<area shape="poly" id="edge26_Node000001_Node000010" title=" " alt="" coords="1891,43,1970,53,2050,67,2120,87,2146,99,2165,114,2254,629,2249,630,2161,116,2143,104,2118,92,2049,72,1969,58,1890,48"/>
-<area shape="rect" id="Node000020" href="$flexibility-estimator-base_8hpp.html" title="Definitions of base class for flexibility estimator." alt="" coords="126,115,355,194"/>
-<area shape="poly" id="edge27_Node000001_Node000020" title=" " alt="" coords="1684,43,1396,52,1018,67,645,89,491,103,374,118,356,121,355,116,373,112,491,97,645,84,1017,62,1395,47,1683,38"/>
-<area shape="rect" id="Node000021" href="$noise-base_8hpp.html" title=" " alt="" coords="1120,124,1300,185"/>
-<area shape="poly" id="edge29_Node000001_Node000021" title=" " alt="" coords="1684,59,1378,118,1301,135,1299,129,1377,112,1683,53"/>
-<area shape="rect" id="Node000027" href="$observer-base_8hpp.html" title="Defines the base class of a state observer. The observer is destinated to any dynamical system with a..." alt="" coords="2494,124,2696,185"/>
-<area shape="poly" id="edge50_Node000001_Node000027" title=" " alt="" coords="1891,50,2495,136,2494,141,1891,55"/>
-<area shape="rect" id="Node000036" href="$linear-acceleration_8hpp.html" title="Implements the accelerometer algorithm." alt="" coords="582,368,785,447"/>
-<area shape="poly" id="edge61_Node000001_Node000036" title=" " alt="" coords="1684,43,1565,49,1421,62,1264,84,1109,118,1021,141,954,162,891,193,817,244,784,273,754,306,708,369,704,366,750,303,780,269,814,240,888,188,952,157,1020,136,1108,112,1263,79,1420,57,1565,44,1684,37"/>
-<area shape="rect" id="Node000037" href="$magnetic-field_8hpp.html" title="Implements the magnetic field algorithm." alt="" coords="1536,242,1764,320"/>
-<area shape="poly" id="edge64_Node000001_Node000037" title=" " alt="" coords="1704,78,1682,95,1665,116,1652,147,1646,179,1646,241,1641,241,1641,179,1647,145,1661,114,1679,91,1700,74"/>
-<area shape="rect" id="Node000038" href="$rotation-velocity_8hpp.html" title="The implementation of the algorithm of a rotation velocity sensor." alt="" coords="1118,368,1336,447"/>
-<area shape="poly" id="edge66_Node000001_Node000038" title=" " alt="" coords="1685,60,1615,83,1580,99,1547,117,1514,142,1489,166,1452,214,1418,266,1394,293,1364,322,1297,370,1294,366,1360,318,1390,290,1413,263,1448,211,1485,162,1511,138,1544,113,1578,94,1613,78,1683,55"/>
-<area shape="rect" id="Node000039" href="$logger_8hpp_source.html" title=" " alt="" coords="1975,124,2151,185"/>
-<area shape="poly" id="edge69_Node000001_Node000039" title=" " alt="" coords="1874,71,1992,120,1990,125,1872,76"/>
-<area shape="rect" id="Node000040" href="$miscellaneous-algorithms_8hpp.html" title="Gathers many kinds of algorithms." alt="" coords="2951,377,3173,438"/>
-<area shape="poly" id="edge70_Node000001_Node000040" title=" " alt="" coords="1891,36,2086,41,2324,53,2441,63,2549,76,2641,92,2709,113,2763,138,2815,170,2864,205,2909,243,2986,316,3039,375,3035,378,2982,320,2906,247,2861,210,2812,174,2761,143,2708,117,2639,97,2548,81,2441,68,2323,58,2086,46,1891,41"/>
-<area shape="rect" id="Node000041" href="$rigid-body-kinematics_8hpp.html" title="Implements integrators for the kinematics, in terms or rotations and translations." alt="" coords="1838,504,2035,565"/>
-<area shape="poly" id="edge88_Node000001_Node000041" title=" " alt="" coords="1876,74,1897,92,1915,114,1939,164,1954,218,1962,274,1965,329,1958,430,1946,503,1941,503,1953,429,1959,329,1957,275,1949,219,1934,166,1910,116,1894,95,1873,78"/>
-<area shape="rect" id="Node000042" href="$probability-law-simulation_8hpp.html" title=" " alt="" coords="1674,124,1900,185"/>
-<area shape="poly" id="edge86_Node000001_Node000042" title=" " alt="" coords="1790,83,1790,123,1784,123,1784,83"/>
-<area shape="rect" id="Node000043" href="$state-vector-arithmetics_8hpp_source.html" title=" " alt="" coords="2211,250,2422,312"/>
-<area shape="poly" id="edge89_Node000001_Node000043" title=" " alt="" coords="1891,45,1979,55,2071,70,2152,89,2184,100,2209,113,2243,143,2271,179,2293,216,2308,249,2303,251,2288,219,2267,182,2239,146,2206,117,2182,105,2151,94,2070,76,1978,61,1890,50"/>
-<area shape="rect" id="Node000003" href="$bidim-elastic-inv-pendulum-dyn-sys_8hpp_source.html" title=" " alt="" coords="1145,495,1357,574"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1504,455,1358,501,1357,496,1502,450"/>
-<area shape="rect" id="Node000004" href="$dynamical-system-simulator_8hpp.html" title="Provides an interface to simulate the dynamics provided by a dynamics functor." alt="" coords="1552,630,1846,692"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="1660,461,1670,494,1686,567,1697,629,1692,630,1681,568,1665,496,1655,463"/>
-<area shape="rect" id="Node000007" href="$imu-dynamical-system_8hpp.html" title="The file describes the dynamical system defined by an inertial measurement unit (IMU) fixed on a rigi..." alt="" coords="969,630,1226,692"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="1615,462,1575,523,1548,552,1517,576,1479,596,1445,607,1414,613,1383,615,1319,615,1282,617,1240,624,1207,632,1205,627,1239,619,1281,612,1319,609,1383,609,1413,608,1444,602,1477,591,1514,571,1544,548,1571,519,1611,459"/>
-<area shape="rect" id="Node000008" href="$imu-magnetometer-dynamical-system_8hpp.html" title="The file describes the dynamical system defined by an inertial measurement unit (IMU) fixed on a rigi..." alt="" coords="1251,622,1529,700"/>
-<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="1647,463,1643,520,1634,549,1619,575,1604,588,1582,601,1526,624,1524,619,1580,596,1601,584,1614,572,1629,547,1637,519,1641,462"/>
-<area shape="rect" id="Node000009" href="$imu-mltpctive-dynamical-system_8hpp_source.html" title=" " alt="" coords="1870,622,2113,700"/>
-<area shape="poly" id="edge9_Node000002_Node000009" title=" " alt="" coords="1674,458,1723,517,1752,546,1783,571,1826,597,1872,619,1869,624,1823,602,1780,576,1748,550,1719,520,1670,461"/>
-<area shape="poly" id="edge11_Node000002_Node000010" title=" " alt="" coords="1779,411,1845,420,1915,436,1984,459,2049,493,2069,512,2080,531,2089,551,2106,572,2147,602,2191,627,2188,632,2144,607,2103,576,2085,554,2075,534,2065,515,2046,497,1982,464,1914,441,1844,425,1778,416"/>
-<area shape="rect" id="Node000011" href="$imu-elastic-local-frame-dynamical-system_8hpp_source.html" title=" " alt="" coords="726,622,945,700"/>
-<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="1563,458,1517,497,1502,518,1495,539,1485,558,1466,576,1420,594,1361,605,1291,611,1217,614,1070,616,1008,618,958,624,946,627,945,622,957,619,1007,613,1070,610,1216,609,1291,606,1360,600,1419,589,1463,571,1481,555,1490,536,1498,516,1513,493,1559,454"/>
-<area shape="rect" id="Node000014" href="$imu-fixed-contact-dynamical-system_8hpp.html" title="Definitions of the dynamical system of a robot flexibility with an IMU sensor." alt="" coords="5,622,220,700"/>
-<area shape="poly" id="edge15_Node000002_Node000014" title=" " alt="" coords="1499,448,1455,469,1416,497,1401,517,1396,537,1389,558,1371,576,1341,587,1295,597,1164,609,995,615,807,617,447,617,312,619,232,624,221,626,220,621,231,619,311,613,446,611,807,612,995,609,1164,603,1295,591,1340,582,1368,571,1385,555,1391,536,1397,514,1412,493,1452,465,1497,443"/>
-<area shape="rect" id="Node000017" href="$stable-imu-fixed-contact-dynamical-system_8hpp_source.html" title=" " alt="" coords="244,622,472,700"/>
-<area shape="poly" id="edge18_Node000002_Node000017" title=" " alt="" coords="1525,457,1494,475,1466,497,1451,517,1444,538,1435,558,1415,576,1390,585,1353,593,1245,603,1107,610,954,613,660,617,550,619,485,624,473,627,472,621,484,619,550,614,660,611,954,608,1107,604,1245,598,1352,587,1389,580,1412,571,1430,555,1439,536,1446,515,1463,493,1491,471,1523,452"/>
-<area shape="rect" id="Node000018" href="$extended-kalman-filter_8hpp_source.html" title=" " alt="" coords="2313,504,2514,565"/>
-<area shape="poly" id="edge19_Node000002_Node000018" title=" " alt="" coords="1779,429,2313,514,2312,519,1778,434"/>
-<area shape="rect" id="Node000005" href="$imu-attitude-trajectory-reconstruction_8hpp.html" title="Gives an implementation of attitude estimation for IMU reconstruction with or without given input...." alt="" coords="1624,748,1833,827"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1712,707,1722,747,1717,748,1707,708"/>
-<area shape="rect" id="Node000006" href="$imu-multiplicative-attitude-reconstruction_8hpp_source.html" title=" " alt="" coords="2123,748,2331,827"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="1840,693,1858,698,2123,760,2122,765,1857,703,1839,699"/>
-<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="1221,693,1240,698,1444,738,1624,768,1623,773,1443,743,1239,703,1220,699"/>
-<area shape="poly" id="edge10_Node000009_Node000006" title=" " alt="" coords="2079,706,2155,745,2153,750,2077,710"/>
-<area shape="rect" id="Node000012" href="$model-base-ekf-flex-estimator-imu_8hpp.html" title="Declares the class of the estimation of the flexibility using an extended Kalman filter and a fixed c..." alt="" coords="614,748,819,827"/>
-<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="790,714,755,750,751,746,786,710"/>
-<area shape="rect" id="Node000013" href="$offline-model-base-flex-estimation_8hpp_source.html" title=" " alt="" coords="612,875,821,954"/>
-<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="719,843,719,874,714,874,714,843"/>
-<area shape="rect" id="Node000015" href="$fixed-contact-ekf-flex-estimator-imu_8hpp.html" title="Declares the class of the estimation of the flexibility using an extended Kalman filter and a fixed c..." alt="" coords="253,748,463,827"/>
-<area shape="poly" id="edge16_Node000014_Node000015" title=" " alt="" coords="203,705,283,745,280,750,201,710"/>
-<area shape="rect" id="Node000016" href="$offline-ekf-flexibility-estimation_8hpp.html" title="Gives an implementation of flexibility estimation for IMU reconstruction with or without given input ..." alt="" coords="254,875,462,954"/>
-<area shape="poly" id="edge17_Node000015_Node000016" title=" " alt="" coords="360,843,360,874,355,874,355,843"/>
-<area shape="poly" id="edge21_Node000018_Node000005" title=" " alt="" coords="2423,580,2424,611,2420,643,2409,675,2390,702,2367,711,2319,720,2172,741,1834,779,1833,773,2171,736,2318,715,2366,706,2387,698,2405,673,2415,642,2418,610,2418,580"/>
-<area shape="poly" id="edge22_Node000018_Node000006" title=" " alt="" coords="2436,579,2445,608,2449,640,2447,672,2435,702,2414,726,2389,745,2361,759,2333,770,2331,765,2359,754,2386,740,2411,722,2430,699,2442,671,2444,640,2439,609,2431,581"/>
-<area shape="poly" id="edge20_Node000018_Node000010" title=" " alt="" coords="2366,577,2296,632,2293,628,2363,573"/>
-<area shape="rect" id="Node000019" href="$ekf-flexibility-estimator-base_8hpp.html" title="Declare the class of the flexibility estimation using the extended Kalman Filter." alt="" coords="496,622,702,700"/>
-<area shape="poly" id="edge23_Node000018_Node000019" title=" " alt="" coords="2298,552,2047,576,1917,582,1755,585,1379,588,1004,598,843,608,714,624,702,627,701,621,713,619,843,603,1004,592,1379,583,1755,580,1917,577,2047,571,2298,547"/>
-<area shape="poly" id="edge25_Node000019_Node000012" title=" " alt="" coords="648,710,682,746,678,750,644,714"/>
-<area shape="poly" id="edge24_Node000019_Node000015" title=" " alt="" coords="512,710,434,750,432,745,509,705"/>
-<area shape="poly" id="edge28_Node000020_Node000019" title=" " alt="" coords="275,205,384,371,528,572,567,619,563,623,524,575,380,374,271,208"/>
-<area shape="poly" id="edge30_Node000021_Node000003" title=" " alt="" coords="1144,196,1121,218,1104,243,1095,264,1090,283,1093,300,1104,319,1131,341,1161,349,1192,348,1225,342,1258,335,1290,334,1322,343,1351,367,1362,387,1365,406,1360,426,1351,448,1334,475,1312,497,1308,493,1330,471,1346,446,1355,424,1360,406,1357,388,1346,370,1319,347,1290,339,1258,341,1226,347,1193,353,1160,355,1129,346,1100,322,1088,302,1085,283,1090,263,1099,240,1117,214,1140,193"/>
-<area shape="poly" id="edge31_Node000021_Node000007" title=" " alt="" coords="1279,193,1302,214,1320,240,1330,263,1334,282,1332,302,1320,322,1296,344,1271,354,1246,357,1219,355,1165,351,1137,356,1109,370,1091,389,1083,408,1075,429,1057,449,1033,462,1009,468,964,468,944,467,924,470,906,479,888,497,877,516,873,534,877,552,888,572,903,586,928,601,995,627,993,632,926,606,900,591,884,575,872,554,868,534,872,514,884,493,903,475,923,465,943,462,965,462,1008,463,1031,457,1054,445,1070,426,1078,406,1087,386,1106,366,1136,351,1165,346,1220,349,1246,351,1270,349,1293,339,1316,319,1327,300,1329,283,1325,264,1315,243,1298,218,1276,196"/>
-<area shape="poly" id="edge32_Node000021_Node000008" title=" " alt="" coords="1292,192,1321,213,1345,240,1372,287,1391,338,1403,392,1409,446,1408,545,1400,622,1394,621,1403,545,1403,446,1397,393,1386,340,1367,289,1341,243,1317,217,1289,196"/>
-<area shape="poly" id="edge33_Node000021_Node000009" title=" " alt="" coords="1315,162,1448,176,1592,194,1712,216,1754,227,1777,240,1794,260,1807,280,1818,321,1817,361,1810,402,1802,443,1799,485,1806,528,1814,550,1828,572,1853,598,1883,619,1880,623,1849,602,1824,575,1810,552,1800,530,1793,486,1797,443,1805,401,1812,361,1813,321,1802,282,1790,263,1774,244,1752,232,1711,221,1591,199,1447,181,1315,168"/>
-<area shape="poly" id="edge34_Node000021_Node000010" title=" " alt="" coords="1315,161,1444,172,1588,189,1721,211,1774,225,1815,239,1866,266,1908,292,1942,319,1971,347,2027,411,2097,493,2127,533,2157,572,2219,628,2215,632,2153,575,2123,536,2093,497,2023,415,1967,350,1938,323,1905,296,1864,270,1813,244,1773,230,1720,217,1587,194,1443,177,1315,166"/>
-<area shape="poly" id="edge35_Node000021_Node000011" title=" " alt="" coords="1106,173,966,201,890,221,816,244,738,267,674,284,646,296,621,312,596,336,572,370,558,398,550,425,549,451,553,475,563,499,577,523,618,572,657,591,727,619,725,624,655,596,615,576,573,526,558,502,548,477,543,451,545,424,553,396,568,367,592,333,617,308,644,291,672,279,736,262,814,239,889,215,965,196,1105,168"/>
-<area shape="poly" id="edge36_Node000021_Node000014" title=" " alt="" coords="1105,164,964,175,804,191,656,214,597,228,552,244,483,283,417,329,355,381,299,436,205,541,141,623,137,620,201,537,295,432,352,377,414,325,480,278,550,239,595,223,655,209,803,186,963,169,1104,159"/>
-<area shape="poly" id="edge37_Node000021_Node000017" title=" " alt="" coords="1104,162,973,169,826,184,756,195,694,208,642,225,605,244,578,270,565,298,556,330,543,369,522,428,510,476,495,522,464,575,442,601,416,623,413,619,438,597,460,572,490,520,505,474,517,426,538,367,551,329,560,296,573,267,602,240,640,220,692,203,755,190,826,179,973,164,1104,156"/>
-<area shape="rect" id="Node000022" href="$gaussian-white-noise_8hpp.html" title="Defines the class that implements a gaussian white noise." alt="" coords="1114,250,1306,312"/>
-<area shape="poly" id="edge38_Node000021_Node000022" title=" " alt="" coords="1212,201,1212,250,1207,250,1207,201"/>
-<area shape="rect" id="Node000023" href="$sensor-base_8hpp.html" title="Implements the base class of all sensors." alt="" coords="827,250,1033,312"/>
-<area shape="poly" id="edge39_Node000021_Node000023" title=" " alt="" coords="1129,194,999,252,996,247,1127,189"/>
-<area shape="rect" id="Node000024" href="$algebraic-sensor_8hpp.html" title="Gives a base class for algebraic sensors." alt="" coords="809,377,1043,438"/>
-<area shape="poly" id="edge40_Node000023_Node000024" title=" " alt="" coords="931,327,929,377,924,377,926,327"/>
-<area shape="rect" id="Node000025" href="$accelerometer-gyrometer-magnetometer_8hpp.html" title="Implements the accelerometer&#45;gyrometer&#45;magnetometer inertial measurement unit." alt="" coords="898,495,1122,574"/>
-<area shape="poly" id="edge41_Node000024_Node000025" title=" " alt="" coords="957,450,986,493,981,496,952,453"/>
-<area shape="rect" id="Node000026" href="$accelerometer-gyrometer_8hpp.html" title="Implements the accelerometer&#45;gyrometer inertial measuremen." alt="" coords="629,495,823,574"/>
-<area shape="poly" id="edge43_Node000024_Node000026" title=" " alt="" coords="866,449,790,497,787,492,863,445"/>
-<area shape="poly" id="edge42_Node000025_Node000008" title=" " alt="" coords="1137,574,1272,618,1271,624,1136,579"/>
-<area shape="poly" id="edge44_Node000026_Node000007" title=" " alt="" coords="839,570,1009,627,1007,632,837,576"/>
-<area shape="poly" id="edge45_Node000026_Node000009" title=" " alt="" coords="838,562,886,571,1033,588,1158,594,1269,594,1372,591,1476,589,1586,590,1711,599,1858,619,1869,621,1869,626,1857,624,1711,605,1586,596,1476,594,1372,597,1269,600,1158,600,1033,593,885,576,838,568"/>
-<area shape="poly" id="edge46_Node000026_Node000010" title=" " alt="" coords="838,563,886,571,1074,591,1233,598,1374,596,1506,590,1637,585,1778,585,1938,595,2125,619,2163,627,2162,632,2124,624,1937,600,1778,590,1638,590,1506,596,1374,601,1233,603,1073,596,885,576,838,568"/>
-<area shape="poly" id="edge47_Node000026_Node000011" title=" " alt="" coords="772,584,803,619,799,623,768,587"/>
-<area shape="poly" id="edge48_Node000026_Node000014" title=" " alt="" coords="614,553,433,582,232,624,221,627,220,622,231,619,432,577,613,548"/>
-<area shape="poly" id="edge49_Node000026_Node000017" title=" " alt="" coords="615,576,473,624,471,619,613,571"/>
-<area shape="rect" id="Node000028" href="$zero-delay-observer_8hpp.html" title="Defines the base class of online zero delay observers. Zero delay observers are the classical state o..." alt="" coords="2525,250,2726,312"/>
-<area shape="poly" id="edge51_Node000027_Node000028" title=" " alt="" coords="2609,200,2621,249,2616,251,2604,201"/>
-<area shape="rect" id="Node000029" href="$kalman-filter-base_8hpp.html" title="Defines the base class of a Kalman filter." alt="" coords="2325,377,2526,438"/>
-<area shape="poly" id="edge52_Node000028_Node000029" title=" " alt="" coords="2566,323,2476,379,2473,374,2563,318"/>
-<area shape="rect" id="Node000034" href="$tilt-estimator-humanoid_8hpp_source.html" title=" " alt="" coords="2764,504,2973,565"/>
-<area shape="poly" id="edge58_Node000028_Node000034" title=" " alt="" coords="2741,316,2779,338,2812,367,2835,399,2851,436,2868,503,2862,504,2846,438,2830,402,2808,370,2776,343,2739,321"/>
-<area shape="rect" id="Node000035" href="$tilt-estimator_8hpp.html" title="Version of the Tilt Estimator that implements all the necessary functions to perform the estimation f..." alt="" coords="2596,377,2797,438"/>
-<area shape="poly" id="edge59_Node000028_Node000035" title=" " alt="" coords="2653,324,2682,375,2677,378,2648,327"/>
-<area shape="poly" id="edge53_Node000029_Node000018" title=" " alt="" coords="2424,454,2419,504,2414,503,2419,454"/>
-<area shape="rect" id="Node000030" href="$linear-kalman-filter_8hpp.html" title="Defines the class of a Linear Kalman filter." alt="" coords="2538,504,2740,565"/>
-<area shape="poly" id="edge54_Node000029_Node000030" title=" " alt="" coords="2492,444,2589,501,2586,505,2489,449"/>
-<area shape="rect" id="Node000031" href="$lipm-dcm-estimator_8hpp.html" title=" " alt="" coords="2733,630,2990,692"/>
-<area shape="poly" id="edge55_Node000030_Node000031" title=" " alt="" coords="2707,571,2809,627,2807,632,2705,575"/>
-<area shape="rect" id="Node000032" href="$unidim-lipm-dcm-estimator_8hpp.html" title=" " alt="" coords="3014,622,3227,700"/>
-<area shape="poly" id="edge56_Node000030_Node000032" title=" " alt="" coords="2740,567,2753,571,2823,587,2878,595,2934,604,3004,619,3015,622,3013,627,3003,624,2933,609,2877,601,2822,592,2752,576,2738,573"/>
-<area shape="rect" id="Node000033" href="$zmp-tracking-gain-estimator_8hpp_source.html" title=" " alt="" coords="2502,622,2710,700"/>
-<area shape="poly" id="edge57_Node000030_Node000033" title=" " alt="" coords="2630,581,2619,622,2614,620,2625,579"/>
-<area shape="poly" id="edge60_Node000035_Node000034" title=" " alt="" coords="2752,446,2829,501,2826,505,2749,450"/>
-<area shape="poly" id="edge62_Node000036_Node000025" title=" " alt="" coords="800,450,909,492,907,497,798,455"/>
-<area shape="poly" id="edge63_Node000036_Node000026" title=" " alt="" coords="704,461,715,494,710,495,699,463"/>
-<area shape="poly" id="edge65_Node000037_Node000025" title=" " alt="" coords="1570,331,1438,404,1350,449,1290,468,1242,477,1194,484,1133,498,1123,500,1121,495,1132,492,1193,479,1241,472,1289,463,1347,445,1435,399,1567,326"/>
-<area shape="poly" id="edge67_Node000038_Node000025" title=" " alt="" coords="1148,457,1079,497,1076,492,1145,453"/>
-<area shape="poly" id="edge68_Node000038_Node000026" title=" " alt="" coords="1104,442,824,511,823,506,1103,437"/>
-<area shape="poly" id="edge74_Node000040_Node000005" title=" " alt="" coords="3118,446,3180,500,3210,532,3236,566,3256,601,3265,636,3261,670,3253,687,3241,702,3221,711,3181,718,3054,729,2682,742,2111,751,1833,777,1833,772,2111,746,2682,737,3053,724,3180,713,3219,706,3238,698,3249,684,3256,669,3259,637,3251,603,3232,569,3206,535,3176,504,3114,450"/>
-<area shape="poly" id="edge75_Node000040_Node000006" title=" " alt="" coords="3189,428,3243,453,3266,471,3285,493,3316,548,3325,575,3328,601,3327,626,3319,652,3305,677,3285,702,3266,715,3235,726,3144,745,3021,760,2879,771,2579,784,2332,788,2332,783,2579,778,2879,765,3021,754,3143,740,3234,721,3264,710,3281,698,3301,674,3314,650,3321,625,3323,601,3320,576,3311,550,3281,497,3262,475,3240,457,3187,432"/>
-<area shape="poly" id="edge71_Node000040_Node000031" title=" " alt="" coords="3066,454,3059,515,3048,546,3032,575,2998,608,2958,632,2955,627,2995,604,3028,572,3043,544,3053,514,3061,453"/>
-<area shape="poly" id="edge72_Node000040_Node000032" title=" " alt="" coords="3075,453,3114,621,3109,622,3070,454"/>
-<area shape="poly" id="edge73_Node000040_Node000033" title=" " alt="" coords="3046,454,3014,529,2988,575,2953,598,2922,610,2892,616,2862,617,2799,615,2763,617,2722,624,2711,627,2709,622,2721,619,2762,612,2799,609,2862,611,2891,611,2920,605,2951,593,2984,572,3009,526,3041,452"/>
-<area shape="poly" id="edge76_Node000040_Node000041" title=" " alt="" coords="2936,432,2810,450,2556,476,2302,498,2036,525,2035,520,2302,492,2556,470,2810,444,2935,427"/>
-<area shape="poly" id="edge77_Node000041_Node000007" title=" " alt="" coords="1823,552,1240,624,1204,632,1203,627,1239,619,1823,547"/>
-<area shape="poly" id="edge78_Node000041_Node000008" title=" " alt="" coords="1823,562,1541,624,1530,627,1529,622,1540,619,1822,557"/>
-<area shape="poly" id="edge79_Node000041_Node000009" title=" " alt="" coords="1958,579,1977,620,1972,622,1953,581"/>
-<area shape="poly" id="edge80_Node000041_Node000010" title=" " alt="" coords="2029,569,2180,627,2178,632,2027,574"/>
-<area shape="poly" id="edge83_Node000041_Node000011" title=" " alt="" coords="1823,549,1515,576,1358,586,1235,591,1113,600,958,624,946,627,945,622,957,619,1113,594,1235,585,1358,581,1515,571,1823,543"/>
-<area shape="poly" id="edge84_Node000041_Node000014" title=" " alt="" coords="1823,548,1414,576,1155,584,821,589,488,600,346,610,232,624,221,626,220,621,231,619,345,604,488,594,821,583,1155,578,1414,571,1822,542"/>
-<area shape="poly" id="edge85_Node000041_Node000017" title=" " alt="" coords="1823,548,1465,576,1315,583,1188,585,972,583,869,584,758,590,632,602,485,624,473,627,472,621,484,619,632,597,758,584,869,579,972,578,1188,580,1315,578,1464,571,1823,543"/>
-<area shape="poly" id="edge81_Node000041_Node000031" title=" " alt="" coords="2050,545,2722,619,2758,627,2757,632,2721,624,2050,550"/>
-<area shape="poly" id="edge82_Node000041_Node000033" title=" " alt="" coords="2051,554,2502,638,2501,643,2050,559"/>
-<area shape="poly" id="edge87_Node000042_Node000041" title=" " alt="" coords="1807,198,1927,502,1922,504,1802,200"/>
-<area shape="poly" id="edge90_Node000043_Node000009" title=" " alt="" coords="2283,325,2026,623,2022,620,2279,322"/>
-<area shape="poly" id="edge91_Node000043_Node000010" title=" " alt="" coords="2312,327,2264,630,2259,629,2307,326"/>
-<area shape="poly" id="edge92_Node000043_Node000029" title=" " alt="" coords="2355,322,2402,375,2398,378,2351,326"/>
+<area shape="rect" id="Node000001" title="Definitions of types and some structures." alt="" coords="2104,5,2280,67"/>
+<area shape="rect" id="Node000002" href="$bidim-elastic-inv-pendulum-dyn-sys_8hpp_source.html" title=" " alt="" coords="467,495,680,574"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2089,41,1918,47,1696,59,1447,82,1321,98,1198,118,1068,137,967,154,919,166,871,184,818,209,757,244,724,269,694,299,668,332,646,367,610,437,588,495,583,493,605,435,641,365,664,329,690,295,721,265,755,239,815,204,869,179,918,161,966,149,1068,132,1197,112,1320,93,1446,76,1695,54,1918,41,2089,36"/>
+<area shape="rect" id="Node000003" href="$dynamical-system-functor-base_8hpp_source.html" title=" " alt="" coords="958,368,1208,447"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="2089,44,1880,54,1632,70,1413,91,1336,104,1292,117,1256,142,1223,172,1194,205,1168,240,1127,310,1100,369,1095,367,1122,308,1164,237,1190,202,1220,168,1253,138,1290,113,1335,99,1412,86,1632,65,1880,49,2088,39"/>
+<area shape="rect" id="Node000010" href="$kinetics-observer_8hpp.html" title="Unified Kinetics estimator." alt="" coords="552,630,792,692"/>
+<area shape="poly" id="edge27_Node000001_Node000010" title=" " alt="" coords="2088,42,1811,48,1450,62,1096,84,950,99,839,118,766,129,694,134,625,137,563,142,509,155,487,165,468,179,453,197,442,219,434,246,432,280,432,409,427,497,434,533,457,572,474,586,500,600,569,627,567,632,498,605,471,591,453,575,429,535,422,498,427,409,427,280,429,246,437,217,448,194,465,175,484,161,508,150,562,137,625,132,694,129,766,124,838,112,949,94,1095,79,1450,56,1811,43,2088,36"/>
+<area shape="rect" id="Node000020" href="$flexibility-estimator-base_8hpp.html" title="Definitions of base class for flexibility estimator." alt="" coords="120,242,349,320"/>
+<area shape="poly" id="edge28_Node000001_Node000020" title=" " alt="" coords="2088,40,1697,44,1174,55,915,65,688,78,513,96,452,106,412,117,367,143,326,175,292,210,264,243,260,239,288,207,323,171,364,138,410,113,450,101,512,90,688,73,915,60,1173,50,1697,39,2088,35"/>
+<area shape="rect" id="Node000021" href="$noise-base_8hpp.html" title=" " alt="" coords="1302,124,1482,185"/>
+<area shape="poly" id="edge30_Node000001_Node000021" title=" " alt="" coords="2089,55,1483,143,1482,137,2088,50"/>
+<area shape="rect" id="Node000027" href="$observer-base_8hpp.html" title="Defines the base class of a state observer. The observer is destinated to any dynamical system with a..." alt="" coords="2881,124,3082,185"/>
+<area shape="poly" id="edge51_Node000001_Node000027" title=" " alt="" coords="2296,40,2414,48,2558,62,2715,83,2870,112,2900,120,2899,126,2869,118,2714,88,2557,68,2413,54,2295,45"/>
+<area shape="rect" id="Node000039" href="$linear-acceleration_8hpp.html" title="Implements the accelerometer algorithm." alt="" coords="1909,368,2112,447"/>
+<area shape="poly" id="edge66_Node000001_Node000039" title=" " alt="" coords="2096,77,2072,95,2053,117,2036,147,2023,179,2009,248,2006,314,2008,368,2003,368,2000,314,2003,248,2018,178,2031,144,2049,113,2069,91,2093,73"/>
+<area shape="rect" id="Node000040" href="$magnetic-field_8hpp.html" title="Implements the magnetic field algorithm." alt="" coords="2078,115,2306,194"/>
+<area shape="poly" id="edge69_Node000001_Node000040" title=" " alt="" coords="2195,82,2195,115,2189,115,2189,82"/>
+<area shape="rect" id="Node000041" href="$rotation-velocity_8hpp.html" title="The implementation of the algorithm of a rotation velocity sensor." alt="" coords="2137,368,2354,447"/>
+<area shape="poly" id="edge71_Node000001_Node000041" title=" " alt="" coords="2105,78,2085,95,2069,116,2060,136,2058,153,2069,193,2094,244,2128,291,2165,332,2200,366,2196,370,2161,336,2124,295,2090,247,2064,195,2053,154,2055,135,2064,114,2081,92,2102,74"/>
+<area shape="rect" id="Node000042" href="$logger_8hpp_source.html" title=" " alt="" coords="2380,124,2556,185"/>
+<area shape="poly" id="edge74_Node000001_Node000042" title=" " alt="" coords="2279,71,2397,120,2395,125,2276,76"/>
+<area shape="rect" id="Node000043" href="$miscellaneous-algorithms_8hpp.html" title="Gathers many kinds of algorithms." alt="" coords="3653,377,3875,438"/>
+<area shape="poly" id="edge75_Node000001_Node000043" title=" " alt="" coords="2296,40,2716,66,2936,86,3026,99,3095,112,3187,139,3278,171,3453,243,3604,316,3713,374,3710,379,3601,321,3451,248,3276,176,3185,144,3094,118,3026,104,2935,92,2716,71,2295,45"/>
+<area shape="rect" id="Node000044" href="$rigid-body-kinematics_8hpp.html" title="Implements integrators for the kinematics, in terms or rotations and translations." alt="" coords="2531,504,2728,565"/>
+<area shape="poly" id="edge98_Node000001_Node000044" title=" " alt="" coords="2296,43,2375,53,2455,67,2525,87,2551,99,2570,113,2588,143,2602,187,2613,239,2621,298,2629,414,2632,503,2627,503,2624,415,2615,298,2608,240,2597,188,2583,145,2566,117,2548,104,2523,92,2454,72,2374,58,2295,48"/>
+<area shape="rect" id="Node000046" href="$legged-odometry-manager_8hpp_source.html" title=" " alt="" coords="4080,622,4285,700"/>
+<area shape="poly" id="edge95_Node000001_Node000046" title=" " alt="" coords="2296,37,2753,52,3056,67,3368,90,3661,121,3792,140,3907,162,4003,186,4076,213,4103,228,4123,244,4136,261,4140,279,4140,409,4143,467,4152,525,4174,621,4169,622,4147,526,4138,468,4135,409,4135,280,4131,264,4119,248,4100,233,4074,218,4001,191,3906,167,3791,145,3660,126,3367,95,3055,73,2753,57,2296,42"/>
+<area shape="rect" id="Node000047" href="$probability-law-simulation_8hpp.html" title=" " alt="" coords="2631,124,2857,185"/>
+<area shape="poly" id="edge96_Node000001_Node000047" title=" " alt="" coords="2296,51,2446,78,2613,112,2644,120,2642,125,2611,118,2445,83,2295,56"/>
+<area shape="rect" id="Node000048" href="$state-vector-arithmetics_8hpp_source.html" title=" " alt="" coords="2346,250,2556,312"/>
+<area shape="poly" id="edge99_Node000001_Node000048" title=" " alt="" coords="2267,73,2319,113,2336,133,2346,152,2356,170,2370,192,2421,248,2417,251,2366,195,2351,173,2342,154,2332,137,2315,117,2264,77"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="943,440,699,498,681,503,679,498,698,492,942,435"/>
+<area shape="rect" id="Node000004" href="$dynamical-system-simulator_8hpp.html" title="Provides an interface to simulate the dynamics provided by a dynamics functor." alt="" coords="235,630,528,692"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="943,441,866,465,791,497,762,517,743,536,723,556,693,576,620,600,500,632,498,627,618,595,691,571,719,552,739,533,759,513,788,493,864,460,942,435"/>
+<area shape="rect" id="Node000007" href="$imu-dynamical-system_8hpp.html" title="The file describes the dynamical system defined by an inertial measurement unit (IMU) fixed on a rigi..." alt="" coords="1651,630,1909,692"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="1200,451,1293,493,1331,514,1359,534,1387,553,1426,571,1485,590,1532,600,1580,607,1641,619,1671,627,1670,632,1639,624,1579,612,1531,605,1483,596,1424,576,1385,557,1356,539,1328,519,1291,497,1197,456"/>
+<area shape="rect" id="Node000008" href="$imu-magnetometer-dynamical-system_8hpp.html" title="The file describes the dynamical system defined by an inertial measurement unit (IMU) fixed on a rigi..." alt="" coords="2201,622,2479,700"/>
+<area shape="poly" id="edge9_Node000003_Node000008" title=" " alt="" coords="1223,422,1518,459,1646,478,1718,492,1759,511,1787,532,1815,553,1854,571,1903,586,1945,595,2019,603,2094,606,2188,619,2201,622,2200,627,2188,624,2093,612,2018,608,1944,600,1902,591,1852,576,1812,557,1784,536,1756,516,1716,498,1645,483,1517,464,1223,428"/>
+<area shape="rect" id="Node000009" href="$imu-mltpctive-dynamical-system_8hpp_source.html" title=" " alt="" coords="1933,622,2176,700"/>
+<area shape="poly" id="edge10_Node000003_Node000009" title=" " alt="" coords="1224,424,1477,460,1584,478,1645,493,1678,511,1700,531,1722,551,1753,571,1798,590,1835,600,1922,619,1933,622,1932,627,1921,624,1834,605,1797,595,1751,576,1719,556,1697,535,1675,515,1643,497,1583,483,1477,465,1223,430"/>
+<area shape="poly" id="edge12_Node000003_Node000010" title=" " alt="" coords="992,457,919,497,807,568,715,632,712,627,804,564,916,493,989,452"/>
+<area shape="rect" id="Node000011" href="$imu-elastic-local-frame-dynamical-system_8hpp_source.html" title=" " alt="" coords="1156,622,1375,700"/>
+<area shape="poly" id="edge13_Node000003_Node000011" title=" " alt="" coords="1140,456,1174,493,1217,559,1250,620,1245,622,1213,561,1170,497,1136,459"/>
+<area shape="rect" id="Node000014" href="$imu-fixed-contact-dynamical-system_8hpp.html" title="Definitions of the dynamical system of a robot flexibility with an IMU sensor." alt="" coords="817,622,1031,700"/>
+<area shape="poly" id="edge16_Node000003_Node000014" title=" " alt="" coords="986,458,966,476,949,496,935,527,927,559,923,621,918,621,921,559,930,525,944,494,962,472,983,454"/>
+<area shape="rect" id="Node000017" href="$stable-imu-fixed-contact-dynamical-system_8hpp_source.html" title=" " alt="" coords="1399,622,1628,700"/>
+<area shape="poly" id="edge19_Node000003_Node000017" title=" " alt="" coords="1157,453,1218,493,1274,533,1332,571,1425,619,1423,624,1329,576,1271,538,1214,497,1154,458"/>
+<area shape="rect" id="Node000018" href="$extended-kalman-filter_8hpp_source.html" title=" " alt="" coords="958,504,1159,565"/>
+<area shape="poly" id="edge20_Node000003_Node000018" title=" " alt="" coords="1075,463,1067,504,1062,503,1070,462"/>
+<area shape="rect" id="Node000005" href="$imu-attitude-trajectory-reconstruction_8hpp.html" title="Gives an implementation of attitude estimation for IMU reconstruction with or without given input...." alt="" coords="1152,748,1360,827"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="515,693,540,698,673,716,778,725,882,732,1016,746,1152,766,1151,771,1016,751,882,737,777,730,673,722,540,703,514,698"/>
+<area shape="rect" id="Node000006" href="$imu-multiplicative-attitude-reconstruction_8hpp_source.html" title=" " alt="" coords="1761,748,1970,827"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="512,693,540,698,666,714,773,724,955,733,1138,735,1372,746,1761,775,1761,780,1372,751,1138,741,955,738,772,730,665,720,540,703,511,698"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="1657,699,1641,703,1361,767,1360,762,1639,698,1656,694"/>
+<area shape="poly" id="edge11_Node000009_Node000006" title=" " alt="" coords="1985,711,1926,750,1923,746,1982,707"/>
+<area shape="rect" id="Node000012" href="$model-base-ekf-flex-estimator-imu_8hpp.html" title="Declares the class of the estimation of the flexibility using an extended Kalman filter and a fixed c..." alt="" coords="799,748,1004,827"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="1142,707,1005,754,1003,749,1140,702"/>
+<area shape="rect" id="Node000013" href="$offline-model-base-flex-estimation_8hpp_source.html" title=" " alt="" coords="797,875,1006,954"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="904,843,904,874,899,874,899,843"/>
+<area shape="rect" id="Node000015" href="$fixed-contact-ekf-flex-estimator-imu_8hpp.html" title="Declares the class of the estimation of the flexibility using an extended Kalman filter and a fixed c..." alt="" coords="316,748,526,827"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="802,704,655,740,528,768,527,763,654,735,801,698"/>
+<area shape="rect" id="Node000016" href="$offline-ekf-flexibility-estimation_8hpp.html" title="Gives an implementation of flexibility estimation for IMU reconstruction with or without given input ..." alt="" coords="317,875,526,954"/>
+<area shape="poly" id="edge18_Node000015_Node000016" title=" " alt="" coords="424,843,424,874,419,874,419,843"/>
+<area shape="poly" id="edge22_Node000018_Node000005" title=" " alt="" coords="1063,580,1074,640,1085,671,1102,699,1128,725,1159,746,1156,750,1124,729,1098,702,1081,673,1069,641,1058,581"/>
+<area shape="poly" id="edge23_Node000018_Node000006" title=" " alt="" coords="1082,578,1121,655,1146,698,1178,710,1235,723,1401,745,1592,763,1761,777,1761,782,1592,769,1400,750,1234,728,1176,716,1142,702,1116,657,1077,580"/>
+<area shape="poly" id="edge21_Node000018_Node000010" title=" " alt="" coords="951,573,767,632,765,627,950,568"/>
+<area shape="rect" id="Node000019" href="$ekf-flexibility-estimator-base_8hpp.html" title="Declare the class of the flexibility estimation using the extended Kalman Filter." alt="" coords="5,622,211,700"/>
+<area shape="poly" id="edge24_Node000018_Node000019" title=" " alt="" coords="943,550,692,576,560,587,456,592,354,601,223,624,211,627,210,622,222,619,353,596,456,587,559,581,692,571,942,545"/>
+<area shape="poly" id="edge26_Node000019_Node000012" title=" " alt="" coords="226,698,348,719,502,739,799,773,798,778,501,745,347,724,225,703"/>
+<area shape="poly" id="edge25_Node000019_Node000015" title=" " alt="" coords="220,704,325,745,323,750,218,709"/>
+<area shape="poly" id="edge29_Node000020_Node000019" title=" " alt="" coords="219,336,123,622,118,621,214,335"/>
+<area shape="poly" id="edge31_Node000021_Node000002" title=" " alt="" coords="1287,167,1172,179,1046,196,931,218,886,230,852,244,827,261,797,286,729,355,607,496,603,493,725,351,794,282,824,256,849,239,884,225,930,212,1045,191,1171,174,1286,162"/>
+<area shape="poly" id="edge32_Node000021_Node000007" title=" " alt="" coords="1392,201,1391,265,1393,338,1402,403,1409,428,1419,445,1444,467,1470,477,1496,479,1523,477,1581,473,1613,478,1645,493,1685,523,1719,559,1746,596,1766,629,1762,632,1742,599,1714,563,1681,527,1643,497,1611,483,1581,479,1523,483,1496,485,1469,482,1442,471,1415,449,1405,430,1397,404,1388,338,1386,265,1387,201"/>
+<area shape="poly" id="edge33_Node000021_Node000008" title=" " alt="" coords="1497,156,1606,164,1723,179,1777,190,1825,203,1863,220,1890,240,1906,266,1911,292,1907,317,1900,342,1892,367,1887,392,1888,418,1900,446,1919,468,1949,491,2032,538,2131,582,2227,619,2226,624,2129,587,2030,543,1946,496,1915,472,1895,448,1883,419,1882,392,1887,365,1895,340,1902,316,1906,292,1901,268,1886,243,1861,224,1823,208,1776,195,1722,184,1606,169,1497,162"/>
+<area shape="poly" id="edge34_Node000021_Node000009" title=" " alt="" coords="1497,157,1601,165,1711,180,1761,191,1806,204,1842,220,1866,240,1877,260,1876,278,1867,321,1856,369,1845,429,1833,477,1831,499,1833,522,1841,546,1855,572,1867,584,1885,596,1936,619,1934,624,1883,600,1864,588,1851,575,1836,548,1828,523,1826,499,1828,476,1839,427,1851,368,1861,320,1871,278,1871,261,1862,243,1839,225,1804,209,1760,196,1710,185,1600,170,1497,162"/>
+<area shape="poly" id="edge35_Node000021_Node000010" title=" " alt="" coords="1291,194,1177,241,1045,307,977,347,911,393,848,442,791,497,735,567,692,631,688,628,730,564,787,493,845,438,908,388,974,343,1043,302,1175,236,1289,189"/>
+<area shape="poly" id="edge36_Node000021_Node000011" title=" " alt="" coords="1377,201,1363,242,1334,349,1309,456,1275,622,1270,621,1303,455,1328,348,1357,241,1372,199"/>
+<area shape="poly" id="edge37_Node000021_Node000014" title=" " alt="" coords="1288,180,1203,206,1111,245,1065,270,1022,299,982,332,947,370,929,399,917,431,909,465,906,500,908,566,917,621,912,622,903,567,901,499,904,464,912,429,924,397,943,367,979,328,1019,295,1063,266,1109,240,1201,201,1286,175"/>
+<area shape="poly" id="edge38_Node000021_Node000017" title=" " alt="" coords="1383,201,1376,242,1366,345,1367,390,1376,446,1393,513,1428,572,1469,619,1465,623,1423,575,1389,515,1371,448,1362,390,1360,345,1371,241,1378,200"/>
+<area shape="rect" id="Node000022" href="$gaussian-white-noise_8hpp.html" title="Defines the class that implements a gaussian white noise." alt="" coords="1660,250,1852,312"/>
+<area shape="poly" id="edge39_Node000021_Node000022" title=" " alt="" coords="1497,188,1648,239,1670,247,1669,252,1646,244,1495,193"/>
+<area shape="rect" id="Node000023" href="$sensor-base_8hpp.html" title="Implements the base class of all sensors." alt="" coords="1429,250,1635,312"/>
+<area shape="poly" id="edge40_Node000021_Node000023" title=" " alt="" coords="1439,194,1500,248,1497,252,1435,198"/>
+<area shape="rect" id="Node000024" href="$algebraic-sensor_8hpp.html" title="Gives a base class for algebraic sensors." alt="" coords="1430,377,1664,438"/>
+<area shape="poly" id="edge41_Node000023_Node000024" title=" " alt="" coords="1540,327,1546,376,1541,377,1535,328"/>
+<area shape="rect" id="Node000025" href="$accelerometer-gyrometer-magnetometer_8hpp.html" title="Implements the accelerometer&#45;gyrometer&#45;magnetometer inertial measurement unit." alt="" coords="2134,495,2357,574"/>
+<area shape="poly" id="edge42_Node000024_Node000025" title=" " alt="" coords="1680,430,2134,511,2133,516,1679,435"/>
+<area shape="rect" id="Node000026" href="$accelerometer-gyrometer_8hpp.html" title="Implements the accelerometer&#45;gyrometer inertial measuremen." alt="" coords="1438,495,1632,574"/>
+<area shape="poly" id="edge44_Node000024_Node000026" title=" " alt="" coords="1545,454,1541,495,1536,494,1540,454"/>
+<area shape="poly" id="edge43_Node000025_Node000008" title=" " alt="" coords="2286,585,2313,620,2308,623,2282,588"/>
+<area shape="poly" id="edge45_Node000026_Node000007" title=" " alt="" coords="1626,579,1722,627,1719,632,1623,583"/>
+<area shape="poly" id="edge46_Node000026_Node000009" title=" " alt="" coords="1648,559,1702,571,1812,594,1922,619,1933,622,1932,627,1921,624,1811,599,1701,576,1646,564"/>
+<area shape="poly" id="edge47_Node000026_Node000010" title=" " alt="" coords="1422,551,1065,591,806,624,772,632,770,627,805,619,1064,586,1422,545"/>
+<area shape="poly" id="edge48_Node000026_Node000011" title=" " alt="" coords="1438,583,1350,624,1348,619,1436,578"/>
+<area shape="poly" id="edge49_Node000026_Node000014" title=" " alt="" coords="1422,561,1032,640,1031,635,1421,556"/>
+<area shape="poly" id="edge50_Node000026_Node000017" title=" " alt="" coords="1528,590,1523,622,1517,621,1523,589"/>
+<area shape="rect" id="Node000028" href="$delayed-measurements-observer_8hpp_source.html" title=" " alt="" coords="2739,250,3008,312"/>
+<area shape="poly" id="edge52_Node000027_Node000028" title=" " alt="" coords="2947,199,2901,252,2897,248,2943,195"/>
+<area shape="rect" id="Node000031" href="$zero-delay-observer_8hpp.html" title="Defines the base class of online zero delay observers. Zero delay observers are the classical state o..." alt="" coords="3090,250,3291,312"/>
+<area shape="poly" id="edge55_Node000027_Node000031" title=" " alt="" coords="3046,191,3141,247,3139,252,3044,196"/>
+<area shape="rect" id="Node000029" href="$delayed-measurements-complem-filter_8hpp_source.html" title=" " alt="" coords="2681,368,2927,447"/>
+<area shape="poly" id="edge53_Node000028_Node000029" title=" " alt="" coords="2852,327,2828,369,2823,366,2847,324"/>
+<area shape="rect" id="Node000030" href="$waiko-humanoid_8hpp.html" title=" " alt="" coords="2771,630,2973,692"/>
+<area shape="poly" id="edge54_Node000029_Node000030" title=" " alt="" coords="2821,461,2866,629,2861,630,2816,463"/>
+<area shape="poly" id="edge65_Node000031_Node000030" title=" " alt="" coords="3196,327,3190,387,3181,419,3168,448,3145,480,3119,509,3061,560,2999,601,2942,632,2939,627,2996,597,3057,556,3116,505,3141,477,3163,446,3176,417,3185,386,3190,327"/>
+<area shape="rect" id="Node000032" href="$kalman-filter-base_8hpp.html" title="Defines the base class of a Kalman filter." alt="" coords="2951,377,3153,438"/>
+<area shape="poly" id="edge56_Node000031_Node000032" title=" " alt="" coords="3148,324,3087,379,3083,375,3144,320"/>
+<area shape="rect" id="Node000037" href="$tilt-estimator-humanoid_8hpp.html" title="Version of the Tilt Estimator that implements all the necessary functions to perform the estimation f..." alt="" coords="2997,630,3206,692"/>
+<area shape="poly" id="edge62_Node000031_Node000037" title=" " alt="" coords="3307,290,3345,300,3383,316,3417,337,3445,367,3456,387,3459,407,3455,426,3445,448,3428,471,3401,495,3328,545,3244,593,3166,632,3164,627,3241,588,3326,540,3398,491,3424,467,3440,446,3450,425,3454,407,3451,389,3441,370,3414,342,3380,320,3344,305,3306,295"/>
+<area shape="rect" id="Node000038" href="$tilt-estimator_8hpp.html" title="Version of the Tilt Estimator that implements all the necessary functions to perform the estimation f..." alt="" coords="3229,377,3430,438"/>
+<area shape="poly" id="edge63_Node000031_Node000038" title=" " alt="" coords="3237,320,3298,375,3294,379,3234,324"/>
+<area shape="poly" id="edge57_Node000032_Node000018" title=" " alt="" coords="2958,446,2939,450,2793,468,2610,479,2403,485,2184,487,1757,489,1573,492,1426,498,1160,523,1159,518,1425,492,1573,486,1757,484,2184,482,2403,480,2610,474,2792,463,2938,444,2957,440"/>
+<area shape="rect" id="Node000033" href="$linear-kalman-filter_8hpp.html" title="Defines the class of a Linear Kalman filter." alt="" coords="3525,504,3726,565"/>
+<area shape="poly" id="edge58_Node000032_Node000033" title=" " alt="" coords="3168,433,3218,444,3525,510,3524,515,3217,450,3167,438"/>
+<area shape="rect" id="Node000034" href="$lipm-dcm-estimator_8hpp.html" title=" " alt="" coords="3230,630,3487,692"/>
+<area shape="poly" id="edge59_Node000033_Node000034" title=" " alt="" coords="3548,574,3424,632,3422,627,3546,570"/>
+<area shape="rect" id="Node000035" href="$unidim-lipm-dcm-estimator_8hpp.html" title=" " alt="" coords="3742,622,3954,700"/>
+<area shape="poly" id="edge60_Node000033_Node000035" title=" " alt="" coords="3694,571,3780,619,3777,623,3691,575"/>
+<area shape="rect" id="Node000036" href="$zmp-tracking-gain-estimator_8hpp_source.html" title=" " alt="" coords="3511,622,3718,700"/>
+<area shape="poly" id="edge61_Node000033_Node000036" title=" " alt="" coords="3624,581,3621,621,3615,621,3619,580"/>
+<area shape="poly" id="edge64_Node000038_Node000037" title=" " alt="" coords="3305,453,3264,513,3211,576,3179,606,3146,632,3142,628,3175,602,3207,572,3259,510,3301,450"/>
+<area shape="poly" id="edge67_Node000039_Node000025" title=" " alt="" coords="2098,452,2174,492,2171,497,2096,457"/>
+<area shape="poly" id="edge68_Node000039_Node000026" title=" " alt="" coords="1895,442,1633,510,1631,505,1893,437"/>
+<area shape="poly" id="edge70_Node000040_Node000025" title=" " alt="" coords="2238,204,2319,299,2352,341,2369,367,2380,408,2378,427,2369,448,2350,475,2325,496,2321,492,2346,471,2364,446,2373,426,2374,409,2364,369,2348,344,2315,303,2234,207"/>
+<area shape="poly" id="edge72_Node000041_Node000025" title=" " alt="" coords="2248,463,2248,494,2243,494,2243,463"/>
+<area shape="poly" id="edge73_Node000041_Node000026" title=" " alt="" coords="2122,450,1986,477,1853,499,1632,526,1632,521,1852,493,1985,472,2121,445"/>
+<area shape="poly" id="edge79_Node000043_Node000005" title=" " alt="" coords="3826,446,3895,499,3929,531,3959,564,3981,600,3992,635,3993,653,3989,670,3981,686,3968,703,3936,711,3862,718,3611,729,2865,742,1749,751,1542,764,1361,779,1361,774,1542,759,1749,746,2865,737,3611,723,3861,712,3935,705,3965,698,3977,684,3984,668,3987,652,3987,636,3976,602,3955,568,3926,534,3892,503,3823,450"/>
+<area shape="poly" id="edge80_Node000043_Node000006" title=" " alt="" coords="3891,420,3925,431,3958,446,3988,467,4013,493,4044,548,4053,575,4057,601,4055,627,4047,652,4033,677,4012,702,3981,716,3920,728,3721,748,3445,762,3121,773,2456,785,1970,789,1970,783,2456,780,3121,768,3444,757,3721,742,3919,723,3980,711,4009,698,4029,674,4042,650,4050,626,4052,601,4048,576,4039,550,4009,497,3985,471,3956,451,3923,436,3889,425"/>
+<area shape="poly" id="edge76_Node000043_Node000034" title=" " alt="" coords="3639,439,3575,463,3515,497,3495,515,3484,533,3474,553,3457,575,3397,632,3394,628,3453,572,3469,550,3480,531,3491,512,3512,493,3572,458,3637,434"/>
+<area shape="poly" id="edge77_Node000043_Node000035" title=" " alt="" coords="3781,452,3838,621,3833,622,3776,454"/>
+<area shape="poly" id="edge78_Node000043_Node000036" title=" " alt="" coords="3769,454,3763,514,3755,546,3741,575,3719,602,3693,623,3689,619,3715,598,3736,572,3750,544,3758,513,3764,454"/>
+<area shape="poly" id="edge81_Node000043_Node000044" title=" " alt="" coords="3638,427,3443,450,2728,526,2727,520,3442,444,3637,422"/>
+<area shape="poly" id="edge82_Node000044_Node000007" title=" " alt="" coords="2517,566,2462,576,2310,594,2191,599,2073,604,1922,624,1884,632,1883,627,1921,619,2072,599,2191,593,2310,588,2461,571,2516,561"/>
+<area shape="poly" id="edge83_Node000044_Node000008" title=" " alt="" coords="2546,574,2431,623,2429,619,2544,569"/>
+<area shape="poly" id="edge84_Node000044_Node000009" title=" " alt="" coords="2528,572,2513,576,2422,593,2351,601,2280,609,2190,624,2177,627,2176,622,2189,619,2279,603,2351,596,2422,588,2511,571,2527,567"/>
+<area shape="poly" id="edge85_Node000044_Node000010" title=" " alt="" coords="2517,567,2462,576,2331,591,2210,600,1997,607,1808,602,1632,593,1456,584,1268,582,1056,594,936,606,806,624,767,632,766,627,805,619,936,601,1055,588,1268,577,1457,579,1632,587,1808,597,1997,602,2210,595,2330,586,2461,571,2516,562"/>
+<area shape="poly" id="edge88_Node000044_Node000011" title=" " alt="" coords="2517,567,2462,576,2299,593,2160,599,2037,598,1923,593,1809,590,1687,591,1549,601,1387,624,1376,626,1375,621,1386,619,1548,596,1686,586,1809,584,1923,588,2037,592,2160,594,2298,588,2461,571,2516,561"/>
+<area shape="poly" id="edge89_Node000044_Node000014" title=" " alt="" coords="2517,567,2462,576,2262,598,2092,607,1943,609,1803,606,1664,602,1514,602,1344,608,1144,624,1032,641,1031,635,1144,619,1344,603,1514,597,1664,597,1803,601,1943,603,2092,602,2262,592,2461,571,2516,562"/>
+<area shape="poly" id="edge90_Node000044_Node000017" title=" " alt="" coords="2517,567,2462,576,2337,590,2231,596,2050,596,1963,595,1869,597,1764,606,1640,624,1629,627,1627,621,1640,619,1764,601,1869,592,1963,589,2050,590,2231,591,2337,585,2461,571,2516,561"/>
+<area shape="poly" id="edge92_Node000044_Node000030" title=" " alt="" coords="2703,570,2815,627,2812,632,2700,575"/>
+<area shape="poly" id="edge86_Node000044_Node000034" title=" " alt="" coords="2743,545,2964,575,3092,595,3219,619,3254,627,3253,632,3218,624,3091,600,2964,580,2743,551"/>
+<area shape="poly" id="edge87_Node000044_Node000036" title=" " alt="" coords="2743,536,2894,544,3084,559,3293,583,3501,619,3511,621,3510,627,3499,624,3292,588,3084,564,2894,549,2743,542"/>
+<area shape="poly" id="edge91_Node000044_Node000037" title=" " alt="" coords="2743,558,2986,619,3013,627,3011,632,2985,624,2742,563"/>
+<area shape="rect" id="Node000045" href="$IMU_8hpp_source.html" title=" " alt="" coords="2503,630,2748,692"/>
+<area shape="poly" id="edge93_Node000044_Node000045" title=" " alt="" coords="2631,581,2629,630,2624,630,2625,581"/>
+<area shape="poly" id="edge94_Node000044_Node000046" title=" " alt="" coords="2743,536,2968,544,3272,560,3618,584,3967,619,4081,637,4080,642,3966,624,3617,590,3272,565,2968,550,2743,541"/>
+<area shape="poly" id="edge97_Node000047_Node000044" title=" " alt="" coords="2730,201,2672,369,2638,504,2633,502,2667,368,2725,199"/>
+<area shape="poly" id="edge100_Node000048_Node000009" title=" " alt="" coords="2471,325,2488,381,2498,447,2498,481,2493,515,2482,547,2463,575,2442,591,2411,602,2333,613,2252,618,2190,624,2177,627,2176,622,2189,619,2251,612,2333,608,2410,596,2440,586,2459,572,2477,544,2488,514,2493,481,2493,447,2482,382,2466,327"/>
+<area shape="poly" id="edge101_Node000048_Node000010" title=" " alt="" coords="2456,328,2453,386,2442,454,2431,488,2416,521,2397,551,2371,576,2342,585,2286,593,2108,605,1867,612,1594,615,1076,619,894,621,806,624,767,632,766,627,805,619,894,615,1076,613,1594,610,1867,606,2108,599,2286,588,2341,580,2368,571,2392,547,2412,518,2426,486,2437,453,2448,385,2450,327"/>
+<area shape="poly" id="edge102_Node000048_Node000032" title=" " alt="" coords="2572,296,2746,324,2939,366,2968,374,2966,379,2938,371,2745,330,2571,301"/>
 </map>

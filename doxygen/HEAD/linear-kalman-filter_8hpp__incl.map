@@ -1,47 +1,50 @@
 <map id="/build/source/include/state&#45;observation/observer/linear&#45;kalman&#45;filter.hpp" name="/build/source/include/state&#45;observation/observer/linear&#45;kalman&#45;filter.hpp">
-<area shape="rect" id="Node000001" title="Defines the class of a Linear Kalman filter." alt="" coords="10,5,211,67"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,494,178,522"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,69,62,140,50,184,45,229,45,324,49,367,58,409,82,479,77,481,53,411,43,368,40,324,40,229,45,183,57,138,90,66"/>
-<area shape="rect" id="Node000003" href="$kalman-filter-base_8hpp.html" title="Defines the base class of a Kalman filter." alt="" coords="105,115,302,160"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="141,66,175,102,171,105,137,69"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="166,162,141,183,120,209,105,244,95,280,85,356,85,425,90,478,84,479,80,426,79,356,90,279,100,242,116,206,137,179,163,158"/>
-<area shape="rect" id="Node000004" href="$zero-delay-observer_8hpp.html" title="Defines the base class of online zero delay observers. Zero delay observers are the classical state o..." alt="" coords="130,208,328,252"/>
-<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="212,159,221,192,216,194,207,161"/>
-<area shape="rect" id="Node000019" href="$state-vector-arithmetics_8hpp_source.html" title=" " alt="" coords="457,300,667,345"/>
-<area shape="poly" id="edge24_Node000003_Node000019" title=" " alt="" coords="247,158,341,205,508,291,505,295,338,210,245,162"/>
-<area shape="poly" id="edge6_Node000004_Node000002" title=" " alt="" coords="220,254,107,482,102,479,216,252"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="202,494,264,522"/>
-<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="229,253,226,300,227,398,233,478,227,479,222,398,221,300,224,252"/>
-<area shape="rect" id="Node000006" href="$observer-base_8hpp.html" title="Defines the base class of a state observer. The observer is destinated to any dynamical system with a..." alt="" coords="236,300,433,345"/>
-<area shape="poly" id="edge7_Node000004_Node000006" title=" " alt="" coords="256,251,299,288,296,292,252,255"/>
-<area shape="poly" id="edge10_Node000006_Node000002" title=" " alt="" coords="307,347,122,487,119,483,304,343"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="288,494,418,522"/>
-<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="332,346,325,388,327,437,342,479,337,481,322,438,320,388,326,345"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="337,402,510,429"/>
-<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="357,343,402,388,398,392,353,347"/>
-<area shape="rect" id="Node000009" href="$definitions_8hpp.html" title="Definitions of types and some structures." alt="" coords="585,393,758,438"/>
-<area shape="poly" id="edge11_Node000006_Node000009" title=" " alt="" coords="416,343,577,386,575,391,414,348"/>
-<area shape="poly" id="edge21_Node000009_Node000002" title=" " alt="" coords="585,437,567,440,461,455,378,464,296,473,191,488,164,493,163,488,190,483,295,467,378,459,460,450,566,435,584,432"/>
-<area shape="poly" id="edge13_Node000009_Node000005" title=" " alt="" coords="585,437,567,440,485,452,420,458,357,468,278,488,271,490,270,485,276,483,356,462,420,453,484,447,566,435,584,432"/>
-<area shape="poly" id="edge16_Node000009_Node000007" title=" " alt="" coords="596,441,415,492,413,487,594,436"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="442,494,507,522"/>
-<area shape="poly" id="edge12_Node000009_Node000010" title=" " alt="" coords="625,441,521,488,517,490,515,485,518,483,622,436"/>
-<area shape="rect" id="Node000011" title=" " alt="" coords="532,494,617,522"/>
-<area shape="poly" id="edge14_Node000009_Node000011" title=" " alt="" coords="650,440,601,485,598,481,647,436"/>
-<area shape="rect" id="Node000012" title=" " alt="" coords="640,494,703,522"/>
-<area shape="poly" id="edge15_Node000009_Node000012" title=" " alt="" coords="674,438,674,479,669,479,669,438"/>
-<area shape="rect" id="Node000013" title=" " alt="" coords="726,494,889,522"/>
-<area shape="poly" id="edge17_Node000009_Node000013" title=" " alt="" coords="706,436,777,483,774,488,703,440"/>
-<area shape="rect" id="Node000014" title=" " alt="" coords="912,494,1004,522"/>
-<area shape="poly" id="edge18_Node000009_Node000014" title=" " alt="" coords="748,436,902,483,910,486,909,491,900,488,746,441"/>
-<area shape="rect" id="Node000015" title=" " alt="" coords="1028,494,1155,522"/>
-<area shape="poly" id="edge19_Node000009_Node000015" title=" " alt="" coords="759,430,1016,483,1032,487,1031,492,1015,488,758,435"/>
-<area shape="rect" id="Node000016" title=" " alt="" coords="1178,486,1341,530"/>
-<area shape="poly" id="edge20_Node000009_Node000016" title=" " alt="" coords="758,424,941,447,1164,483,1163,488,940,453,758,429"/>
-<area shape="rect" id="Node000017" title=" " alt="" coords="1365,494,1437,522"/>
-<area shape="poly" id="edge22_Node000009_Node000017" title=" " alt="" coords="758,414,877,418,1026,429,1191,449,1273,464,1354,483,1362,486,1360,491,1352,488,1272,470,1190,455,1026,434,877,424,758,420"/>
-<area shape="rect" id="Node000018" title=" " alt="" coords="1461,486,1634,530"/>
-<area shape="poly" id="edge23_Node000009_Node000018" title=" " alt="" coords="758,418,1059,439,1250,458,1446,483,1446,488,1249,463,1058,444,758,424"/>
-<area shape="poly" id="edge25_Node000019_Node000002" title=" " alt="" coords="564,346,554,394,542,419,524,440,495,455,457,466,362,477,265,482,191,488,165,493,164,488,190,483,265,477,362,472,456,461,493,450,520,436,537,416,549,392,558,345"/>
-<area shape="poly" id="edge26_Node000019_Node000009" title=" " alt="" coords="590,343,636,381,632,385,586,347"/>
+<area shape="rect" id="Node000001" title="Defines the class of a Linear Kalman filter." alt="" coords="58,5,259,67"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,494,82,522"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,69,124,101,106,140,93,184,87,229,87,324,84,367,76,410,56,480,51,479,71,409,79,367,82,324,82,229,88,183,101,138,119,98,137,66"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="105,494,278,522"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="161,67,161,229,161,324,163,366,170,408,186,478,181,479,164,409,158,367,156,324,156,229,156,67"/>
+<area shape="rect" id="Node000004" href="$kalman-filter-base_8hpp.html" title="Defines the base class of a Kalman filter." alt="" coords="210,115,408,160"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="206,65,265,104,262,109,203,70"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="299,161,268,223,237,301,212,399,198,479,193,479,207,397,232,299,264,221,295,159"/>
+<area shape="rect" id="Node000005" href="$zero-delay-observer_8hpp.html" title="Defines the base class of online zero delay observers. Zero delay observers are the classical state o..." alt="" coords="552,208,749,252"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="391,158,555,201,554,206,390,163"/>
+<area shape="rect" id="Node000020" href="$state-vector-arithmetics_8hpp_source.html" title=" " alt="" coords="246,300,457,345"/>
+<area shape="poly" id="edge26_Node000004_Node000020" title=" " alt="" coords="316,159,346,285,341,286,311,161"/>
+<area shape="poly" id="edge7_Node000005_Node000003" title=" " alt="" coords="618,255,470,347,229,488,226,484,467,343,615,251"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="1672,494,1733,522"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="750,246,924,281,1152,333,1407,401,1536,440,1660,483,1665,485,1663,490,1659,488,1534,445,1406,406,1151,338,923,286,749,252"/>
+<area shape="rect" id="Node000007" href="$observer-base_8hpp.html" title="Defines the base class of a state observer. The observer is destinated to any dynamical system with a..." alt="" coords="692,300,889,345"/>
+<area shape="poly" id="edge8_Node000005_Node000007" title=" " alt="" coords="685,251,746,290,743,294,682,255"/>
+<area shape="poly" id="edge11_Node000007_Node000003" title=" " alt="" coords="750,348,651,394,531,440,464,458,412,468,291,488,268,493,267,488,290,483,411,463,463,453,529,435,649,389,747,343"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="1518,494,1647,522"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="890,342,1168,403,1507,483,1522,487,1521,492,1506,488,1167,408,888,347"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="900,402,1072,429"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="838,343,945,392,943,397,836,348"/>
+<area shape="rect" id="Node000010" href="$definitions_8hpp.html" title="Definitions of types and some structures." alt="" coords="704,393,876,438"/>
+<area shape="poly" id="edge12_Node000007_Node000010" title=" " alt="" coords="793,345,793,378,788,378,788,345"/>
+<area shape="poly" id="edge15_Node000010_Node000002" title=" " alt="" coords="703,420,582,423,429,434,260,455,176,470,94,488,85,491,83,486,92,483,175,464,260,449,428,429,582,418,703,414"/>
+<area shape="poly" id="edge23_Node000010_Node000003" title=" " alt="" coords="704,433,651,440,470,462,291,488,264,493,263,488,290,483,470,457,650,435,703,427"/>
+<area shape="poly" id="edge14_Node000010_Node000006" title=" " alt="" coords="877,433,888,435,1005,447,1105,450,1277,444,1359,441,1447,445,1545,458,1660,483,1667,485,1665,490,1659,488,1544,463,1446,450,1359,447,1277,449,1105,455,1005,452,887,440,876,439"/>
+<area shape="poly" id="edge18_Node000010_Node000008" title=" " alt="" coords="877,433,888,435,982,447,1061,453,1197,456,1333,461,1413,469,1507,483,1526,487,1525,492,1506,488,1412,474,1333,466,1197,461,1061,458,981,452,887,440,876,439"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="1047,494,1112,522"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="877,435,955,456,1036,483,1042,485,1040,490,1035,488,954,461,876,440"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="1137,494,1222,522"/>
+<area shape="poly" id="edge16_Node000010_Node000012" title=" " alt="" coords="877,433,888,435,1007,456,1060,466,1126,483,1135,486,1133,491,1124,488,1058,471,1006,461,887,440,876,438"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="1246,494,1308,522"/>
+<area shape="poly" id="edge17_Node000010_Node000013" title=" " alt="" coords="877,433,888,435,986,448,1063,452,1139,460,1235,483,1241,485,1239,490,1233,488,1138,465,1062,457,985,453,887,440,876,438"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="1332,494,1494,522"/>
+<area shape="poly" id="edge19_Node000010_Node000014" title=" " alt="" coords="877,433,888,435,1009,451,1104,459,1199,466,1320,483,1345,488,1344,493,1319,488,1198,472,1103,464,1008,456,887,440,876,438"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="302,494,393,522"/>
+<area shape="poly" id="edge20_Node000010_Node000015" title=" " alt="" coords="704,433,540,461,407,488,396,491,394,486,406,483,539,456,703,428"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="418,494,544,522"/>
+<area shape="poly" id="edge21_Node000010_Node000016" title=" " alt="" coords="717,441,541,492,539,487,715,436"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="568,486,730,530"/>
+<area shape="poly" id="edge22_Node000010_Node000017" title=" " alt="" coords="758,440,696,479,694,475,755,436"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="754,494,826,522"/>
+<area shape="poly" id="edge24_Node000010_Node000018" title=" " alt="" coords="793,438,793,479,788,479,788,438"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="851,486,1023,530"/>
+<area shape="poly" id="edge25_Node000010_Node000019" title=" " alt="" coords="827,436,891,475,888,480,824,440"/>
+<area shape="poly" id="edge27_Node000020_Node000003" title=" " alt="" coords="335,347,215,484,211,481,331,344"/>
+<area shape="poly" id="edge28_Node000020_Node000010" title=" " alt="" coords="457,343,689,391,688,396,456,348"/>
 </map>

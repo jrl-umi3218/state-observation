@@ -1,11 +1,22 @@
 <map id="stateObservation::ZeroDelayObserver" name="stateObservation::ZeroDelayObserver">
-<area shape="rect" id="Node000001" title="Defines the base class of online zero delay observers. Zero delay observers are the classical state o..." alt="" coords="571,52,781,96"/>
-<area shape="rect" id="Node000002" href="$classstateObservation_1_1ObserverBase.html" title="The base class for observers. The observer is destinated to any dynamical system with a vector state ..." alt="" coords="268,5,500,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="494,34,548,43,573,48,572,54,547,48,493,39"/>
-<area shape="rect" id="Node000003" href="$classstateObservation_1_1IndexedMatrixT.html" title=" " alt="" coords="288,57,480,102"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="496,74,571,73,571,78,496,80"/>
-<area shape="rect" id="Node000004" href="$classstateObservation_1_1DebugItem.html" title=" " alt="" coords="5,48,219,110"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="234,76,287,76,287,82,234,82"/>
-<area shape="rect" id="Node000005" href="$classstateObservation_1_1IndexedMatrixArrayT.html" title=" " alt="" coords="288,130,480,175"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="495,138,547,127,590,112,629,94,631,99,592,117,548,132,497,143"/>
+<area shape="rect" id="Node000001" title="Defines the base class of online zero delay observers. Zero delay observers are the classical state o..." alt="" coords="872,89,1082,134"/>
+<area shape="rect" id="Node000002" href="$classstateObservation_1_1ObserverBase.html" title="The base class for observers. The observer is destinated to any dynamical system with a vector state ..." alt="" coords="562,5,795,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="773,34,802,42,923,86,921,91,801,47,772,40"/>
+<area shape="rect" id="Node000003" href="$classstateObservation_1_1IndexedMatrixT.html" title=" " alt="" coords="582,57,775,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="791,88,872,97,872,103,790,94"/>
+<area shape="rect" id="Node000004" href="$classstateObservation_1_1DebugItem.html" title=" " alt="" coords="269,40,482,102"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="497,72,582,74,582,79,497,77"/>
+<area shape="rect" id="Node000005" href="$classstateObservation_1_1IndexedMatrixArrayT.html" title=" " alt="" coords="582,197,775,242"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="775,189,800,181,923,132,925,136,802,186,777,194"/>
+<area shape="rect" id="Node000006" href="$classstateObservation_1_1IndexedObjectArrayT.html" title="This class describes a structure that enables to store array of objects with time indexation." alt="" coords="277,195,474,257"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="489,221,582,219,582,224,490,226"/>
+<area shape="rect" id="Node000007" href="$classstateObservation_1_1IndexedObjectArrayBase.html" title="This class describes a structure that enables to store array of objects with time indexation." alt="" coords="5,136,198,180"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="209,182,277,199,275,204,208,187"/>
+<area shape="rect" id="Node000010" href="$classstateObservation_1_1IndexedInputArrayInterface.html" title="Class that DECLARES all the neccessary functions for the handling of an array of indexed inputs." alt="" coords="279,126,472,171"/>
+<area shape="poly" id="edge10_Node000010_Node000007" title=" " alt="" coords="213,151,278,149,279,154,213,157"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="6,213,197,241"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="213,224,276,224,276,229,213,229"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="556,126,801,171"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="816,129,872,122,872,127,817,134"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="487,146,556,146,556,151,487,151"/>
 </map>

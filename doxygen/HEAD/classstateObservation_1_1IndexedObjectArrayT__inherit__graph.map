@@ -1,0 +1,11 @@
+<map id="stateObservation::IndexedObjectArrayT&lt; ObjectType, Allocator &gt;" name="stateObservation::IndexedObjectArrayT&lt; ObjectType, Allocator &gt;">
+<area shape="rect" id="Node000001" title="This class describes a structure that enables to store array of objects with time indexation." alt="" coords="246,66,443,128"/>
+<area shape="rect" id="Node000003" href="$classstateObservation_1_1IndexedMatrixArrayT.html" title=" " alt="" coords="494,5,686,50"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="457,62,507,48,509,53,459,67"/>
+<area shape="rect" id="Node000004" href="$classstateObservation_1_1IndexedMatrixArrayT.html" title=" " alt="" coords="494,75,686,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="458,94,493,94,493,100,458,100"/>
+<area shape="rect" id="Node000005" href="$classstateObservation_1_1IndexedMatrixArrayT.html" title=" " alt="" coords="491,144,688,205"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="458,130,491,141,490,146,457,135"/>
+<area shape="rect" id="Node000002" href="$classstateObservation_1_1IndexedObjectArrayBase.html" title="This class describes a structure that enables to store array of objects with time indexation." alt="" coords="5,75,198,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,94,245,94,245,100,213,100"/>
+</map>

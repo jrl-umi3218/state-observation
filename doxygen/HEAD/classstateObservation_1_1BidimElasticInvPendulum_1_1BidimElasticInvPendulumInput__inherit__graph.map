@@ -1,0 +1,7 @@
+<map id="stateObservation::BidimElasticInvPendulum::BidimElasticInvPendulumInput" name="stateObservation::BidimElasticInvPendulum::BidimElasticInvPendulumInput">
+<area shape="rect" id="Node000001" title=" " alt="" coords="33,81,346,126"/>
+<area shape="rect" id="Node000002" href="$classstateObservation_1_1InputBase.html" title="Base class for inputs, necessary to do polymorphism." alt="" coords="5,5,212,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,42,170,78,166,82,130,46"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="236,5,306,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="249,46,213,82,210,78,246,42"/>
+</map>

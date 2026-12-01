@@ -1,75 +1,88 @@
 <map id="stateObservation::KineticsObserver" name="stateObservation::KineticsObserver">
-<area shape="rect" id="Node000001" title="This observer estimates the kinematics, the external forces, the bias on the gyrometers measurements,..." alt="" coords="2019,630,2212,674"/>
-<area shape="rect" id="Node000002" href="$classstateObservation_1_1DynamicalSystemFunctorBase.html" title="This is the base class of any functor that describes the dynamics of the state and the measurement...." alt="" coords="1247,220,1458,265"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1474,254,1613,274,1766,302,1839,319,1904,339,1958,360,1996,383,2024,411,2047,442,2066,476,2082,511,2103,578,2113,629,2108,630,2098,579,2077,513,2061,479,2043,445,2020,414,1993,388,1955,365,1902,344,1838,325,1765,307,1612,279,1473,259"/>
-<area shape="rect" id="Node000018" href="$classstateObservation_1_1ExtendedKalmanFilter.html" title=" " alt="" coords="1616,184,1819,229"/>
-<area shape="poly" id="edge34_Node000018_Node000002" title=" " alt="" coords="1473,231,1583,221,1615,218,1616,223,1584,226,1474,237"/>
-<area shape="rect" id="Node000003" href="$classstateObservation_1_1StateVectorArithmetics.html" title="This class is used to customize the way the difference between measurements, the state update functio..." alt="" coords="779,52,995,97"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="997,46,1092,29,1208,13,1339,4,1478,6,1549,12,1619,22,1689,36,1757,57,1822,82,1885,114,1943,153,1997,200,2020,233,2040,282,2059,342,2075,407,2100,536,2114,629,2108,630,2094,537,2070,408,2054,343,2035,284,2015,236,1993,203,1940,158,1882,119,1820,87,1755,62,1687,42,1618,27,1548,17,1478,11,1339,10,1209,19,1093,34,998,51"/>
-<area shape="rect" id="Node000019" href="$classstateObservation_1_1KalmanFilterBase.html" title="It mostly implements the equations of Kalman filtering It is suitablle by derivation to be used incas..." alt="" coords="1257,151,1448,196"/>
-<area shape="poly" id="edge30_Node000019_Node000003" title=" " alt="" coords="1011,68,1134,72,1187,80,1224,94,1234,104,1238,116,1241,127,1249,137,1266,148,1263,153,1245,141,1236,129,1233,117,1230,107,1222,98,1186,86,1134,78,1010,73"/>
-<area shape="poly" id="edge33_Node000019_Node000003" title=" " alt="" coords="976,100,1008,112,1032,124,1084,137,1126,141,1169,144,1223,150,1257,155,1256,160,1223,155,1168,149,1126,147,1083,142,1030,129,1006,117,974,105"/>
-<area shape="rect" id="Node000004" href="$structstateObservation_1_1KineticsObserver_1_1AbsolutePoseSensor.html" title=" " alt="" coords="1607,826,1828,870"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1829,818,1912,790,1993,752,2048,713,2091,673,2094,677,2051,717,1996,757,1914,795,1831,823"/>
-<area shape="rect" id="Node000005" href="$structstateObservation_1_1KineticsObserver_1_1Sensor.html" title=" " alt="" coords="314,954,508,998"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="523,976,742,978,1012,977,1270,968,1377,961,1458,950,1518,934,1576,913,1673,869,1675,874,1578,918,1519,939,1459,955,1377,966,1271,974,1012,982,742,983,523,981"/>
-<area shape="rect" id="Node000013" href="$structstateObservation_1_1KineticsObserver_1_1AbsoluteOriSensor.html" title=" " alt="" coords="783,1015,991,1060"/>
-<area shape="poly" id="edge13_Node000013_Node000005" title=" " alt="" coords="523,988,783,1021,782,1027,522,993"/>
-<area shape="rect" id="Node000006" href="$structstateObservation_1_1kine_1_1Kinematics.html" title="Class facilitating the manipulation of the kinematics of a frame within another and the associated op..." alt="" coords="1268,734,1437,778"/>
-<area shape="poly" id="edge22_Node000001_Node000006" title=" " alt="" coords="1389,722,1431,692,1482,668,1564,659,1707,653,2018,649,2018,655,1707,658,1564,664,1483,673,1434,696,1392,726"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="1440,781,1483,793,1607,823,1606,828,1482,798,1438,786"/>
-<area shape="rect" id="Node000007" href="$classstateObservation_1_1kine_1_1internal_1_1KinematicsInternal.html" title=" " alt="" coords="782,725,992,787"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1008,753,1268,753,1268,759,1008,759"/>
-<area shape="rect" id="Node000008" href="$classstateObservation_1_1CheckedItem.html" title=" " alt="" coords="311,628,510,690"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="471,696,510,717,552,733,610,747,669,754,782,759,781,764,669,760,609,752,550,738,508,722,468,701"/>
-<area shape="rect" id="Node000017" href="$classstateObservation_1_1kine_1_1internal_1_1KinematicsInternal.html" title=" " alt="" coords="782,611,992,672"/>
-<area shape="poly" id="edge20_Node000017_Node000008" title=" " alt="" coords="514,621,551,614,605,607,647,606,744,614,782,618,781,623,743,619,647,611,605,612,551,619,516,626"/>
-<area shape="rect" id="Node000009" href="$classstateObservation_1_1kine_1_1Orientation.html" title=" " alt="" coords="326,866,496,910"/>
-<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="511,874,652,856,743,840,796,815,843,785,846,790,799,820,744,845,653,861,512,879"/>
-<area shape="poly" id="edge14_Node000013_Node000009" title=" " alt="" coords="499,913,552,929,648,956,744,984,825,1012,823,1017,743,989,647,961,550,934,497,918"/>
-<area shape="poly" id="edge21_Node000017_Node000009" title=" " alt="" coords="460,855,503,833,550,815,594,809,650,808,705,803,726,798,742,790,753,773,755,754,755,734,765,712,788,689,814,671,817,675,791,693,770,715,761,735,760,755,758,775,745,794,728,803,706,808,650,813,594,815,552,820,505,838,463,860"/>
-<area shape="rect" id="Node000030" href="$structstateObservation_1_1KineticsObserver_1_1Opt.html" title="a structure to optimize computations" alt="" coords="1621,719,1814,764"/>
-<area shape="poly" id="edge43_Node000030_Node000009" title=" " alt="" coords="511,883,1108,860,1410,842,1519,832,1582,820,1628,797,1682,762,1685,766,1630,801,1584,825,1519,837,1411,847,1108,866,511,888"/>
-<area shape="rect" id="Node000010" href="$classstateObservation_1_1CheckedItem.html" title=" " alt="" coords="14,857,210,919"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="226,885,326,885,326,891,226,891"/>
-<area shape="rect" id="Node000011" href="$classstateObservation_1_1CheckedItem.html" title=" " alt="" coords="12,977,212,1039"/>
-<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="204,969,352,909,354,913,206,974"/>
-<area shape="poly" id="edge15_Node000013_Node000011" title=" " alt="" coords="228,1026,295,1033,426,1040,558,1043,782,1039,782,1044,558,1048,426,1046,294,1038,228,1031"/>
-<area shape="rect" id="Node000012" href="$classstateObservation_1_1CheckedItem.html" title=" " alt="" coords="1252,879,1453,940"/>
-<area shape="poly" id="edge11_Node000004_Node000012" title=" " alt="" coords="1468,898,1583,883,1642,869,1643,874,1584,888,1469,904"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1007,1035,1128,1031,1273,1021,1429,1003,1583,975,1706,948,1802,924,1846,908,1891,886,1939,856,1993,817,2029,783,2060,744,2101,673,2106,676,2064,747,2033,786,1996,821,1942,860,1893,890,1848,912,1803,929,1707,953,1584,980,1429,1008,1273,1026,1128,1036,1007,1040"/>
-<area shape="rect" id="Node000014" title=" " alt="" coords="1627,1021,1808,1083"/>
-<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="1823,1066,1867,1067,1912,1061,1955,1048,1993,1026,2030,988,2059,943,2080,893,2094,842,2104,792,2109,745,2112,675,2117,675,2115,746,2109,793,2100,843,2085,895,2063,945,2034,991,1996,1030,1957,1053,1913,1066,1868,1072,1823,1072"/>
-<area shape="rect" id="Node000015" title=" " alt="" coords="1611,1107,1824,1152"/>
-<area shape="poly" id="edge17_Node000001_Node000015" title=" " alt="" coords="1839,1143,1880,1141,1920,1134,1959,1120,1993,1098,2016,1067,2037,1020,2056,962,2071,897,2095,768,2109,675,2114,675,2101,769,2077,898,2061,963,2042,1022,2021,1070,1996,1102,1961,1125,1922,1139,1880,1146,1839,1148"/>
-<area shape="rect" id="Node000016" href="$structstateObservation_1_1kine_1_1LocalKinematics.html" title="Class facilitating the manipulation of the local kinematics of a frame within another and the associa..." alt="" coords="1268,619,1437,664"/>
-<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="1452,629,1607,619,1801,615,1886,620,1995,631,2019,634,2018,639,1994,636,1886,625,1801,620,1607,624,1453,635"/>
-<area shape="poly" id="edge42_Node000030_Node000016" title=" " alt="" coords="1452,666,1634,716,1633,721,1451,671"/>
-<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="1008,639,1268,639,1268,644,1008,644"/>
-<area shape="poly" id="edge23_Node000001_Node000018" title=" " alt="" coords="1835,222,1877,235,1920,252,1961,275,1997,305,2028,344,2054,387,2074,433,2089,480,2108,566,2115,629,2110,630,2103,567,2084,481,2069,435,2049,389,2024,347,1993,309,1958,280,1918,257,1875,240,1833,227"/>
-<area shape="poly" id="edge24_Node000018_Node000019" title=" " alt="" coords="1464,181,1616,195,1615,200,1463,186"/>
-<area shape="rect" id="Node000020" href="$classstateObservation_1_1ZeroDelayObserver.html" title="Defines the base class of online zero delay observers. Zero delay observers are the classical state o..." alt="" coords="782,286,992,330"/>
-<area shape="poly" id="edge25_Node000019_Node000020" title=" " alt="" coords="1007,301,1060,293,1115,281,1171,262,1221,237,1229,230,1233,222,1245,206,1266,194,1269,199,1249,210,1237,225,1233,233,1225,241,1173,267,1117,286,1061,299,1008,306"/>
-<area shape="rect" id="Node000021" href="$classstateObservation_1_1ObserverBase.html" title="The base class for observers. The observer is destinated to any dynamical system with a vector state ..." alt="" coords="295,337,527,365"/>
-<area shape="poly" id="edge26_Node000020_Node000021" title=" " alt="" coords="542,336,782,315,782,320,542,342"/>
-<area shape="rect" id="Node000022" href="$classstateObservation_1_1IndexedMatrixT.html" title=" " alt="" coords="315,195,507,240"/>
-<area shape="poly" id="edge31_Node000019_Node000022" title=" " alt="" coords="522,191,551,187,747,171,943,165,1119,165,1257,167,1257,173,1119,170,943,170,747,177,551,192,523,196"/>
-<area shape="poly" id="edge27_Node000020_Node000022" title=" " alt="" coords="522,216,649,224,705,232,745,244,753,251,758,258,769,271,791,283,789,288,766,276,753,261,749,255,742,249,704,237,649,229,522,221"/>
-<area shape="rect" id="Node000023" href="$classstateObservation_1_1DebugItem.html" title=" " alt="" coords="5,371,219,432"/>
-<area shape="poly" id="edge28_Node000022_Node000023" title=" " alt="" coords="154,358,217,305,293,254,328,238,331,243,296,258,221,309,158,362"/>
-<area shape="rect" id="Node000027" href="$classstateObservation_1_1IndexedMatrixT.html" title=" " alt="" coords="551,379,743,424"/>
-<area shape="poly" id="edge37_Node000027_Node000023" title=" " alt="" coords="234,399,550,399,550,404,234,404"/>
-<area shape="rect" id="Node000028" href="$classstateObservation_1_1IndexedMatrixT.html" title=" " alt="" coords="1031,451,1223,496"/>
-<area shape="poly" id="edge39_Node000028_Node000023" title=" " alt="" coords="234,408,551,431,1031,464,1030,470,551,436,234,413"/>
-<area shape="rect" id="Node000024" href="$classstateObservation_1_1IndexedMatrixArrayT.html" title=" " alt="" coords="315,268,507,313"/>
-<area shape="poly" id="edge29_Node000020_Node000024" title=" " alt="" coords="523,292,782,302,782,307,523,298"/>
-<area shape="rect" id="Node000025" href="$structstateObservation_1_1KalmanFilterBase_1_1optimizationContainer.html" title=" " alt="" coords="767,216,1007,261"/>
-<area shape="poly" id="edge32_Node000019_Node000025" title=" " alt="" coords="1022,232,1121,224,1222,209,1283,194,1285,199,1224,214,1121,229,1022,237"/>
-<area shape="rect" id="Node000026" href="$structstateObservation_1_1ExtendedKalmanFilter_1_1Optimization.html" title=" " alt="" coords="1252,82,1454,126"/>
-<area shape="poly" id="edge35_Node000018_Node000026" title=" " alt="" coords="1450,129,1636,181,1635,187,1449,134"/>
-<area shape="poly" id="edge36_Node000001_Node000027" title=" " alt="" coords="759,398,920,401,1126,410,1355,428,1584,458,1703,477,1795,497,1885,525,1996,571,2045,598,2087,627,2084,632,2042,603,1994,576,1883,530,1794,502,1702,483,1583,463,1354,433,1126,415,920,406,759,404"/>
-<area shape="poly" id="edge38_Node000001_Node000028" title=" " alt="" coords="1239,481,1390,498,1579,524,1788,559,1995,606,2060,627,2058,632,1994,611,1787,564,1579,529,1389,503,1238,486"/>
-<area shape="rect" id="Node000029" href="$classstateObservation_1_1NoiseBase.html" title=" " alt="" coords="1612,1185,1823,1213"/>
-<area shape="poly" id="edge40_Node000001_Node000029" title=" " alt="" coords="1776,1215,1827,1226,1885,1230,1914,1228,1942,1222,1969,1212,1993,1196,2008,1181,2021,1159,2045,1100,2065,1027,2080,946,2101,787,2110,675,2115,675,2106,787,2085,947,2070,1028,2050,1102,2026,1161,2012,1184,1996,1200,1971,1216,1944,1227,1915,1233,1885,1235,1826,1231,1775,1220"/>
-<area shape="poly" id="edge41_Node000001_Node000030" title=" " alt="" coords="1829,725,1910,712,1994,693,2057,672,2059,678,1995,698,1911,717,1829,731"/>
+<area shape="rect" id="Node000001" title="This observer estimates the kinematics, the external forces, the bias on the gyrometers measurements,..." alt="" coords="2515,435,2708,479"/>
+<area shape="rect" id="Node000002" href="$classstateObservation_1_1DynamicalSystemFunctorBase.html" title="This is the base class of any functor that describes the dynamics of the state and the measurement...." alt="" coords="1616,276,1828,321"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1843,294,1963,297,2090,308,2205,323,2294,339,2382,361,2492,397,2570,432,2568,437,2490,402,2380,366,2293,344,2204,328,2089,313,1962,302,1843,299"/>
+<area shape="rect" id="Node000019" href="$classstateObservation_1_1ExtendedKalmanFilter.html" title=" " alt="" coords="2118,392,2320,437"/>
+<area shape="poly" id="edge41_Node000019_Node000002" title=" " alt="" coords="1827,322,1877,333,1937,342,1984,346,2031,351,2090,364,2165,389,2163,394,2089,369,2030,357,1983,351,1936,347,1876,338,1826,327"/>
+<area shape="rect" id="Node000003" href="$classstateObservation_1_1StateVectorArithmetics.html" title="This class is used to customize the way the difference between measurements, the state update functio..." alt="" coords="1123,227,1340,271"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1355,243,1543,243,1786,250,1919,259,2055,271,2192,288,2324,310,2411,325,2448,336,2492,356,2547,393,2590,432,2587,436,2544,397,2490,361,2446,341,2410,331,2324,316,2191,293,2055,276,1918,264,1785,255,1543,248,1355,248"/>
+<area shape="rect" id="Node000020" href="$classstateObservation_1_1KalmanFilterBase.html" title="It mostly implements the equations of Kalman filtering It is suitablle by derivation to be used incas..." alt="" coords="1626,415,1818,459"/>
+<area shape="poly" id="edge37_Node000020_Node000003" title=" " alt="" coords="1356,255,1489,268,1541,277,1569,288,1580,302,1585,317,1583,346,1581,374,1584,387,1593,401,1609,413,1627,423,1625,427,1606,418,1589,404,1579,389,1575,374,1578,345,1579,317,1575,305,1566,292,1539,283,1488,274,1355,260"/>
+<area shape="poly" id="edge40_Node000020_Node000003" title=" " alt="" coords="1335,276,1353,287,1361,296,1365,304,1369,312,1376,318,1403,330,1427,333,1473,328,1496,324,1519,324,1543,330,1569,344,1580,358,1582,373,1584,387,1593,400,1627,420,1625,425,1590,404,1579,389,1577,374,1575,361,1566,348,1541,335,1518,329,1496,329,1474,333,1427,338,1401,335,1374,323,1365,315,1360,307,1356,299,1349,291,1332,281"/>
+<area shape="rect" id="Node000004" href="$structstateObservation_1_1KineticsObserver_1_1Input.html" title=" " alt="" coords="2122,789,2316,834"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="2330,801,2372,793,2413,780,2454,761,2489,736,2517,707,2540,674,2559,638,2574,602,2595,532,2605,479,2610,480,2600,533,2579,603,2564,641,2544,677,2521,711,2493,740,2456,766,2415,785,2373,798,2331,807"/>
+<area shape="rect" id="Node000005" href="$structstateObservation_1_1KineticsObserver_1_1Input_1_1AbsolutePoseSensor.html" title=" " alt="" coords="1591,744,1853,789"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1868,777,2122,800,2121,806,1868,782"/>
+<area shape="rect" id="Node000006" href="$structstateObservation_1_1KineticsObserver_1_1Input_1_1Sensor.html" title=" " alt="" coords="292,829,485,874"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="501,845,878,829,1351,801,1591,778,1591,784,1351,806,878,835,501,851"/>
+<area shape="rect" id="Node000014" href="$structstateObservation_1_1KineticsObserver_1_1Input_1_1AbsoluteOriSensor.html" title=" " alt="" coords="622,896,871,941"/>
+<area shape="poly" id="edge14_Node000014_Node000006" title=" " alt="" coords="501,870,624,893,623,898,500,875"/>
+<area shape="rect" id="Node000007" href="$structstateObservation_1_1kine_1_1Kinematics.html" title="Class facilitating the manipulation of the kinematics of a frame within another and the associated op..." alt="" coords="1147,652,1316,697"/>
+<area shape="poly" id="edge23_Node000001_Node000007" title=" " alt="" coords="1331,656,2514,469,2515,475,1332,661"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="1332,690,1600,741,1599,746,1331,696"/>
+<area shape="rect" id="Node000008" href="$classstateObservation_1_1kine_1_1internal_1_1KinematicsInternal.html" title=" " alt="" coords="642,663,852,725"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="867,687,1146,675,1146,680,867,692"/>
+<area shape="rect" id="Node000009" href="$classstateObservation_1_1CheckedItem.html" title=" " alt="" coords="289,505,488,566"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="452,572,520,609,559,622,599,635,623,649,649,661,647,665,621,654,597,639,558,627,518,614,449,577"/>
+<area shape="rect" id="Node000018" href="$classstateObservation_1_1kine_1_1internal_1_1KinematicsInternal.html" title=" " alt="" coords="642,578,852,640"/>
+<area shape="poly" id="edge21_Node000018_Node000009" title=" " alt="" coords="453,495,488,481,527,473,565,474,583,480,600,490,608,498,613,508,614,527,615,546,624,565,643,579,640,584,620,568,609,548,609,527,608,509,604,501,596,494,581,485,564,480,527,478,490,486,455,500"/>
+<area shape="rect" id="Node000010" href="$classstateObservation_1_1kine_1_1Orientation.html" title=" " alt="" coords="304,741,473,786"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="488,742,641,712,642,717,489,747"/>
+<area shape="poly" id="edge15_Node000014_Node000010" title=" " alt="" coords="458,790,694,893,692,898,455,795"/>
+<area shape="poly" id="edge22_Node000018_Node000010" title=" " alt="" coords="442,731,518,692,597,660,621,649,651,638,653,643,623,654,599,664,520,697,444,736"/>
+<area shape="rect" id="Node000036" href="$structstateObservation_1_1KineticsObserver_1_1Opt.html" title="a structure to optimize computations" alt="" coords="1625,672,1819,717"/>
+<area shape="poly" id="edge50_Node000036_Node000010" title=" " alt="" coords="489,773,689,790,817,796,958,799,1108,796,1262,787,1417,768,1567,740,1590,729,1634,715,1636,720,1592,734,1568,745,1418,774,1263,792,1108,802,958,804,817,802,688,795,488,778"/>
+<area shape="rect" id="Node000011" href="$classstateObservation_1_1CheckedItem.html" title=" " alt="" coords="7,733,204,794"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="219,761,303,761,303,766,219,766"/>
+<area shape="rect" id="Node000012" href="$classstateObservation_1_1CheckedItem.html" title=" " alt="" coords="5,853,206,914"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="193,844,333,784,335,789,195,849"/>
+<area shape="poly" id="edge16_Node000014_Node000012" title=" " alt="" coords="221,901,282,909,460,918,622,919,622,924,460,923,281,914,220,907"/>
+<area shape="rect" id="Node000013" href="$classstateObservation_1_1CheckedItem.html" title=" " alt="" coords="1131,889,1332,950"/>
+<area shape="poly" id="edge12_Node000005_Node000013" title=" " alt="" coords="1347,940,1403,943,1461,938,1517,922,1542,910,1566,893,1574,883,1578,873,1578,849,1577,824,1581,812,1589,799,1604,787,1608,791,1593,803,1585,814,1582,825,1583,849,1583,874,1579,886,1569,897,1545,914,1519,927,1462,943,1403,948,1347,945"/>
+<area shape="poly" id="edge13_Node000004_Node000014" title=" " alt="" coords="887,935,1112,960,1191,968,1265,980,1401,1010,1524,1040,1639,1063,1694,1070,1748,1071,1802,1068,1857,1057,1912,1039,1969,1012,2027,976,2088,930,2096,921,2100,911,2100,890,2100,868,2104,856,2112,845,2127,832,2130,836,2116,848,2108,858,2105,869,2105,890,2105,912,2101,923,2091,934,2030,981,1971,1017,1914,1044,1858,1062,1803,1073,1748,1077,1693,1075,1638,1068,1523,1045,1400,1015,1264,986,1190,974,1111,965,887,940"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="1631,813,1813,874"/>
+<area shape="poly" id="edge17_Node000004_Node000015" title=" " alt="" coords="1828,843,1954,841,2089,833,2121,828,2122,834,2090,838,1954,847,1828,848"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="1616,899,1828,943"/>
+<area shape="poly" id="edge18_Node000004_Node000016" title=" " alt="" coords="1844,925,1903,922,1966,914,2029,898,2088,873,2096,867,2100,860,2112,844,2133,832,2136,837,2115,848,2104,863,2100,870,2091,878,2031,903,1967,919,1904,928,1844,931"/>
+<area shape="rect" id="Node000017" href="$structstateObservation_1_1kine_1_1LocalKinematics.html" title="Class facilitating the manipulation of the local kinematics of a frame within another and the associa..." alt="" coords="1147,565,1316,610"/>
+<area shape="poly" id="edge19_Node000001_Node000017" title=" " alt="" coords="1309,558,1374,541,1535,515,1700,494,1864,479,2023,468,2307,456,2514,454,2514,459,2307,462,2024,473,1865,484,1701,500,1536,520,1376,546,1311,563"/>
+<area shape="poly" id="edge49_Node000036_Node000017" title=" " alt="" coords="1332,607,1625,671,1624,676,1330,612"/>
+<area shape="poly" id="edge20_Node000017_Node000018" title=" " alt="" coords="867,601,1146,589,1146,594,867,606"/>
+<area shape="poly" id="edge24_Node000001_Node000019" title=" " alt="" coords="2336,424,2515,444,2515,449,2335,430"/>
+<area shape="poly" id="edge25_Node000019_Node000020" title=" " alt="" coords="1833,429,2117,416,2117,422,1833,435"/>
+<area shape="rect" id="Node000021" href="$classstateObservation_1_1ZeroDelayObserver.html" title="Defines the base class of online zero delay observers. Zero delay observers are the classical state o..." alt="" coords="1127,460,1336,505"/>
+<area shape="poly" id="edge26_Node000020_Node000021" title=" " alt="" coords="1351,469,1626,443,1626,448,1351,474"/>
+<area shape="rect" id="Node000022" href="$classstateObservation_1_1ObserverBase.html" title="The base class for observers. The observer is destinated to any dynamical system with a vector state ..." alt="" coords="630,388,863,416"/>
+<area shape="poly" id="edge27_Node000021_Node000022" title=" " alt="" coords="879,416,1088,448,1133,457,1132,462,1087,453,878,421"/>
+<area shape="rect" id="Node000023" href="$classstateObservation_1_1IndexedMatrixT.html" title=" " alt="" coords="650,320,843,365"/>
+<area shape="poly" id="edge38_Node000020_Node000023" title=" " alt="" coords="858,332,1002,328,1180,332,1277,339,1375,350,1473,366,1568,388,1592,400,1627,411,1625,417,1590,405,1566,393,1472,371,1375,355,1276,344,1180,338,1002,334,858,337"/>
+<area shape="poly" id="edge28_Node000021_Node000023" title=" " alt="" coords="848,367,872,374,896,383,950,391,995,391,1038,394,1062,401,1089,415,1098,422,1102,431,1106,438,1113,446,1134,457,1131,462,1110,450,1102,442,1098,433,1094,426,1086,419,1060,406,1037,399,995,396,950,397,895,389,870,380,847,372"/>
+<area shape="rect" id="Node000024" href="$classstateObservation_1_1DebugItem.html" title=" " alt="" coords="282,156,495,217"/>
+<area shape="poly" id="edge29_Node000023_Node000024" title=" " alt="" coords="511,217,599,251,661,284,714,317,711,322,659,288,597,255,509,222"/>
+<area shape="rect" id="Node000033" href="$classstateObservation_1_1IndexedMatrixT.html" title=" " alt="" coords="895,101,1088,146"/>
+<area shape="poly" id="edge44_Node000033_Node000024" title=" " alt="" coords="510,166,519,165,720,144,895,129,895,134,720,149,519,170,511,171"/>
+<area shape="rect" id="Node000034" href="$classstateObservation_1_1IndexedMatrixT.html" title=" " alt="" coords="1375,164,1567,209"/>
+<area shape="poly" id="edge46_Node000034_Node000024" title=" " alt="" coords="510,184,1374,184,1374,189,510,189"/>
+<area shape="rect" id="Node000025" href="$classstateObservation_1_1IndexedMatrixArrayT.html" title=" " alt="" coords="650,440,843,485"/>
+<area shape="poly" id="edge30_Node000021_Node000025" title=" " alt="" coords="859,470,895,473,1126,479,1126,485,895,478,858,476"/>
+<area shape="rect" id="Node000026" href="$classstateObservation_1_1IndexedObjectArrayT.html" title="This class describes a structure that enables to store array of objects with time indexation." alt="" coords="290,241,487,302"/>
+<area shape="poly" id="edge31_Node000025_Node000026" title=" " alt="" coords="503,258,554,268,579,279,600,295,612,311,617,328,614,361,610,394,614,410,624,426,652,445,648,450,620,430,609,412,605,395,609,361,612,329,607,314,596,299,576,284,553,273,502,264"/>
+<area shape="rect" id="Node000027" href="$classstateObservation_1_1IndexedObjectArrayBase.html" title="This class describes a structure that enables to store array of objects with time indexation." alt="" coords="9,317,202,362"/>
+<area shape="poly" id="edge32_Node000026_Node000027" title=" " alt="" coords="215,311,288,293,290,298,217,316"/>
+<area shape="rect" id="Node000030" href="$classstateObservation_1_1IndexedInputArrayInterface.html" title="Class that DECLARES all the neccessary functions for the handling of an array of indexed inputs." alt="" coords="292,327,484,371"/>
+<area shape="poly" id="edge36_Node000030_Node000027" title=" " alt="" coords="217,341,292,343,291,348,217,346"/>
+<area shape="rect" id="Node000028" title=" " alt="" coords="10,258,201,286"/>
+<area shape="poly" id="edge33_Node000026_Node000028" title=" " alt="" coords="217,269,289,269,289,274,217,274"/>
+<area shape="rect" id="Node000029" title=" " alt="" coords="624,509,869,554"/>
+<area shape="poly" id="edge34_Node000021_Node000029" title=" " alt="" coords="885,525,984,519,1087,509,1126,503,1127,508,1088,514,985,524,885,531"/>
+<area shape="poly" id="edge35_Node000029_Node000030" title=" " alt="" coords="500,324,553,330,578,339,600,354,613,371,619,389,615,425,610,461,613,478,624,495,637,507,634,511,620,499,608,480,604,461,609,424,613,389,609,373,596,358,575,344,551,335,499,329"/>
+<area shape="rect" id="Node000031" href="$structstateObservation_1_1KalmanFilterBase_1_1optimizationContainer.html" title=" " alt="" coords="1112,391,1351,435"/>
+<area shape="poly" id="edge39_Node000020_Node000031" title=" " alt="" coords="1367,417,1626,430,1626,435,1366,422"/>
+<area shape="rect" id="Node000032" href="$structstateObservation_1_1ExtendedKalmanFilter_1_1Optimization.html" title=" " alt="" coords="1621,345,1823,390"/>
+<area shape="poly" id="edge42_Node000019_Node000032" title=" " alt="" coords="1839,384,1877,389,2002,400,2117,407,2117,412,2001,405,1876,394,1838,389"/>
+<area shape="poly" id="edge43_Node000001_Node000033" title=" " alt="" coords="1103,120,1470,117,2220,117,2302,117,2367,123,2397,132,2427,145,2459,164,2493,191,2520,218,2542,250,2577,318,2598,384,2609,434,2604,435,2593,385,2572,320,2538,252,2516,222,2489,195,2456,169,2425,150,2396,137,2366,129,2302,122,2220,122,1470,122,1103,125"/>
+<area shape="poly" id="edge45_Node000001_Node000034" title=" " alt="" coords="1583,184,2119,192,2369,202,2452,209,2492,217,2520,239,2543,266,2561,295,2577,326,2598,386,2609,434,2604,435,2593,388,2572,328,2557,298,2538,269,2516,243,2490,222,2451,214,2369,207,2119,198,1583,190"/>
+<area shape="rect" id="Node000035" href="$classstateObservation_1_1NoiseBase.html" title=" " alt="" coords="2114,858,2324,886"/>
+<area shape="poly" id="edge47_Node000001_Node000035" title=" " alt="" coords="2301,886,2348,889,2398,886,2446,874,2469,864,2489,850,2511,824,2530,784,2548,733,2564,676,2589,563,2604,479,2609,480,2595,564,2570,678,2553,734,2535,786,2515,827,2493,854,2471,869,2448,879,2398,891,2348,894,2300,891"/>
+<area shape="poly" id="edge48_Node000001_Node000036" title=" " alt="" coords="1834,699,2001,704,2193,703,2286,697,2370,686,2439,670,2490,648,2512,631,2531,610,2563,563,2587,517,2601,478,2606,480,2591,519,2568,566,2535,614,2515,635,2492,653,2441,675,2371,691,2286,702,2193,708,2001,710,1834,704"/>
 </map>

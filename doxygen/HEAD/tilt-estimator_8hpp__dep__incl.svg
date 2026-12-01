@@ -22,7 +22,7 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="tilt-estimator-humanoid_8hpp_source.html" target="_top" xlink:title=" ">
+<g id="a_Node000002"><a xlink:href="tilt-estimator-humanoid_8hpp.html" target="_top" xlink:title="Version of the Tilt Estimator that implements all the necessary functions to perform the estimation f...">
 <polygon fill="white" stroke="#666666" points="157,-46.25 0,-46.25 0,0 157,0 157,-46.25"/>
 <text text-anchor="start" x="8" y="-32.75" font-family="Helvetica,sans-Serif" font-size="10.00">/build/source/include</text>
 <text text-anchor="start" x="8" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">/state&#45;observation/observer</text>

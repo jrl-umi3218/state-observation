@@ -6,13 +6,9 @@ var classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynami
     [ "Optimization", "structstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem_1_1Optimization.html", null ],
     [ "IMUElasticLocalFrameDynamicalSystem", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#a3295497661403c9352ca12a931e6e8ce", null ],
     [ "~IMUElasticLocalFrameDynamicalSystem", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#abf191d7dee0f225f77983904d49003ad", null ],
-    [ "stateDynamics", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#a28070cbb750b534de6c514147927c80f", null ],
-    [ "stateDynamicsJacobian", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#a1012b2c102100ddc750ad022131d4223", null ],
-    [ "stateDynamicsJacobian", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#a39668f909b635d13f9ed4de0bfaff3f6", null ],
+    [ "stateDynamics", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#a9be6bc768ec6c20530aa1634d3612339", null ],
     [ "setFDstep", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#af1cba223c271985dc460ab87e1c5a76f", null ],
-    [ "measureDynamics", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#ab206d5f504aaaef06fca963e2640d84b", null ],
-    [ "measureDynamicsJacobian", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#a0ba8aed12fcc9395472fa5bb650a4620", null ],
-    [ "measureDynamicsJacobian", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#aed6391cd10a0d516e0c459f5262c93b9", null ],
+    [ "measureDynamics", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#abb30f7ecc31a2ed2c1534a01081bd7b7", null ],
     [ "setProcessNoise", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#a77603cb51526d5a82207896af5d6af00", null ],
     [ "resetProcessNoise", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#aaed289221d4ab00cb4239eea46d09cef", null ],
     [ "getProcessNoise", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#a8b945041e5697e30e82062f8cf0e6cfc", null ],
@@ -25,5 +21,6 @@ var classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynami
     [ "setInputSize", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#a72db9b513794c5a3ad80d4fea3f10c25", null ],
     [ "getMeasurementSize", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#ace6b4d15586044cda9fcb3c9453748c8", null ],
     [ "setContactsNumber", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#a23069971df1d5c994dff2f0e53a9caa4", null ],
-    [ "getContactsNumber", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#ab2cf8b61e7d76093c723dc2da8774eba", null ]
+    [ "getContactsNumber", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#ab2cf8b61e7d76093c723dc2da8774eba", null ],
+    [ "checkInputvector", "classstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem.html#a2932af66a66ed0d1dc970a3a37445384", null ]
 ];

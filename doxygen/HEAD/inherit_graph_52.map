@@ -1,7 +1,5 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,36,115,64"/>
-<area shape="rect" id="Node000001" href="$structstateObservation_1_1EigenType.html" title=" " alt="" coords="163,5,408,33"/>
-<area shape="poly" id="edge45_Node000000_Node000001" title=" " alt="" coords="130,38,179,31,180,36,131,43"/>
-<area shape="rect" id="Node000002" href="$structstateObservation_1_1MatrixType.html" title=" " alt="" coords="194,57,377,102"/>
-<area shape="poly" id="edge46_Node000000_Node000002" title=" " alt="" coords="130,56,194,65,193,70,130,62"/>
+<area shape="rect" id="Node000000" href="$structstateObservation_1_1measurements_1_1Sensor.html" title="Class containing the information of a sensor to facilitate its handling." alt="" coords="5,5,245,50"/>
+<area shape="rect" id="Node000001" href="$structstateObservation_1_1measurements_1_1IMU.html" title="Class containing the information of an IMU." alt="" coords="293,14,566,42"/>
+<area shape="poly" id="edge64_Node000000_Node000001" title=" " alt="" coords="260,25,292,25,292,30,260,30"/>
 </map>

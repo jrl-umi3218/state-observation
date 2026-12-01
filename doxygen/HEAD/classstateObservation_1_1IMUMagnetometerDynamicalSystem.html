@@ -123,10 +123,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a16cc37f7d92bd6ac29357933f637a416" id="r_a16cc37f7d92bd6ac29357933f637a416"><td class="memItemLeft"><a id="a16cc37f7d92bd6ac29357933f637a416" name="a16cc37f7d92bd6ac29357933f637a416"></a>
 virtual&#160;</td><td class="memItemRight"><b>~IMUMagnetometerDynamicalSystem</b> ()</td></tr>
 <tr class="memdesc:a16cc37f7d92bd6ac29357933f637a416"><td class="mdescLeft">&#160;</td><td class="mdescRight">The virtual destructor. <br /></td></tr>
-<tr class="memitem:a9bbf84c3905c5c4ec55d4636400396ca" id="r_a9bbf84c3905c5c4ec55d4636400396ca"><td class="memItemLeft">virtual <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9bbf84c3905c5c4ec55d4636400396ca">stateDynamics</a> (const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;x, const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;u, TimeIndex k)</td></tr>
-<tr class="memdesc:a9bbf84c3905c5c4ec55d4636400396ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Description of the state dynamics.  <br /></td></tr>
-<tr class="memitem:a97785ac511307120875aa044b949c1db" id="r_a97785ac511307120875aa044b949c1db"><td class="memItemLeft">virtual <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#a97785ac511307120875aa044b949c1db">measureDynamics</a> (const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;x, const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;u, TimeIndex k)</td></tr>
-<tr class="memdesc:a97785ac511307120875aa044b949c1db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Description of the sensor's dynamics.  <br /></td></tr>
+<tr class="memitem:ae5850e862258a4d5bf42f7d321ec807b" id="r_ae5850e862258a4d5bf42f7d321ec807b"><td class="memItemLeft">virtual <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae5850e862258a4d5bf42f7d321ec807b">stateDynamics</a> (const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;x, const <a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;u, TimeIndex k)</td></tr>
+<tr class="memdesc:ae5850e862258a4d5bf42f7d321ec807b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Description of the state dynamics.  <br /></td></tr>
+<tr class="memitem:a36d104effd7995b711ae24b24985a209" id="r_a36d104effd7995b711ae24b24985a209"><td class="memItemLeft">virtual <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#a36d104effd7995b711ae24b24985a209">measureDynamics</a> (const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;x, const <a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;u, TimeIndex k)</td></tr>
+<tr class="memdesc:a36d104effd7995b711ae24b24985a209"><td class="mdescLeft">&#160;</td><td class="mdescRight">Description of the sensor's dynamics.  <br /></td></tr>
 <tr class="memitem:ac56845ec6b4efe006f52dd926a080251" id="r_ac56845ec6b4efe006f52dd926a080251"><td class="memItemLeft"><a id="ac56845ec6b4efe006f52dd926a080251" name="ac56845ec6b4efe006f52dd926a080251"></a>
 virtual void&#160;</td><td class="memItemRight"><b>setProcessNoise</b> (<a class="el" href="classstateObservation_1_1NoiseBase.html">NoiseBase</a> *)</td></tr>
 <tr class="memdesc:ac56845ec6b4efe006f52dd926a080251"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a noise which disturbs the state dynamics. <br /></td></tr>
@@ -150,8 +150,9 @@ virtual void&#160;</td><td class="memItemRight"><b>setSamplingPeriod</b> (double
 <tr class="memdesc:a2b11d57ad2f80719820ffa0f8a7eff76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the period of the time discretization. <br /></td></tr>
 <tr class="memitem:a5d78f6b1ddc6fb372250ef2d9b05d1de" id="r_a5d78f6b1ddc6fb372250ef2d9b05d1de"><td class="memItemLeft">virtual Index&#160;</td><td class="memItemRight"><a class="el" href="#a5d78f6b1ddc6fb372250ef2d9b05d1de">getStateSize</a> () const</td></tr>
 <tr class="memdesc:a5d78f6b1ddc6fb372250ef2d9b05d1de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the state size.  <br /></td></tr>
-<tr class="memitem:a28ed092f2752b99dd55296db86fa1148" id="r_a28ed092f2752b99dd55296db86fa1148"><td class="memItemLeft">virtual Index&#160;</td><td class="memItemRight"><a class="el" href="#a28ed092f2752b99dd55296db86fa1148">getInputSize</a> () const</td></tr>
-<tr class="memdesc:a28ed092f2752b99dd55296db86fa1148"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the input size.  <br /></td></tr>
+<tr class="memitem:a28ed092f2752b99dd55296db86fa1148" id="r_a28ed092f2752b99dd55296db86fa1148"><td class="memItemLeft"><a id="a28ed092f2752b99dd55296db86fa1148" name="a28ed092f2752b99dd55296db86fa1148"></a>
+virtual Index&#160;</td><td class="memItemRight"><b>getInputSize</b> () const</td></tr>
+<tr class="memdesc:a28ed092f2752b99dd55296db86fa1148"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the input size. <br /></td></tr>
 <tr class="memitem:a03a52eabca771b58dd066771d9f82293" id="r_a03a52eabca771b58dd066771d9f82293"><td class="memItemLeft">virtual Index&#160;</td><td class="memItemRight"><a class="el" href="#a03a52eabca771b58dd066771d9f82293">getMeasurementSize</a> () const</td></tr>
 <tr class="memdesc:a03a52eabca771b58dd066771d9f82293"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the measurement size.  <br /></td></tr>
 <tr class="inherit_header pub_methods_classstateObservation_1_1DynamicalSystemFunctorBase"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classstateObservation_1_1DynamicalSystemFunctorBase')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classstateObservation_1_1DynamicalSystemFunctorBase.html">stateObservation::DynamicalSystemFunctorBase</a></td></tr>
@@ -159,9 +160,6 @@ virtual void&#160;</td><td class="memItemRight"><b>setSamplingPeriod</b> (double
 <tr class="memitem:a19cacc00d10142b38482df979978edff inherit pub_methods_classstateObservation_1_1DynamicalSystemFunctorBase" id="r_a19cacc00d10142b38482df979978edff"><td class="memItemLeft">
 virtual bool&#160;</td><td class="memItemRight"><b>checkStateVector</b> (const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;)</td></tr>
 <tr class="memdesc:a19cacc00d10142b38482df979978edff inherit pub_methods_classstateObservation_1_1DynamicalSystemFunctorBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a boolean answer on whether or not the vector is correctly sized to be a state vector. <br /></td></tr>
-<tr class="memitem:a1ad0bae34da167558bfbe9eb6a62d2e7 inherit pub_methods_classstateObservation_1_1DynamicalSystemFunctorBase" id="r_a1ad0bae34da167558bfbe9eb6a62d2e7"><td class="memItemLeft">
-virtual bool&#160;</td><td class="memItemRight"><b>checkInputvector</b> (const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;)</td></tr>
-<tr class="memdesc:a1ad0bae34da167558bfbe9eb6a62d2e7 inherit pub_methods_classstateObservation_1_1DynamicalSystemFunctorBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a boolean answer on whether or not the vector is correctly sized to be an input vector. <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-types" class="groupheader"><a id="pro-types" name="pro-types"></a>
 Protected Types</h2></td></tr>
@@ -173,7 +171,6 @@ Protected Member Functions</h2></td></tr>
 <a class="el" href="namespacestateObservation.html#a1d5e7448fab378f14e92403b1c2ef5b2">Quaternion</a>&#160;</td><td class="memItemRight"><b>computeQuaternion_</b> (const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;x)</td></tr>
 <tr class="inherit_header pro_methods_classstateObservation_1_1DynamicalSystemFunctorBase"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_classstateObservation_1_1DynamicalSystemFunctorBase')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="classstateObservation_1_1DynamicalSystemFunctorBase.html">stateObservation::DynamicalSystemFunctorBase</a></td></tr>
 <tr class="memitem:a0c70dc0e02a1ac622dedb9b7e3ea46eb inherit pro_methods_classstateObservation_1_1DynamicalSystemFunctorBase" id="r_a0c70dc0e02a1ac622dedb9b7e3ea46eb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1DynamicalSystemFunctorBase.html#a0c70dc0e02a1ac622dedb9b7e3ea46eb">assertStateVector_</a> (const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;v)</td></tr>
-<tr class="memitem:a4962de04466ce7c01607616bcf858f23 inherit pro_methods_classstateObservation_1_1DynamicalSystemFunctorBase" id="r_a4962de04466ce7c01607616bcf858f23"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1DynamicalSystemFunctorBase.html#a4962de04466ce7c01607616bcf858f23">assertInputVector_</a> (const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;v)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -219,8 +216,8 @@ Static Protected Attributes</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a9bbf84c3905c5c4ec55d4636400396ca" name="a9bbf84c3905c5c4ec55d4636400396ca"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9bbf84c3905c5c4ec55d4636400396ca">&#9670;&#160;</a></span>stateDynamics()</h2>
+<a id="ae5850e862258a4d5bf42f7d321ec807b" name="ae5850e862258a4d5bf42f7d321ec807b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5850e862258a4d5bf42f7d321ec807b">&#9670;&#160;</a></span>stateDynamics()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -236,7 +233,7 @@ Static Protected Attributes</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -253,12 +250,12 @@ Static Protected Attributes</h2></td></tr>
 
 <p>Description of the state dynamics. </p>
 
-<p>Implements <a class="el" href="classstateObservation_1_1DynamicalSystemFunctorBase.html#a2aec1446623d5e4a48ede51a42613336">stateObservation::DynamicalSystemFunctorBase</a>.</p>
+<p>Implements <a class="el" href="classstateObservation_1_1DynamicalSystemFunctorBase.html#afac6366cb651529e70990d956d9ffb04">stateObservation::DynamicalSystemFunctorBase</a>.</p>
 
 </div>
 </div>
-<a id="a97785ac511307120875aa044b949c1db" name="a97785ac511307120875aa044b949c1db"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a97785ac511307120875aa044b949c1db">&#9670;&#160;</a></span>measureDynamics()</h2>
+<a id="a36d104effd7995b711ae24b24985a209" name="a36d104effd7995b711ae24b24985a209"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36d104effd7995b711ae24b24985a209">&#9670;&#160;</a></span>measureDynamics()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -274,7 +271,7 @@ Static Protected Attributes</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>u</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -291,7 +288,7 @@ Static Protected Attributes</h2></td></tr>
 
 <p>Description of the sensor's dynamics. </p>
 
-<p>Implements <a class="el" href="classstateObservation_1_1DynamicalSystemFunctorBase.html#a93b0edd8994ad074f16164ac94e00095">stateObservation::DynamicalSystemFunctorBase</a>.</p>
+<p>Implements <a class="el" href="classstateObservation_1_1DynamicalSystemFunctorBase.html#a97bc1aac3bce441b889c1c97f880876e">stateObservation::DynamicalSystemFunctorBase</a>.</p>
 
 </div>
 </div>
@@ -321,35 +318,6 @@ Static Protected Attributes</h2></td></tr>
 <p>Gets the state size. </p>
 
 <p>Implements <a class="el" href="classstateObservation_1_1DynamicalSystemFunctorBase.html#a52ba3d885f06f68288e9fb34bb651426">stateObservation::DynamicalSystemFunctorBase</a>.</p>
-
-</div>
-</div>
-<a id="a28ed092f2752b99dd55296db86fa1148" name="a28ed092f2752b99dd55296db86fa1148"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a28ed092f2752b99dd55296db86fa1148">&#9670;&#160;</a></span>getInputSize()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual Index stateObservation::IMUMagnetometerDynamicalSystem::getInputSize </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Gets the input size. </p>
-
-<p>Implements <a class="el" href="classstateObservation_1_1DynamicalSystemFunctorBase.html#a5b0d05b8032d2891a6b79dd5ae2fb233">stateObservation::DynamicalSystemFunctorBase</a>.</p>
 
 </div>
 </div>

@@ -127,6 +127,11 @@ Classes</h2></td></tr>
 <tr class="memitem:GaussianWhiteNoise" id="r_GaussianWhiteNoise"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1GaussianWhiteNoise.html">GaussianWhiteNoise</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The class derivates the <a class="el" href="classstateObservation_1_1NoiseBase.html">NoiseBase</a> class to implement a gaussian white noise with a given covariance matrix, and bias.  <a href="classstateObservation_1_1GaussianWhiteNoise.html#details">More...</a><br /></td></tr>
 <tr class="memitem:NoiseBase" id="r_NoiseBase"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1NoiseBase.html">NoiseBase</a></td></tr>
+<tr class="memitem:DelayedMeasurementComplemFilter" id="r_DelayedMeasurementComplemFilter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1DelayedMeasurementComplemFilter.html">DelayedMeasurementComplemFilter</a></td></tr>
+<tr class="memitem:AsynchronousDataBase" id="r_AsynchronousDataBase"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1AsynchronousDataBase.html">AsynchronousDataBase</a></td></tr>
+<tr class="memitem:AsynchronousDataMapBase" id="r_AsynchronousDataMapBase"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1AsynchronousDataMapBase.html">AsynchronousDataMapBase</a></td></tr>
+<tr class="memitem:AsynchronousDataMapT" id="r_AsynchronousDataMapT"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structstateObservation_1_1AsynchronousDataMapT.html">AsynchronousDataMapT</a></td></tr>
+<tr class="memitem:DelayedMeasurementObserver" id="r_DelayedMeasurementObserver"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1DelayedMeasurementObserver.html">DelayedMeasurementObserver</a></td></tr>
 <tr class="memitem:ExtendedKalmanFilter" id="r_ExtendedKalmanFilter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ExtendedKalmanFilter.html">ExtendedKalmanFilter</a></td></tr>
 <tr class="memitem:KalmanFilterBase" id="r_KalmanFilterBase"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1KalmanFilterBase.html">KalmanFilterBase</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">It mostly implements the equations of Kalman filtering It is suitablle by derivation to be used incases of Linear, linearized and extended Kalman filtering. It may be derived to unscented Kalman filtering, but non-straighforwardly because the state vector is modified. This class requires to be derived to overload the update routine and the measurements simulation routine.  <a href="classstateObservation_1_1KalmanFilterBase.html#details">More...</a><br /></td></tr>
@@ -138,6 +143,7 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version of the Tilt Estimator for humanoid robots.  <a href="classstateObservation_1_1TiltEstimatorHumanoid.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TiltEstimator" id="r_TiltEstimator"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1TiltEstimator.html">TiltEstimator</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Description is pending.  <a href="classstateObservation_1_1TiltEstimator.html#details">More...</a><br /></td></tr>
+<tr class="memitem:WaikoHumanoid" id="r_WaikoHumanoid"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1WaikoHumanoid.html">WaikoHumanoid</a></td></tr>
 <tr class="memitem:ZeroDelayObserver" id="r_ZeroDelayObserver"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html">ZeroDelayObserver</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines the base class of online zero delay observers. Zero delay observers are the classical state observers where input and state values at instant k and the measurement value at instant k+1 are enough to provide the estimation of the state at instant k+1. This class mostly defines the data structures for storing the vectors, it describes the set routines and the observation loop mechanism. It requires to be derviated to implement the new <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a119876dcaefcb6061cef80f2353b8ebd">oneStepEstimation_()</a> method.  <a href="classstateObservation_1_1ZeroDelayObserver.html#details">More...</a><br /></td></tr>
 <tr class="memitem:AccelerometerGyrometerMagnetometer" id="r_AccelerometerGyrometerMagnetometer"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1AccelerometerGyrometerMagnetometer.html">AccelerometerGyrometerMagnetometer</a></td></tr>
@@ -172,8 +178,21 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Additional checker that allows to check for the presence of NaN values in the item.  <a href="structstateObservation_1_1CheckNaN.html#details">More...</a><br /></td></tr>
 <tr class="memitem:IndexedMatrixT" id="r_IndexedMatrixT"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1IndexedMatrixT.html">IndexedMatrixT</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">This class describes a structure composed by a matrix of a given size and a time-index parameter. It can tell also if it is initialized or not.  <a href="classstateObservation_1_1IndexedMatrixT.html#details">More...</a><br /></td></tr>
+<tr class="memitem:IndexedObjectArrayBase" id="r_IndexedObjectArrayBase"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1IndexedObjectArrayBase.html">IndexedObjectArrayBase</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">This class describes a structure that enables to store array of objects with time indexation.  <a href="classstateObservation_1_1IndexedObjectArrayBase.html#details">More...</a><br /></td></tr>
+<tr class="memitem:IndexedObjectArrayT" id="r_IndexedObjectArrayT"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1IndexedObjectArrayT.html">IndexedObjectArrayT</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">This class describes a structure that enables to store array of objects with time indexation.  <a href="classstateObservation_1_1IndexedObjectArrayT.html#details">More...</a><br /></td></tr>
+<tr class="memitem:InputBase" id="r_InputBase"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base class for inputs, necessary to do polymorphism.  <a href="classstateObservation_1_1InputBase.html#details">More...</a><br /></td></tr>
+<tr class="memitem:InputT" id="r_InputT"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1InputT.html">InputT</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Input with specified type.  <a href="classstateObservation_1_1InputT.html#details">More...</a><br /></td></tr>
+<tr class="memitem:VectorInput" id="r_VectorInput"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1VectorInput.html">VectorInput</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Input as a <a class="el" href="#af12c1d00c2ef533fe40f8ceb1b45ef0d" title="Dynamic sized scalar vector.">Vector</a> object, commonly used within observers.  <a href="classstateObservation_1_1VectorInput.html#details">More...</a><br /></td></tr>
+<tr class="memitem:IndexedInputArrayInterface" id="r_IndexedInputArrayInterface"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1IndexedInputArrayInterface.html">IndexedInputArrayInterface</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Class that DECLARES all the neccessary functions for the handling of an array of indexed inputs.  <a href="classstateObservation_1_1IndexedInputArrayInterface.html#details">More...</a><br /></td></tr>
+<tr class="memitem:IndexedInputArrayT" id="r_IndexedInputArrayT"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1IndexedInputArrayT.html">IndexedInputArrayT</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Array of type-specified indexed input objects. Uses polymorphism to manage the list for any input type.  <a href="classstateObservation_1_1IndexedInputArrayT.html#details">More...</a><br /></td></tr>
 <tr class="memitem:IndexedMatrixArrayT" id="r_IndexedMatrixArrayT"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1IndexedMatrixArrayT.html">IndexedMatrixArrayT</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">This class describes a structure that enables to store array of matrices with time indexation.  <a href="classstateObservation_1_1IndexedMatrixArrayT.html#details">More...</a><br /></td></tr>
 <tr class="memitem:StateVectorArithmetics" id="r_StateVectorArithmetics"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1StateVectorArithmetics.html">StateVectorArithmetics</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">This class is used to customize the way the difference between measurements, the state update function and the differentiation are performed. default is the usual natual arithmetics. overload any ohter one.  <a href="classstateObservation_1_1StateVectorArithmetics.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
@@ -234,6 +253,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:aecc3c0d59b6a43528535cda30241c60b" id="r_aecc3c0d59b6a43528535cda30241c60b"><td class="memItemLeft">typedef <a class="el" href="classstateObservation_1_1IndexedMatrixT.html">IndexedMatrixT</a>&lt; <a class="el" href="#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aecc3c0d59b6a43528535cda30241c60b">IndexedVector</a></td></tr>
 <tr class="memitem:af39a8e5d3c97c8eb21a0c0b7927cd3f3" id="r_af39a8e5d3c97c8eb21a0c0b7927cd3f3"><td class="memItemLeft">typedef <a class="el" href="classstateObservation_1_1IndexedMatrixT.html">IndexedMatrixT</a>&lt; <a class="el" href="#a48b631a657b372795575083586eed2b7">Vector3</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#af39a8e5d3c97c8eb21a0c0b7927cd3f3">IndexedVector3</a></td></tr>
 <tr class="memitem:ae78b1feb9855ad5095cc7022d16e113e" id="r_ae78b1feb9855ad5095cc7022d16e113e"><td class="memItemLeft">typedef <a class="el" href="classstateObservation_1_1IndexedMatrixT.html">IndexedMatrixT</a>&lt; <a class="el" href="#a76df2159abbf28e45b50358d0edab068">Matrix3</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ae78b1feb9855ad5095cc7022d16e113e">IndexedMatrix3</a></td></tr>
+<tr class="memitem:a545b75508420c8ecd3a28d99da7b67ce" id="r_a545b75508420c8ecd3a28d99da7b67ce"><td class="memItemLeft">typedef <a class="el" href="classstateObservation_1_1IndexedInputArrayT.html">IndexedInputArrayT</a>&lt; <a class="el" href="classstateObservation_1_1VectorInput.html">VectorInput</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a545b75508420c8ecd3a28d99da7b67ce">IndexedInputVectorArray</a></td></tr>
 <tr class="memitem:ac4b880b33f3bc814528573f04fee8ac0" id="r_ac4b880b33f3bc814528573f04fee8ac0"><td class="memItemLeft">typedef <a class="el" href="classstateObservation_1_1IndexedMatrixArrayT.html">IndexedMatrixArrayT</a>&lt; <a class="el" href="#a8075b3a5e1c85f87c8e5c05b60100f1d">Matrix</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac4b880b33f3bc814528573f04fee8ac0">IndexedMatrixArray</a></td></tr>
 <tr class="memitem:a733f901496c8fff9609bec77ff52449e" id="r_a733f901496c8fff9609bec77ff52449e"><td class="memItemLeft">typedef <a class="el" href="classstateObservation_1_1IndexedMatrixArrayT.html">IndexedMatrixArrayT</a>&lt; <a class="el" href="#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a733f901496c8fff9609bec77ff52449e">IndexedVectorArray</a></td></tr>
 <tr class="memitem:a46bb38981df914761d0d3dbab83a0f49" id="r_a46bb38981df914761d0d3dbab83a0f49"><td class="memItemLeft">typedef boost::timer::auto_cpu_timer&#160;</td><td class="memItemRight"><a class="el" href="#a46bb38981df914761d0d3dbab83a0f49">auto_cpu_timer</a></td></tr>
@@ -242,10 +262,22 @@ Typedefs</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a32e31a2cbb7c1c286896bea426ed67d6" id="r_a32e31a2cbb7c1c286896bea426ed67d6"><td class="memTemplParams" colspan="2"><a id="a32e31a2cbb7c1c286896bea426ed67d6" name="a32e31a2cbb7c1c286896bea426ed67d6"></a>
+template&lt;typename DataType&gt; </td></tr>
+<tr class="memitem:a32e31a2cbb7c1c286896bea426ed67d6 template"><td class="memItemLeft">DataType &amp;&#160;</td><td class="memItemRight"><b>convert_async_data</b> (<a class="el" href="classstateObservation_1_1AsynchronousDataBase.html">AsynchronousDataBase</a> &amp;u)</td></tr>
+<tr class="memitem:a4cc9578ab33dd5cf24ac6b03ddcd0085" id="r_a4cc9578ab33dd5cf24ac6b03ddcd0085"><td class="memTemplParams" colspan="2"><a id="a4cc9578ab33dd5cf24ac6b03ddcd0085" name="a4cc9578ab33dd5cf24ac6b03ddcd0085"></a>
+template&lt;typename DataType&gt; </td></tr>
+<tr class="memitem:a4cc9578ab33dd5cf24ac6b03ddcd0085 template"><td class="memItemLeft">const DataType &amp;&#160;</td><td class="memItemRight"><b>convert_async_data</b> (const <a class="el" href="classstateObservation_1_1AsynchronousDataBase.html">AsynchronousDataBase</a> &amp;u)</td></tr>
 <tr class="memitem:a1ed26cd92da35780dbd4271037b59702" id="r_a1ed26cd92da35780dbd4271037b59702"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1ed26cd92da35780dbd4271037b59702">isApprox</a> (double a, double b, double relativePrecision=<a class="el" href="definitions_8hpp.html#abfc17bdd160f33df2c6825afc60e4d1d">cst::epsilon1</a>)</td></tr>
 <tr class="memdesc:a1ed26cd92da35780dbd4271037b59702"><td class="mdescLeft">&#160;</td><td class="mdescRight">checks if two scalars have approximately the same value up to a given relative precision  <br /></td></tr>
 <tr class="memitem:a3129c02470e794b1c530f618768cfcfd" id="r_a3129c02470e794b1c530f618768cfcfd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3129c02470e794b1c530f618768cfcfd">isApproxAbs</a> (double a, double b, double absolutePrecision=<a class="el" href="definitions_8hpp.html#abfc17bdd160f33df2c6825afc60e4d1d">cst::epsilon1</a>)</td></tr>
 <tr class="memdesc:a3129c02470e794b1c530f618768cfcfd"><td class="mdescLeft">&#160;</td><td class="mdescRight">checks if two scalars have approximately the same value up to a given absolute precision  <br /></td></tr>
+<tr class="memitem:aadd2570c8d6e4bd6b650f6f44c506006" id="r_aadd2570c8d6e4bd6b650f6f44c506006"><td class="memTemplParams" colspan="2"><a id="aadd2570c8d6e4bd6b650f6f44c506006" name="aadd2570c8d6e4bd6b650f6f44c506006"></a>
+template&lt;typename InputType&gt; </td></tr>
+<tr class="memitem:aadd2570c8d6e4bd6b650f6f44c506006 template"><td class="memItemLeft">InputType &amp;&#160;</td><td class="memItemRight"><b>convert_input</b> (<a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;u)</td></tr>
+<tr class="memitem:ae53d66f54bd526bdd51a1e6fd9ea68f4" id="r_ae53d66f54bd526bdd51a1e6fd9ea68f4"><td class="memTemplParams" colspan="2"><a id="ae53d66f54bd526bdd51a1e6fd9ea68f4" name="ae53d66f54bd526bdd51a1e6fd9ea68f4"></a>
+template&lt;typename InputType&gt; </td></tr>
+<tr class="memitem:ae53d66f54bd526bdd51a1e6fd9ea68f4 template"><td class="memItemLeft">const InputType &amp;&#160;</td><td class="memItemRight"><b>convert_input</b> (const <a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;u)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -273,7 +305,7 @@ Variables</h2></td></tr>
 
 <p>Dynamic sized scalar vector. </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00076">76</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00077">77</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -291,7 +323,7 @@ Variables</h2></td></tr>
 
 <p>1D <a class="el" href="#af12c1d00c2ef533fe40f8ceb1b45ef0d" title="Dynamic sized scalar vector.">Vector</a> </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00079">79</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00080">80</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -309,7 +341,7 @@ Variables</h2></td></tr>
 
 <p>2d <a class="el" href="#af12c1d00c2ef533fe40f8ceb1b45ef0d" title="Dynamic sized scalar vector.">Vector</a> </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00082">82</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00083">83</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -327,7 +359,7 @@ Variables</h2></td></tr>
 
 <p>3D vector </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00085">85</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00086">86</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -345,7 +377,7 @@ Variables</h2></td></tr>
 
 <p>3D vector unaligned </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00088">88</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00089">89</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -363,7 +395,7 @@ Variables</h2></td></tr>
 
 <p>4D vector </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00091">91</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00092">92</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -381,7 +413,7 @@ Variables</h2></td></tr>
 
 <p>5D vector </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00094">94</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00095">95</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -399,7 +431,7 @@ Variables</h2></td></tr>
 
 <p>6D vector </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00097">97</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00098">98</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -417,7 +449,7 @@ Variables</h2></td></tr>
 
 <p>Dynamic sized <a class="el" href="#a8075b3a5e1c85f87c8e5c05b60100f1d" title="Dynamic sized Matrix.">Matrix</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00100">100</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00101">101</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -435,7 +467,7 @@ Variables</h2></td></tr>
 
 <p>1D scalar <a class="el" href="#a8075b3a5e1c85f87c8e5c05b60100f1d" title="Dynamic sized Matrix.">Matrix</a> </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00103">103</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00104">104</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -453,7 +485,7 @@ Variables</h2></td></tr>
 
 <p>2D scalar <a class="el" href="#a8075b3a5e1c85f87c8e5c05b60100f1d" title="Dynamic sized Matrix.">Matrix</a> </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00106">106</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00107">107</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -471,7 +503,7 @@ Variables</h2></td></tr>
 
 <p>3x3 Scalar <a class="el" href="#a8075b3a5e1c85f87c8e5c05b60100f1d" title="Dynamic sized Matrix.">Matrix</a> </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00109">109</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00110">110</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -489,7 +521,7 @@ Variables</h2></td></tr>
 
 <p>3x3 Scalar <a class="el" href="#a8075b3a5e1c85f87c8e5c05b60100f1d" title="Dynamic sized Matrix.">Matrix</a> Unaligned </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00112">112</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00113">113</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -507,7 +539,7 @@ Variables</h2></td></tr>
 
 <p>4x4 Scalar <a class="el" href="#a8075b3a5e1c85f87c8e5c05b60100f1d" title="Dynamic sized Matrix.">Matrix</a> </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00115">115</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00116">116</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -525,7 +557,7 @@ Variables</h2></td></tr>
 
 <p>5x5 Scalar <a class="el" href="#a8075b3a5e1c85f87c8e5c05b60100f1d" title="Dynamic sized Matrix.">Matrix</a> </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00118">118</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00119">119</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -543,7 +575,7 @@ Variables</h2></td></tr>
 
 <p>6x6 Scalar <a class="el" href="#a8075b3a5e1c85f87c8e5c05b60100f1d" title="Dynamic sized Matrix.">Matrix</a> </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00121">121</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00122">122</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -561,7 +593,7 @@ Variables</h2></td></tr>
 
 <p>12x12 scalar <a class="el" href="#a8075b3a5e1c85f87c8e5c05b60100f1d" title="Dynamic sized Matrix.">Matrix</a> </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00124">124</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00125">125</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -579,7 +611,7 @@ Variables</h2></td></tr>
 
 <p><a class="el" href="#a1d5e7448fab378f14e92403b1c2ef5b2" title="Quaternion.">Quaternion</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00127">127</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00128">128</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -597,7 +629,7 @@ Variables</h2></td></tr>
 
 <p><a class="el" href="#a1d5e7448fab378f14e92403b1c2ef5b2" title="Quaternion.">Quaternion</a> Unaligned. </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00130">130</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00131">131</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -615,7 +647,7 @@ Variables</h2></td></tr>
 
 <p>Euler Axis/Angle representation of orientation. </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00133">133</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00134">134</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -633,7 +665,7 @@ Variables</h2></td></tr>
 
 <p>2D rotations </p>
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00136">136</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00137">137</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -649,7 +681,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00138">138</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00139">139</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -665,7 +697,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00139">139</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00140">140</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -681,7 +713,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00140">140</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00141">141</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -697,7 +729,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00453">453</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00454">454</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -713,7 +745,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00454">454</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00455">455</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -729,7 +761,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00455">455</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00456">456</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -745,7 +777,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00456">456</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00457">457</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -761,7 +793,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00457">457</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00458">458</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -777,7 +809,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00458">458</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00459">459</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -793,7 +825,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00514">514</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00515">515</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -809,7 +841,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00515">515</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00516">516</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -825,7 +857,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00516">516</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00517">517</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -841,7 +873,23 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00517">517</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00518">518</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a545b75508420c8ecd3a28d99da7b67ce" name="a545b75508420c8ecd3a28d99da7b67ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a545b75508420c8ecd3a28d99da7b67ce">&#9670;&#160;</a></span>IndexedInputVectorArray</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef <a class="el" href="classstateObservation_1_1IndexedInputArrayT.html">IndexedInputArrayT</a>&lt;<a class="el" href="classstateObservation_1_1VectorInput.html">VectorInput</a>&gt; stateObservation::IndexedInputVectorArray</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00917">917</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -857,7 +905,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00658">658</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00969">969</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -873,7 +921,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00659">659</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00970">970</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -889,7 +937,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00694">694</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l01011">1011</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -905,7 +953,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00695">695</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l01012">1012</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -921,7 +969,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00696">696</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l01013">1013</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -1041,7 +1089,7 @@ false they are not </dd></dl>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00143">143</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00144">144</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>
@@ -1059,7 +1107,7 @@ template&lt;typename T, const T defaultValue&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00222">222</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="definitions_8hpp_source.html#l00223">223</a> of file <a class="el" href="definitions_8hpp_source.html">definitions.hpp</a>.</p>
 
 </div>
 </div>

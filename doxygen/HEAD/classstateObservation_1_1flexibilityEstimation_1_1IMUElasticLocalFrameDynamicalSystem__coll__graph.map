@@ -6,11 +6,11 @@
 <area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1224,200,1381,200,1381,205,1224,205"/>
 <area shape="rect" id="Node000004" href="$classstateObservation_1_1AlgebraicSensor.html" title="The base class for algebraic sensors. Algebraic sensors are sensors which depend only on the state va..." alt="" coords="581,136,784,181"/>
 <area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="799,168,972,187,971,192,799,173"/>
-<area shape="rect" id="Node000005" href="$classstateObservation_1_1SensorBase.html" title="The base class for sensors. This must be derived to implement a sensor." alt="" coords="314,130,531,158"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="547,148,581,150,581,155,546,153"/>
-<area shape="rect" id="Node000006" href="$classstateObservation_1_1NoiseBase.html" title=" " alt="" coords="5,102,216,130"/>
-<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="231,97,324,89,421,85,1092,85,1139,87,1187,93,1280,114,1365,141,1435,168,1433,173,1363,146,1279,119,1186,99,1139,93,1092,90,421,90,324,94,231,102"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="232,128,240,129,313,135,313,140,239,134,231,133"/>
+<area shape="rect" id="Node000005" href="$classstateObservation_1_1SensorBase.html" title="The base class for sensors. This must be derived to implement a sensor." alt="" coords="314,134,531,162"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="547,150,581,152,581,157,546,155"/>
+<area shape="rect" id="Node000006" href="$classstateObservation_1_1NoiseBase.html" title=" " alt="" coords="5,103,216,131"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="228,98,322,89,421,85,1092,85,1139,87,1187,93,1280,114,1365,141,1435,168,1433,173,1363,146,1279,119,1186,99,1139,93,1092,90,421,90,323,94,229,103"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="232,128,240,129,313,136,313,141,239,134,231,133"/>
 <area shape="rect" id="Node000007" href="$classstateObservation_1_1algorithm_1_1LinearAcceleration.html" title="Implements the measurements given by an accelerometer." alt="" coords="580,205,785,250"/>
 <area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="800,218,971,207,972,212,800,223"/>
 <area shape="rect" id="Node000008" href="$classstateObservation_1_1algorithm_1_1RotationVelocity.html" title="Implements the gyrometer measurement algorithm." alt="" coords="580,275,785,319"/>
@@ -21,4 +21,10 @@
 <area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="1225,329,1291,308,1357,282,1407,258,1452,231,1455,236,1409,262,1359,287,1293,313,1227,335"/>
 <area shape="rect" id="Node000011" href="$classstateObservation_1_1IndexedMatrixArrayT.html" title=" " alt="" coords="586,391,779,435"/>
 <area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="794,417,868,416,944,409,999,396,1000,402,945,414,869,421,794,422"/>
+<area shape="rect" id="Node000012" href="$classstateObservation_1_1IndexedObjectArrayT.html" title="This class describes a structure that enables to store array of objects with time indexation." alt="" coords="324,382,521,444"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="536,410,586,410,586,416,536,416"/>
+<area shape="rect" id="Node000013" href="$classstateObservation_1_1IndexedObjectArrayBase.html" title="This class describes a structure that enables to store array of objects with time indexation." alt="" coords="14,360,207,405"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="222,391,324,401,323,406,222,396"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="15,428,206,456"/>
+<area shape="poly" id="edge14_Node000012_Node000014" title=" " alt="" coords="221,430,289,423,323,420,323,425,290,429,221,435"/>
 </map>

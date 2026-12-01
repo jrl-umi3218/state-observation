@@ -107,7 +107,7 @@ $(function(){initNavTree('classstateObservation_1_1ObserverBase.html','','classs
 <div class="dynheader">
 Inheritance diagram for stateObservation::ObserverBase:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classstateObservation_1_1ObserverBase__inherit__graph.svg" width="1047" height="195"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classstateObservation_1_1ObserverBase__inherit__graph.svg" width="1070" height="228"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
@@ -116,15 +116,14 @@ Public Types</h2></td></tr>
 <tr class="memdesc:a1f4384e4ec12cd4da2dc984688e345c1"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="#a1f4384e4ec12cd4da2dc984688e345c1" title="StateVector is the type of state vector.">StateVector</a> is the type of state vector.  <br /></td></tr>
 <tr class="memitem:abf28d39d18e070f71bac67695f39e867" id="r_abf28d39d18e070f71bac67695f39e867"><td class="memItemLeft">typedef <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#abf28d39d18e070f71bac67695f39e867">MeasureVector</a></td></tr>
 <tr class="memdesc:abf28d39d18e070f71bac67695f39e867"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="#abf28d39d18e070f71bac67695f39e867" title="MeasureVector is the type of measurements vector.">MeasureVector</a> is the type of measurements vector.  <br /></td></tr>
-<tr class="memitem:a5149fd55bc16be4b9b8727854940db74" id="r_a5149fd55bc16be4b9b8727854940db74"><td class="memItemLeft">typedef <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5149fd55bc16be4b9b8727854940db74">InputVector</a></td></tr>
-<tr class="memdesc:a5149fd55bc16be4b9b8727854940db74"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="#a5149fd55bc16be4b9b8727854940db74" title="InputVector is the type of the input vector.">InputVector</a> is the type of the input vector.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aa937a38361b807f4d1fca6d79d9cc73f" id="r_aa937a38361b807f4d1fca6d79d9cc73f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa937a38361b807f4d1fca6d79d9cc73f">ObserverBase</a> (Index n, Index m, Index p=0)</td></tr>
+<tr class="memitem:ace79a87bdea57c2962e5c1fc8c459c2a" id="r_ace79a87bdea57c2962e5c1fc8c459c2a"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ace79a87bdea57c2962e5c1fc8c459c2a">ObserverBase</a> (Index n, Index m)</td></tr>
+<tr class="memdesc:ace79a87bdea57c2962e5c1fc8c459c2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">InputVector is the type of the input vector.  <br /></td></tr>
 <tr class="memitem:a63edca8f6eb7df4af113e0ee534cde94" id="r_a63edca8f6eb7df4af113e0ee534cde94"><td class="memItemLeft"><a id="a63edca8f6eb7df4af113e0ee534cde94" name="a63edca8f6eb7df4af113e0ee534cde94"></a>
 &#160;</td><td class="memItemRight"><b>ObserverBase</b> ()</td></tr>
-<tr class="memdesc:a63edca8f6eb7df4af113e0ee534cde94"><td class="mdescLeft">&#160;</td><td class="mdescRight">default constructor (default values for n,m,p are zero) <br /></td></tr>
+<tr class="memdesc:a63edca8f6eb7df4af113e0ee534cde94"><td class="mdescLeft">&#160;</td><td class="mdescRight">default constructor (default values for n,m are zero) <br /></td></tr>
 <tr class="memitem:a4e6e83453223086b348fde29cca652ae" id="r_a4e6e83453223086b348fde29cca652ae"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a4e6e83453223086b348fde29cca652ae">~ObserverBase</a> ()</td></tr>
 <tr class="memdesc:a4e6e83453223086b348fde29cca652ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor.  <br /></td></tr>
 <tr class="memitem:ad83492986c66c60bb742161d049bc559" id="r_ad83492986c66c60bb742161d049bc559"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ad83492986c66c60bb742161d049bc559">setStateSize</a> (Index n)</td></tr>
@@ -137,11 +136,6 @@ virtual Index&#160;</td><td class="memItemRight"><b>getStateSize</b> () const</t
 <tr class="memitem:a33a84875bcb68696e54130f3a21ccbc3" id="r_a33a84875bcb68696e54130f3a21ccbc3"><td class="memItemLeft"><a id="a33a84875bcb68696e54130f3a21ccbc3" name="a33a84875bcb68696e54130f3a21ccbc3"></a>
 virtual Index&#160;</td><td class="memItemRight"><b>getMeasureSize</b> () const</td></tr>
 <tr class="memdesc:a33a84875bcb68696e54130f3a21ccbc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">gets the size of the measurement vector <br /></td></tr>
-<tr class="memitem:a7d28f6d0f3fb3d377db32a20b0a2682f" id="r_a7d28f6d0f3fb3d377db32a20b0a2682f"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a7d28f6d0f3fb3d377db32a20b0a2682f">setInputSize</a> (Index p)</td></tr>
-<tr class="memdesc:a7d28f6d0f3fb3d377db32a20b0a2682f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Changes the size of the input vector.  <br /></td></tr>
-<tr class="memitem:a97bf85204bfd97ffcfd0cac730ca284c" id="r_a97bf85204bfd97ffcfd0cac730ca284c"><td class="memItemLeft"><a id="a97bf85204bfd97ffcfd0cac730ca284c" name="a97bf85204bfd97ffcfd0cac730ca284c"></a>
-virtual Index&#160;</td><td class="memItemRight"><b>getInputSize</b> () const</td></tr>
-<tr class="memdesc:a97bf85204bfd97ffcfd0cac730ca284c"><td class="mdescLeft">&#160;</td><td class="mdescRight">gets the size of the input vector <br /></td></tr>
 <tr class="memitem:a24848c36ce5ef81cfc41bb73dfc333ed" id="r_a24848c36ce5ef81cfc41bb73dfc333ed"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a24848c36ce5ef81cfc41bb73dfc333ed">setState</a> (const <a class="el" href="#a1f4384e4ec12cd4da2dc984688e345c1">StateVector</a> &amp;x_k, TimeIndex k)=0</td></tr>
 <tr class="memdesc:a24848c36ce5ef81cfc41bb73dfc333ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the value of the state vector at time index k.  <br /></td></tr>
 <tr class="memitem:af3bf1ad7553fa8eb65eebdb44094be6a" id="r_af3bf1ad7553fa8eb65eebdb44094be6a"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#af3bf1ad7553fa8eb65eebdb44094be6a">clearStates</a> ()=0</td></tr>
@@ -150,13 +144,13 @@ virtual Index&#160;</td><td class="memItemRight"><b>getInputSize</b> () const</t
 <tr class="memdesc:aa393736477ffce4ef0a9346e9e13f716"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the value of the measurements vector at time index k.  <br /></td></tr>
 <tr class="memitem:a6e6e9eafdab389ce38df62a2117d5971" id="r_a6e6e9eafdab389ce38df62a2117d5971"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a6e6e9eafdab389ce38df62a2117d5971">clearMeasurements</a> ()=0</td></tr>
 <tr class="memdesc:a6e6e9eafdab389ce38df62a2117d5971"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all the given values of the measurements.  <br /></td></tr>
-<tr class="memitem:a68bc8743b35449b8622491ee9cca26a0" id="r_a68bc8743b35449b8622491ee9cca26a0"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a68bc8743b35449b8622491ee9cca26a0">setInput</a> (const <a class="el" href="#a5149fd55bc16be4b9b8727854940db74">InputVector</a> &amp;x_k, TimeIndex k)=0</td></tr>
-<tr class="memdesc:a68bc8743b35449b8622491ee9cca26a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the value of the input vector at time index k.  <br /></td></tr>
+<tr class="memitem:ad8966e721ac910970ea98f89bab04d84" id="r_ad8966e721ac910970ea98f89bab04d84"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ad8966e721ac910970ea98f89bab04d84">setInput</a> (const <a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;u_k, TimeIndex k)=0</td></tr>
+<tr class="memdesc:ad8966e721ac910970ea98f89bab04d84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the value of the input vector at time index k.  <br /></td></tr>
 <tr class="memitem:a19e967116e8f1cd9ecb7fba0b1fe3df8" id="r_a19e967116e8f1cd9ecb7fba0b1fe3df8"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a19e967116e8f1cd9ecb7fba0b1fe3df8">clearInputs</a> ()=0</td></tr>
 <tr class="memdesc:a19e967116e8f1cd9ecb7fba0b1fe3df8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all the given values of the inputs.  <br /></td></tr>
 <tr class="memitem:adb8cd5d6ccae65ae5ff001666ad1349c" id="r_adb8cd5d6ccae65ae5ff001666ad1349c"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#adb8cd5d6ccae65ae5ff001666ad1349c">clearInputsAndMeasurements</a> ()</td></tr>
 <tr class="memdesc:adb8cd5d6ccae65ae5ff001666ad1349c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all the given values of the inputs and measurements.  <br /></td></tr>
-<tr class="memitem:ac7225dcb514c42ca51e1af4b71c1cbea" id="r_ac7225dcb514c42ca51e1af4b71c1cbea"><td class="memItemLeft">virtual <a class="el" href="#a1f4384e4ec12cd4da2dc984688e345c1">StateVector</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac7225dcb514c42ca51e1af4b71c1cbea">getEstimatedState</a> (TimeIndex k)=0</td></tr>
+<tr class="memitem:a62587dce3223a308dba68038fc71ad6c" id="r_a62587dce3223a308dba68038fc71ad6c"><td class="memItemLeft">virtual const <a class="el" href="#a1f4384e4ec12cd4da2dc984688e345c1">StateVector</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a62587dce3223a308dba68038fc71ad6c">getEstimatedState</a> (TimeIndex k)=0</td></tr>
 <tr class="memitem:a61f765c9e126e21f14f70f05ab56e02b" id="r_a61f765c9e126e21f14f70f05ab56e02b"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a61f765c9e126e21f14f70f05ab56e02b">reset</a> ()</td></tr>
 <tr class="memitem:a6dc5c870bbd655ade60fdd5843e983f7" id="r_a6dc5c870bbd655ade60fdd5843e983f7"><td class="memItemLeft">virtual <a class="el" href="#a1f4384e4ec12cd4da2dc984688e345c1">StateVector</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6dc5c870bbd655ade60fdd5843e983f7">stateVectorConstant</a> (double c) const</td></tr>
 <tr class="memitem:a57784dd6e8312fb2cb32f75eb6139900" id="r_a57784dd6e8312fb2cb32f75eb6139900"><td class="memItemLeft"><a id="a57784dd6e8312fb2cb32f75eb6139900" name="a57784dd6e8312fb2cb32f75eb6139900"></a>
@@ -180,18 +174,6 @@ virtual <a class="el" href="#abf28d39d18e070f71bac67695f39e867">MeasureVector</a
 <tr class="memitem:a93a5ce8acdf83772080fd7929ff53af4" id="r_a93a5ce8acdf83772080fd7929ff53af4"><td class="memItemLeft"><a id="a93a5ce8acdf83772080fd7929ff53af4" name="a93a5ce8acdf83772080fd7929ff53af4"></a>
 virtual bool&#160;</td><td class="memItemRight"><b>checkMeasureVector</b> (const <a class="el" href="#abf28d39d18e070f71bac67695f39e867">MeasureVector</a> &amp;) const</td></tr>
 <tr class="memdesc:a93a5ce8acdf83772080fd7929ff53af4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells whether or not the vector has the dimensions of a measurement vector. <br /></td></tr>
-<tr class="memitem:aa3ddeb50150d36eb99822fcf146d3711" id="r_aa3ddeb50150d36eb99822fcf146d3711"><td class="memItemLeft"><a id="aa3ddeb50150d36eb99822fcf146d3711" name="aa3ddeb50150d36eb99822fcf146d3711"></a>
-virtual <a class="el" href="#a5149fd55bc16be4b9b8727854940db74">InputVector</a>&#160;</td><td class="memItemRight"><b>inputVectorConstant</b> (double c) const</td></tr>
-<tr class="memdesc:aa3ddeb50150d36eb99822fcf146d3711"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a vector of input vector size having duplicated "c" value. <br /></td></tr>
-<tr class="memitem:a497ad2bde0d0cf65762603ee73195f04" id="r_a497ad2bde0d0cf65762603ee73195f04"><td class="memItemLeft"><a id="a497ad2bde0d0cf65762603ee73195f04" name="a497ad2bde0d0cf65762603ee73195f04"></a>
-virtual <a class="el" href="#a5149fd55bc16be4b9b8727854940db74">InputVector</a>&#160;</td><td class="memItemRight"><b>inputVectorRandom</b> () const</td></tr>
-<tr class="memdesc:a497ad2bde0d0cf65762603ee73195f04"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a vector of input vector size having random values. <br /></td></tr>
-<tr class="memitem:a8e1c76e1a7bd7a8296e78a6668eb6860" id="r_a8e1c76e1a7bd7a8296e78a6668eb6860"><td class="memItemLeft"><a id="a8e1c76e1a7bd7a8296e78a6668eb6860" name="a8e1c76e1a7bd7a8296e78a6668eb6860"></a>
-virtual <a class="el" href="#a5149fd55bc16be4b9b8727854940db74">InputVector</a>&#160;</td><td class="memItemRight"><b>inputVectorZero</b> () const</td></tr>
-<tr class="memdesc:a8e1c76e1a7bd7a8296e78a6668eb6860"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a vector of input vector size having zero values. <br /></td></tr>
-<tr class="memitem:a9ca0d6719a6a4056a71c0b73e3c8a383" id="r_a9ca0d6719a6a4056a71c0b73e3c8a383"><td class="memItemLeft"><a id="a9ca0d6719a6a4056a71c0b73e3c8a383" name="a9ca0d6719a6a4056a71c0b73e3c8a383"></a>
-virtual bool&#160;</td><td class="memItemRight"><b>checkInputVector</b> (const <a class="el" href="#a5149fd55bc16be4b9b8727854940db74">InputVector</a> &amp;) const</td></tr>
-<tr class="memdesc:a9ca0d6719a6a4056a71c0b73e3c8a383"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells whether or not the vector has the dimensions of a input vector. <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -199,8 +181,6 @@ Protected Attributes</h2></td></tr>
 <tr class="memdesc:aaca1412cabd5d5ba82af27a6c11dd785"><td class="mdescLeft">&#160;</td><td class="mdescRight">stateSize is the size of the state vector  <br /></td></tr>
 <tr class="memitem:ad44535d044d6bf6e9637b86c52ab8720" id="r_ad44535d044d6bf6e9637b86c52ab8720"><td class="memItemLeft">Index&#160;</td><td class="memItemRight"><a class="el" href="#ad44535d044d6bf6e9637b86c52ab8720">m_</a></td></tr>
 <tr class="memdesc:ad44535d044d6bf6e9637b86c52ab8720"><td class="mdescLeft">&#160;</td><td class="mdescRight">measureSize is the size of measurements vector  <br /></td></tr>
-<tr class="memitem:a0ab2de4a694d2ef3e28b687c1a65579b" id="r_a0ab2de4a694d2ef3e28b687c1a65579b"><td class="memItemLeft">Index&#160;</td><td class="memItemRight"><a class="el" href="#a0ab2de4a694d2ef3e28b687c1a65579b">p_</a></td></tr>
-<tr class="memdesc:a0ab2de4a694d2ef3e28b687c1a65579b"><td class="mdescLeft">&#160;</td><td class="mdescRight">inputSize is the size of the input vector  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The base class for observers. The observer is destinated to any dynamical system with a vector state representation. This class mostly defined an abstract interface, static constants and types. It is templated by: </p>
@@ -243,27 +223,9 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a5149fd55bc16be4b9b8727854940db74" name="a5149fd55bc16be4b9b8727854940db74"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5149fd55bc16be4b9b8727854940db74">&#9670;&#160;</a></span>InputVector</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> <a class="el" href="#a5149fd55bc16be4b9b8727854940db74">stateObservation::ObserverBase::InputVector</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p><a class="el" href="#a5149fd55bc16be4b9b8727854940db74" title="InputVector is the type of the input vector.">InputVector</a> is the type of the input vector. </p>
-
-<p class="definition">Definition at line <a class="el" href="observer-base_8hpp_source.html#l00048">48</a> of file <a class="el" href="observer-base_8hpp_source.html">observer-base.hpp</a>.</p>
-
-</div>
-</div>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="aa937a38361b807f4d1fca6d79d9cc73f" name="aa937a38361b807f4d1fca6d79d9cc73f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa937a38361b807f4d1fca6d79d9cc73f">&#9670;&#160;</a></span>ObserverBase()</h2>
+<a id="ace79a87bdea57c2962e5c1fc8c459c2a" name="ace79a87bdea57c2962e5c1fc8c459c2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace79a87bdea57c2962e5c1fc8c459c2a">&#9670;&#160;</a></span>ObserverBase()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -276,19 +238,15 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">Index</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">Index</td>          <td class="paramname"><span class="paramname"><em>p</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+          <td class="paramtype">Index</td>          <td class="paramname"><span class="paramname"><em>m</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>InputVector is the type of the input vector. </p>
 <p>constructor </p><ul>
 <li>n : size of the state vector </li>
 <li>m : size of the measurements vector </li>
-<li>p : size of the input vector </li>
 </ul>
 
 </div>
@@ -318,7 +276,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Destructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="observer-base_8hpp_source.html#l00060">60</a> of file <a class="el" href="observer-base_8hpp_source.html">observer-base.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="observer-base_8hpp_source.html#l00059">59</a> of file <a class="el" href="observer-base_8hpp_source.html">observer-base.hpp</a>.</p>
 
 </div>
 </div>
@@ -381,35 +339,6 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a7d28f6d0f3fb3d377db32a20b0a2682f" name="a7d28f6d0f3fb3d377db32a20b0a2682f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7d28f6d0f3fb3d377db32a20b0a2682f">&#9670;&#160;</a></span>setInputSize()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual void stateObservation::ObserverBase::setInputSize </td>
-          <td>(</td>
-          <td class="paramtype">Index</td>          <td class="paramname"><span class="paramname"><em>p</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Changes the size of the input vector. </p>
-
-<p>Reimplemented in <a class="el" href="classstateObservation_1_1LinearKalmanFilter.html#aa729d19bdf6ff34ba2e74b0fc8f5f354">stateObservation::LinearKalmanFilter</a>, and <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a0f96c9bc6577b51e35c520719c5c965b">stateObservation::ZeroDelayObserver</a>.</p>
-
-</div>
-</div>
 <a id="a24848c36ce5ef81cfc41bb73dfc333ed" name="a24848c36ce5ef81cfc41bb73dfc333ed"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a24848c36ce5ef81cfc41bb73dfc333ed">&#9670;&#160;</a></span>setState()</h2>
 
@@ -439,7 +368,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Set the value of the state vector at time index k. </p>
 
-<p>Implemented in <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a8247a916d22411cadd69cf6b0c60c87d">stateObservation::ZeroDelayObserver</a>.</p>
+<p>Implemented in <a class="el" href="classstateObservation_1_1DelayedMeasurementObserver.html#a995c1eb66b4da4f610569ad3b8c2cfce">stateObservation::DelayedMeasurementObserver</a>, and <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a8247a916d22411cadd69cf6b0c60c87d">stateObservation::ZeroDelayObserver</a>.</p>
 
 </div>
 </div>
@@ -468,7 +397,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Remove all the given values of the state. </p>
 
-<p>Implemented in <a class="el" href="classstateObservation_1_1KalmanFilterBase.html#ac9d91f870f6865acefc29b21312fc1a5">stateObservation::KalmanFilterBase</a>, and <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a664dfe33b9771e1245929c0a9e1ba4ff">stateObservation::ZeroDelayObserver</a>.</p>
+<p>Implemented in <a class="el" href="classstateObservation_1_1DelayedMeasurementObserver.html#a39efe971dd8d5f4aa0f1d315e4b57621">stateObservation::DelayedMeasurementObserver</a>, <a class="el" href="classstateObservation_1_1KalmanFilterBase.html#ac9d91f870f6865acefc29b21312fc1a5">stateObservation::KalmanFilterBase</a>, and <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a664dfe33b9771e1245929c0a9e1ba4ff">stateObservation::ZeroDelayObserver</a>.</p>
 
 </div>
 </div>
@@ -501,7 +430,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Set the value of the measurements vector at time index k. </p>
 
-<p>Implemented in <a class="el" href="classstateObservation_1_1TiltEstimator.html#a812f3b37b333be2bc9e3dac78e80b241">stateObservation::TiltEstimator</a>, and <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a812f3b37b333be2bc9e3dac78e80b241">stateObservation::ZeroDelayObserver</a>.</p>
+<p>Implemented in <a class="el" href="classstateObservation_1_1DelayedMeasurementObserver.html#afd04d23960fce5549c4d6ef41cb6b838">stateObservation::DelayedMeasurementObserver</a>, <a class="el" href="classstateObservation_1_1TiltEstimator.html#a812f3b37b333be2bc9e3dac78e80b241">stateObservation::TiltEstimator</a>, and <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a812f3b37b333be2bc9e3dac78e80b241">stateObservation::ZeroDelayObserver</a>.</p>
 
 </div>
 </div>
@@ -530,12 +459,12 @@ Protected Attributes</h2></td></tr>
 
 <p>Remove all the given values of the measurements. </p>
 
-<p>Implemented in <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#ae35c495bc1995b239cde4fb20d0b3181">stateObservation::ZeroDelayObserver</a>.</p>
+<p>Implemented in <a class="el" href="classstateObservation_1_1DelayedMeasurementObserver.html#aec0f9d49c9bbb25fb7c705ddcb22f741">stateObservation::DelayedMeasurementObserver</a>, and <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#ae35c495bc1995b239cde4fb20d0b3181">stateObservation::ZeroDelayObserver</a>.</p>
 
 </div>
 </div>
-<a id="a68bc8743b35449b8622491ee9cca26a0" name="a68bc8743b35449b8622491ee9cca26a0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a68bc8743b35449b8622491ee9cca26a0">&#9670;&#160;</a></span>setInput()</h2>
+<a id="ad8966e721ac910970ea98f89bab04d84" name="ad8966e721ac910970ea98f89bab04d84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8966e721ac910970ea98f89bab04d84">&#9670;&#160;</a></span>setInput()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -546,7 +475,7 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname">virtual void stateObservation::ObserverBase::setInput </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a5149fd55bc16be4b9b8727854940db74">InputVector</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>x_k</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>u_k</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -563,7 +492,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Set the value of the input vector at time index k. </p>
 
-<p>Implemented in <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#ab8d5d039dfa067c1be6d1594f0a4d84e">stateObservation::ZeroDelayObserver</a>.</p>
+<p>Implemented in <a class="el" href="classstateObservation_1_1DelayedMeasurementObserver.html#a9976c8ed26360a211fff586b7955b022">stateObservation::DelayedMeasurementObserver</a>, <a class="el" href="classstateObservation_1_1WaikoHumanoid.html#a733594673d38f93ad217c411b2504389">stateObservation::WaikoHumanoid</a>, and <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a733594673d38f93ad217c411b2504389">stateObservation::ZeroDelayObserver</a>.</p>
 
 </div>
 </div>
@@ -592,7 +521,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Remove all the given values of the inputs. </p>
 
-<p>Implemented in <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#acaf69cf480e5392ca50cc030666d3fc2">stateObservation::ZeroDelayObserver</a>.</p>
+<p>Implemented in <a class="el" href="classstateObservation_1_1DelayedMeasurementObserver.html#aa873fc71e530759adac9fe4d37a6d2ba">stateObservation::DelayedMeasurementObserver</a>, and <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#acaf69cf480e5392ca50cc030666d3fc2">stateObservation::ZeroDelayObserver</a>.</p>
 
 </div>
 </div>
@@ -625,8 +554,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="ac7225dcb514c42ca51e1af4b71c1cbea" name="ac7225dcb514c42ca51e1af4b71c1cbea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac7225dcb514c42ca51e1af4b71c1cbea">&#9670;&#160;</a></span>getEstimatedState()</h2>
+<a id="a62587dce3223a308dba68038fc71ad6c" name="a62587dce3223a308dba68038fc71ad6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62587dce3223a308dba68038fc71ad6c">&#9670;&#160;</a></span>getEstimatedState()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -635,7 +564,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual <a class="el" href="#a1f4384e4ec12cd4da2dc984688e345c1">StateVector</a> stateObservation::ObserverBase::getEstimatedState </td>
+          <td class="memname">virtual const <a class="el" href="#a1f4384e4ec12cd4da2dc984688e345c1">StateVector</a> &amp; stateObservation::ObserverBase::getEstimatedState </td>
           <td>(</td>
           <td class="paramtype">TimeIndex</td>          <td class="paramname"><span class="paramname"><em>k</em></span></td><td>)</td>
           <td></td>
@@ -649,7 +578,7 @@ Protected Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Run the observer loop and gets the state estimation of the state at instant k </p>
 
-<p>Implemented in <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a9a9476e99bc788955a66ecb87eca56c2">stateObservation::ZeroDelayObserver</a>.</p>
+<p>Implemented in <a class="el" href="classstateObservation_1_1DelayedMeasurementObserver.html#aafd712ed439d171b6143d5507e03bbdd">stateObservation::DelayedMeasurementObserver</a>, and <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a5a348a384d056d2a07e6c0ada87f2633">stateObservation::ZeroDelayObserver</a>.</p>
 
 </div>
 </div>
@@ -730,7 +659,7 @@ Protected Attributes</h2></td></tr>
 
 <p>stateSize is the size of the state vector </p>
 
-<p class="definition">Definition at line <a class="el" href="observer-base_8hpp_source.html#l00149">149</a> of file <a class="el" href="observer-base_8hpp_source.html">observer-base.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="observer-base_8hpp_source.html#l00130">130</a> of file <a class="el" href="observer-base_8hpp_source.html">observer-base.hpp</a>.</p>
 
 </div>
 </div>
@@ -756,33 +685,7 @@ Protected Attributes</h2></td></tr>
 
 <p>measureSize is the size of measurements vector </p>
 
-<p class="definition">Definition at line <a class="el" href="observer-base_8hpp_source.html#l00152">152</a> of file <a class="el" href="observer-base_8hpp_source.html">observer-base.hpp</a>.</p>
-
-</div>
-</div>
-<a id="a0ab2de4a694d2ef3e28b687c1a65579b" name="a0ab2de4a694d2ef3e28b687c1a65579b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0ab2de4a694d2ef3e28b687c1a65579b">&#9670;&#160;</a></span>p_</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">Index stateObservation::ObserverBase::p_</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>inputSize is the size of the input vector </p>
-
-<p class="definition">Definition at line <a class="el" href="observer-base_8hpp_source.html#l00155">155</a> of file <a class="el" href="observer-base_8hpp_source.html">observer-base.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="observer-base_8hpp_source.html#l00133">133</a> of file <a class="el" href="observer-base_8hpp_source.html">observer-base.hpp</a>.</p>
 
 </div>
 </div>

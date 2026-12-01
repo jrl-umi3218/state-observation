@@ -1,0 +1,5 @@
+<map id="stateObservation::measurements::Sensor" name="stateObservation::measurements::Sensor">
+<area shape="rect" id="Node000001" title="Class containing the information of a sensor to facilitate its handling." alt="" coords="22,5,262,50"/>
+<area shape="rect" id="Node000002" href="$structstateObservation_1_1measurements_1_1IMU.html" title="Class containing the information of an IMU." alt="" coords="5,98,279,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,66,145,97,139,97,139,66"/>
+</map>

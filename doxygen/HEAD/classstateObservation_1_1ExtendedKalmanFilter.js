@@ -1,9 +1,8 @@
 var classstateObservation_1_1ExtendedKalmanFilter =
 [
     [ "Optimization", "structstateObservation_1_1ExtendedKalmanFilter_1_1Optimization.html", null ],
-    [ "ExtendedKalmanFilter", "classstateObservation_1_1ExtendedKalmanFilter.html#aac679ffd2f9e516c7716f76e28c01a46", null ],
-    [ "ExtendedKalmanFilter", "classstateObservation_1_1ExtendedKalmanFilter.html#ae63c441510987a99a6e99d64813e038e", null ],
-    [ "ExtendedKalmanFilter", "classstateObservation_1_1ExtendedKalmanFilter.html#afc803721dc077bbe532969607bd2f338", null ],
+    [ "ExtendedKalmanFilter", "classstateObservation_1_1ExtendedKalmanFilter.html#acb97132bd4100c23ee8c5281a4475357", null ],
+    [ "ExtendedKalmanFilter", "classstateObservation_1_1ExtendedKalmanFilter.html#aed9eb677fab23f9bd198d2c15a59a82a", null ],
     [ "setFunctor", "classstateObservation_1_1ExtendedKalmanFilter.html#a0f5669e7fde3ff8c9e7f179e8e160db4", null ],
     [ "functor", "classstateObservation_1_1ExtendedKalmanFilter.html#a783fccdfabbbb9393c9962c096d53eda", null ],
     [ "clearFunctor", "classstateObservation_1_1ExtendedKalmanFilter.html#aefa1da472e03447df5ee749d801f8bfd", null ],

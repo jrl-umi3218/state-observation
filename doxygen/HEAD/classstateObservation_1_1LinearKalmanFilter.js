@@ -1,5 +1,6 @@
 var classstateObservation_1_1LinearKalmanFilter =
 [
+    [ "InputVector", "classstateObservation_1_1LinearKalmanFilter.html#aaffc1ad0ba278858fed78e812a48254b", null ],
     [ "Bmatrix", "classstateObservation_1_1LinearKalmanFilter.html#aa0941cd45b2840cf53ebeac7fc97da7e", null ],
     [ "Dmatrix", "classstateObservation_1_1LinearKalmanFilter.html#ad661cfa34bd5af85ec70f0b20547acb2", null ],
     [ "LinearKalmanFilter", "classstateObservation_1_1LinearKalmanFilter.html#a3e4b176b7fde8d67ff566b29c0a90b2b", null ],
@@ -19,6 +20,10 @@ var classstateObservation_1_1LinearKalmanFilter =
     [ "setStateSize", "classstateObservation_1_1LinearKalmanFilter.html#a8dee6b40f29ebf73d002634808401618", null ],
     [ "setMeasureSize", "classstateObservation_1_1LinearKalmanFilter.html#a65e1124224f753231201e938b520620a", null ],
     [ "setInputSize", "classstateObservation_1_1LinearKalmanFilter.html#aa729d19bdf6ff34ba2e74b0fc8f5f354", null ],
+    [ "getInputSize", "classstateObservation_1_1LinearKalmanFilter.html#ab8df54788a2523a35e0d8848ea6ba31c", null ],
+    [ "inputVectorConstant", "classstateObservation_1_1LinearKalmanFilter.html#ad37f02d7414f848f6fcb10f5771a86b2", null ],
+    [ "inputVectorRandom", "classstateObservation_1_1LinearKalmanFilter.html#a3e33809d64400a4ba820a2077a93375f", null ],
+    [ "inputVectorZero", "classstateObservation_1_1LinearKalmanFilter.html#a3a82e61c803df08cc1b86e2c8fe6f1ed", null ],
     [ "prediction_", "classstateObservation_1_1LinearKalmanFilter.html#a737f9da00dab905575abf1256489d0fc", null ],
     [ "simulateSensor_", "classstateObservation_1_1LinearKalmanFilter.html#ab101e1e2bd0f93072b99290f23a81c3f", null ],
     [ "d_", "classstateObservation_1_1LinearKalmanFilter.html#a1a0446468e7972218e14427d9cb45972", null ],

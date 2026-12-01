@@ -6,6 +6,7 @@ var structstateObservation_1_1kine_1_1Kinematics =
     [ "Kinematics", "structstateObservation_1_1kine_1_1Kinematics.html#abfba3fb42e753fd0632e26bf1647fd7a", null ],
     [ "operator=", "structstateObservation_1_1kine_1_1Kinematics.html#abf46a017cf1080e1caa28905e629ffda", null ],
     [ "integrate", "structstateObservation_1_1kine_1_1Kinematics.html#a800cf533b73fb948f5b22488176a3e18", null ],
+    [ "SE3_integration", "structstateObservation_1_1kine_1_1Kinematics.html#acae2e564c2b4b6738f42b9237ec7be0a", null ],
     [ "update", "structstateObservation_1_1kine_1_1Kinematics.html#a1ecc6088283b3f4b7554decc88e4a68a", null ],
     [ "getInverse", "structstateObservation_1_1kine_1_1Kinematics.html#add84ab592a47926089deb76546e3fd01", null ],
     [ "operator*", "structstateObservation_1_1kine_1_1Kinematics.html#af9b1a231b3f94e9bdfb5a1bcaaf9a13c", null ],

@@ -16,6 +16,8 @@ var searchData=
   ['debugitemdefaulterror_3c_20message_2c_20dummy_20_3e_13',['DebugItemDefaultError&lt; message, dummy &gt;',['../classstateObservation_1_1detail_1_1DebugItemDefaultError_3_01message_00_01dummy_01_4.html',1,'stateObservation::detail']]],
   ['debugitemdefaultvalue_14',['DebugItemDefaultValue',['../classstateObservation_1_1DebugItemDefaultValue.html',1,'stateObservation']]],
   ['debugitemdefaultvalue_3c_20bool_2c_20true_20_3e_15',['DebugItemDefaultValue&lt; bool, true &gt;',['../classstateObservation_1_1DebugItemDefaultValue.html',1,'stateObservation']]],
-  ['dynamicalsystemfunctorbase_16',['DynamicalSystemFunctorBase',['../classstateObservation_1_1DynamicalSystemFunctorBase.html',1,'stateObservation']]],
-  ['dynamicalsystemsimulator_17',['DynamicalSystemSimulator',['../classstateObservation_1_1DynamicalSystemSimulator.html',1,'stateObservation']]]
+  ['delayedmeasurementcomplemfilter_16',['DelayedMeasurementComplemFilter',['../classstateObservation_1_1DelayedMeasurementComplemFilter.html',1,'stateObservation']]],
+  ['delayedmeasurementobserver_17',['DelayedMeasurementObserver',['../classstateObservation_1_1DelayedMeasurementObserver.html',1,'stateObservation']]],
+  ['dynamicalsystemfunctorbase_18',['DynamicalSystemFunctorBase',['../classstateObservation_1_1DynamicalSystemFunctorBase.html',1,'stateObservation']]],
+  ['dynamicalsystemsimulator_19',['DynamicalSystemSimulator',['../classstateObservation_1_1DynamicalSystemSimulator.html',1,'stateObservation']]]
 ];

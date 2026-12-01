@@ -1,0 +1,7 @@
+<map id="stateObservation::VectorInput" name="stateObservation::VectorInput">
+<area shape="rect" id="Node000001" title="Input as a Vector object, commonly used within observers." alt="" coords="24,81,206,126"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,68,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="62,43,96,79,92,82,58,46"/>
+<area shape="rect" id="Node000003" href="$classstateObservation_1_1InputBase.html" title="Base class for inputs, necessary to do polymorphism." alt="" coords="92,5,298,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,46,138,82,135,78,170,43"/>
+</map>

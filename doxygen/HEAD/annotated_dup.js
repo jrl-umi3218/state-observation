@@ -29,6 +29,18 @@ var annotated_dup =
       [ "hrp2", null, [
         [ "contact", "structstateObservation_1_1hrp2_1_1contact.html", null ]
       ] ],
+      [ "measurements", null, [
+        [ "Contact", "structstateObservation_1_1measurements_1_1Contact.html", null ],
+        [ "ContactsManager", "structstateObservation_1_1measurements_1_1ContactsManager.html", "structstateObservation_1_1measurements_1_1ContactsManager" ],
+        [ "IMU", "structstateObservation_1_1measurements_1_1IMU.html", null ],
+        [ "Sensor", "structstateObservation_1_1measurements_1_1Sensor.html", null ]
+      ] ],
+      [ "odometry", null, [
+        [ "LoContact", "classstateObservation_1_1odometry_1_1LoContact.html", null ],
+        [ "LeggedOdometryManager", "structstateObservation_1_1odometry_1_1LeggedOdometryManager.html", "structstateObservation_1_1odometry_1_1LeggedOdometryManager" ],
+        [ "Kinematics", "structstateObservation_1_1odometry_1_1Kinematics.html", "structstateObservation_1_1odometry_1_1Kinematics" ],
+        [ "LocalKinematics", "structstateObservation_1_1odometry_1_1LocalKinematics.html", "structstateObservation_1_1odometry_1_1LocalKinematics" ]
+      ] ],
       [ "kine", null, [
         [ "internal", null, [
           [ "KinematicsInternal", "classstateObservation_1_1kine_1_1internal_1_1KinematicsInternal.html", "classstateObservation_1_1kine_1_1internal_1_1KinematicsInternal" ]
@@ -52,12 +64,18 @@ var annotated_dup =
       [ "ZmpTrackingGainEstimator", "classstateObservation_1_1ZmpTrackingGainEstimator.html", "classstateObservation_1_1ZmpTrackingGainEstimator" ],
       [ "GaussianWhiteNoise", "classstateObservation_1_1GaussianWhiteNoise.html", "classstateObservation_1_1GaussianWhiteNoise" ],
       [ "NoiseBase", "classstateObservation_1_1NoiseBase.html", "classstateObservation_1_1NoiseBase" ],
+      [ "DelayedMeasurementComplemFilter", "classstateObservation_1_1DelayedMeasurementComplemFilter.html", "classstateObservation_1_1DelayedMeasurementComplemFilter" ],
+      [ "AsynchronousDataBase", "classstateObservation_1_1AsynchronousDataBase.html", null ],
+      [ "AsynchronousDataMapBase", "classstateObservation_1_1AsynchronousDataMapBase.html", null ],
+      [ "AsynchronousDataMapT", "structstateObservation_1_1AsynchronousDataMapT.html", null ],
+      [ "DelayedMeasurementObserver", "classstateObservation_1_1DelayedMeasurementObserver.html", "classstateObservation_1_1DelayedMeasurementObserver" ],
       [ "ExtendedKalmanFilter", "classstateObservation_1_1ExtendedKalmanFilter.html", "classstateObservation_1_1ExtendedKalmanFilter" ],
       [ "KalmanFilterBase", "classstateObservation_1_1KalmanFilterBase.html", "classstateObservation_1_1KalmanFilterBase" ],
       [ "LinearKalmanFilter", "classstateObservation_1_1LinearKalmanFilter.html", "classstateObservation_1_1LinearKalmanFilter" ],
       [ "ObserverBase", "classstateObservation_1_1ObserverBase.html", "classstateObservation_1_1ObserverBase" ],
       [ "TiltEstimatorHumanoid", "classstateObservation_1_1TiltEstimatorHumanoid.html", "classstateObservation_1_1TiltEstimatorHumanoid" ],
       [ "TiltEstimator", "classstateObservation_1_1TiltEstimator.html", "classstateObservation_1_1TiltEstimator" ],
+      [ "WaikoHumanoid", "classstateObservation_1_1WaikoHumanoid.html", "classstateObservation_1_1WaikoHumanoid" ],
       [ "ZeroDelayObserver", "classstateObservation_1_1ZeroDelayObserver.html", "classstateObservation_1_1ZeroDelayObserver" ],
       [ "AccelerometerGyrometerMagnetometer", "classstateObservation_1_1AccelerometerGyrometerMagnetometer.html", "classstateObservation_1_1AccelerometerGyrometerMagnetometer" ],
       [ "AccelerometerGyrometer", "classstateObservation_1_1AccelerometerGyrometer.html", "classstateObservation_1_1AccelerometerGyrometer" ],
@@ -80,6 +98,13 @@ var annotated_dup =
       [ "CheckedItem", "classstateObservation_1_1CheckedItem.html", "classstateObservation_1_1CheckedItem" ],
       [ "CheckNaN", "structstateObservation_1_1CheckNaN.html", null ],
       [ "IndexedMatrixT", "classstateObservation_1_1IndexedMatrixT.html", "classstateObservation_1_1IndexedMatrixT" ],
+      [ "IndexedObjectArrayBase", "classstateObservation_1_1IndexedObjectArrayBase.html", "classstateObservation_1_1IndexedObjectArrayBase" ],
+      [ "IndexedObjectArrayT", "classstateObservation_1_1IndexedObjectArrayT.html", "classstateObservation_1_1IndexedObjectArrayT" ],
+      [ "InputBase", "classstateObservation_1_1InputBase.html", null ],
+      [ "InputT", "classstateObservation_1_1InputT.html", null ],
+      [ "VectorInput", "classstateObservation_1_1VectorInput.html", null ],
+      [ "IndexedInputArrayInterface", "classstateObservation_1_1IndexedInputArrayInterface.html", "classstateObservation_1_1IndexedInputArrayInterface" ],
+      [ "IndexedInputArrayT", "classstateObservation_1_1IndexedInputArrayT.html", "classstateObservation_1_1IndexedInputArrayT" ],
       [ "IndexedMatrixArrayT", "classstateObservation_1_1IndexedMatrixArrayT.html", "classstateObservation_1_1IndexedMatrixArrayT" ],
       [ "StateVectorArithmetics", "classstateObservation_1_1StateVectorArithmetics.html", null ]
     ] ],

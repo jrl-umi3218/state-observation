@@ -1,5 +1,15 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$structstateObservation_1_1kine_1_1indexes.html" title=" " alt="" coords="5,5,243,50"/>
-<area shape="rect" id="Node000001" href="$structstateObservation_1_1IMUDynamicalSystem_1_1indexes.html" title=" " alt="" coords="291,5,528,50"/>
-<area shape="poly" id="edge37_Node000000_Node000001" title=" " alt="" coords="258,25,290,25,290,30,258,30"/>
+<area shape="rect" id="Node000000" href="$classstateObservation_1_1InputBase.html" title="Base class for inputs, necessary to do polymorphism." alt="" coords="5,118,212,146"/>
+<area shape="rect" id="Node000001" href="$classstateObservation_1_1BidimElasticInvPendulum_1_1BidimElasticInvPendulumInput.html" title=" " alt="" coords="260,5,573,50"/>
+<area shape="poly" id="edge49_Node000000_Node000001" title=" " alt="" coords="149,108,200,83,259,60,299,48,300,53,261,65,202,88,151,113"/>
+<area shape="rect" id="Node000003" href="$classstateObservation_1_1InputT.html" title="Input with specified type." alt="" coords="325,75,508,119"/>
+<area shape="poly" id="edge50_Node000000_Node000003" title=" " alt="" coords="227,116,324,105,325,110,228,121"/>
+<area shape="rect" id="Node000004" href="$classstateObservation_1_1VectorInput.html" title="Input as a Vector object, commonly used within observers." alt="" coords="325,213,508,258"/>
+<area shape="poly" id="edge51_Node000000_Node000004" title=" " alt="" coords="151,151,202,175,261,198,325,216,324,221,259,204,200,180,149,155"/>
+<area shape="rect" id="Node000006" href="$structstateObservation_1_1WaikoHumanoid_1_1InputWaiko.html" title=" " alt="" coords="293,144,540,189"/>
+<area shape="poly" id="edge52_Node000000_Node000006" title=" " alt="" coords="228,142,292,150,292,155,227,148"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="77,222,140,250"/>
+<area shape="poly" id="edge53_Node000005_Node000004" title=" " alt="" coords="155,233,325,233,325,238,155,238"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="73,14,144,42"/>
+<area shape="poly" id="edge54_Node000002_Node000001" title=" " alt="" coords="159,25,259,25,259,30,159,30"/>
 </map>

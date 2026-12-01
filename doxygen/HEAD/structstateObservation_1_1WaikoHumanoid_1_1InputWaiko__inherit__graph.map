@@ -1,0 +1,5 @@
+<map id="stateObservation::WaikoHumanoid::InputWaiko" name="stateObservation::WaikoHumanoid::InputWaiko">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,253,126"/>
+<area shape="rect" id="Node000002" href="$classstateObservation_1_1InputBase.html" title="Base class for inputs, necessary to do polymorphism." alt="" coords="26,5,232,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,49,132,80,126,80,126,49"/>
+</map>

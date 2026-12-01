@@ -1,0 +1,5 @@
+<map id="stateObservation::KineticsObserver::Input::AbsoluteOriSensor" name="stateObservation::KineticsObserver::Input::AbsoluteOriSensor">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,98,255,143"/>
+<area shape="rect" id="Node000002" href="$structstateObservation_1_1KineticsObserver_1_1Input_1_1Sensor.html" title=" " alt="" coords="33,5,227,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,66,133,98,127,98,127,66"/>
+</map>

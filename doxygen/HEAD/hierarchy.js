@@ -1,10 +1,25 @@
 var hierarchy =
 [
+    [ "stateObservation::AsynchronousDataBase", "classstateObservation_1_1AsynchronousDataBase.html", null ],
+    [ "stateObservation::AsynchronousDataMapBase", "classstateObservation_1_1AsynchronousDataMapBase.html", [
+      [ "stateObservation::AsynchronousDataMapT< DataType >", "structstateObservation_1_1AsynchronousDataMapT.html", null ]
+    ] ],
     [ "stateObservation::CheckedItem&lt; T, lazy, alwaysCheck, assertion, eigenAlignedNew, additionalChecker &gt;", "classstateObservation_1_1CheckedItem.html", null ],
     [ "stateObservation::CheckNaN", "structstateObservation_1_1CheckNaN.html", null ],
+    [ "stateObservation::odometry::LeggedOdometryManager::Configuration", "structstateObservation_1_1odometry_1_1LeggedOdometryManager_1_1Configuration.html", null ],
+    [ "stateObservation::measurements::Contact", "structstateObservation_1_1measurements_1_1Contact.html", [
+      [ "stateObservation::odometry::LoContact", "classstateObservation_1_1odometry_1_1LoContact.html", null ]
+    ] ],
     [ "stateObservation::hrp2::contact", "structstateObservation_1_1hrp2_1_1contact.html", null ],
+    [ "stateObservation::odometry::LeggedOdometryManager::ContactInputData", "structstateObservation_1_1odometry_1_1LeggedOdometryManager_1_1ContactInputData.html", null ],
     [ "stateObservation::flexibilityEstimation::IMUElasticLocalFrameDynamicalSystem::contactModel", "structstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem_1_1contactModel.html", null ],
     [ "stateObservation::flexibilityEstimation::ModelBaseEKFFlexEstimatorIMU::contactModel", "structstateObservation_1_1flexibilityEstimation_1_1ModelBaseEKFFlexEstimatorIMU_1_1contactModel.html", null ],
+    [ "stateObservation::WaikoHumanoid::InputWaiko::ContactPosInput", "structstateObservation_1_1WaikoHumanoid_1_1InputWaiko_1_1ContactPosInput.html", null ],
+    [ "stateObservation::measurements::ContactsManager&lt; ContactT &gt;", "structstateObservation_1_1measurements_1_1ContactsManager.html", null ],
+    [ "stateObservation::measurements::ContactsManager&lt; LoContact &gt;", "structstateObservation_1_1measurements_1_1ContactsManager.html", [
+      [ "stateObservation::odometry::LeggedOdometryManager::LeggedOdometryContactsManager", "structstateObservation_1_1odometry_1_1LeggedOdometryManager_1_1LeggedOdometryContactsManager.html", null ]
+    ] ],
+    [ "stateObservation::odometry::LeggedOdometryManager::ContactUpdateFunctions&lt; OnNewContactObserver, OnMaintainedContactObserver, OnRemovedContactObserver, OnAddedContactObserver &gt;", "structstateObservation_1_1odometry_1_1LeggedOdometryManager_1_1ContactUpdateFunctions.html", null ],
     [ "stateObservation::DebugItem&lt; T, defaultValue, debug &gt;", "classstateObservation_1_1DebugItem.html", null ],
     [ "stateObservation::DebugItem&lt; bool, detail::defaultTrue, !false||isDebug &gt;", "classstateObservation_1_1DebugItem.html", [
       [ "stateObservation::IndexedMatrixT< Matrix >", "classstateObservation_1_1IndexedMatrixT.html", null ],
@@ -53,14 +68,32 @@ var hierarchy =
         [ "stateObservation::flexibilityEstimation::ModelBaseEKFFlexEstimatorIMU", "classstateObservation_1_1flexibilityEstimation_1_1ModelBaseEKFFlexEstimatorIMU.html", null ]
       ] ]
     ] ],
-    [ "stateObservation::IndexedMatrixArrayT&lt; MatrixType, Allocator &gt;", "classstateObservation_1_1IndexedMatrixArrayT.html", null ],
+    [ "stateObservation::IndexedObjectArrayBase", "classstateObservation_1_1IndexedObjectArrayBase.html", [
+      [ "stateObservation::IndexedObjectArrayT< Matrix, std::allocator< Matrix > >", "classstateObservation_1_1IndexedObjectArrayT.html", null ],
+      [ "stateObservation::IndexedInputArrayInterface", "classstateObservation_1_1IndexedInputArrayInterface.html", [
+        [ "stateObservation::IndexedInputArrayT< VectorInput >", "classstateObservation_1_1IndexedInputArrayT.html", null ],
+        [ "stateObservation::IndexedInputArrayT< InputType, Allocator >", "classstateObservation_1_1IndexedInputArrayT.html", null ]
+      ] ],
+      [ "stateObservation::IndexedObjectArrayT< ObjectType, Allocator >", "classstateObservation_1_1IndexedObjectArrayT.html", [
+        [ "stateObservation::IndexedMatrixArrayT< Matrix >", "classstateObservation_1_1IndexedMatrixArrayT.html", null ],
+        [ "stateObservation::IndexedMatrixArrayT< Vector >", "classstateObservation_1_1IndexedMatrixArrayT.html", null ],
+        [ "stateObservation::IndexedMatrixArrayT< MatrixType, Allocator >", "classstateObservation_1_1IndexedMatrixArrayT.html", null ]
+      ] ]
+    ] ],
     [ "stateObservation::kine::indexes&lt; rotationType &gt;", "structstateObservation_1_1kine_1_1indexes.html", null ],
     [ "stateObservation::kine::indexes&lt; kine::rotationVector &gt;", "structstateObservation_1_1kine_1_1indexes.html", [
       [ "stateObservation::IMUDynamicalSystem::indexes", "structstateObservation_1_1IMUDynamicalSystem_1_1indexes.html", null ]
     ] ],
     [ "stateObservation::kine::indexes&lt; quaternion &gt;", "structstateObservation_1_1kine_1_1indexes_3_01quaternion_01_4.html", null ],
     [ "stateObservation::kine::indexes&lt; rotationVector &gt;", "structstateObservation_1_1kine_1_1indexes_3_01rotationVector_01_4.html", null ],
+    [ "stateObservation::KineticsObserver::Input", "structstateObservation_1_1KineticsObserver_1_1Input.html", null ],
     [ "stateObservation::flexibilityEstimation::IMUElasticLocalFrameDynamicalSystem::input", "structstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem_1_1input.html", null ],
+    [ "stateObservation::InputBase", "classstateObservation_1_1InputBase.html", [
+      [ "stateObservation::BidimElasticInvPendulum::BidimElasticInvPendulumInput", "classstateObservation_1_1BidimElasticInvPendulum_1_1BidimElasticInvPendulumInput.html", null ],
+      [ "stateObservation::InputT< InputType >", "classstateObservation_1_1InputT.html", null ],
+      [ "stateObservation::VectorInput", "classstateObservation_1_1VectorInput.html", null ],
+      [ "stateObservation::WaikoHumanoid::InputWaiko", "structstateObservation_1_1WaikoHumanoid_1_1InputWaiko.html", null ]
+    ] ],
     [ "stateObservation::isEigen&lt; T &gt;", "structstateObservation_1_1isEigen.html", null ],
     [ "stateObservation::kine::internal::KinematicsInternal&lt; T &gt;", "classstateObservation_1_1kine_1_1internal_1_1KinematicsInternal.html", null ],
     [ "stateObservation::kine::internal::KinematicsInternal&lt; Kinematics &gt;", "classstateObservation_1_1kine_1_1internal_1_1KinematicsInternal.html", [
@@ -69,6 +102,8 @@ var hierarchy =
     [ "stateObservation::kine::internal::KinematicsInternal&lt; LocalKinematics &gt;", "classstateObservation_1_1kine_1_1internal_1_1KinematicsInternal.html", [
       [ "stateObservation::kine::LocalKinematics", "structstateObservation_1_1kine_1_1LocalKinematics.html", null ]
     ] ],
+    [ "stateObservation::odometry::LeggedOdometryManager::KineParams", "structstateObservation_1_1odometry_1_1LeggedOdometryManager_1_1KineParams.html", null ],
+    [ "stateObservation::odometry::LeggedOdometryManager", "structstateObservation_1_1odometry_1_1LeggedOdometryManager.html", null ],
     [ "stateObservation::algorithm::LinearAcceleration", "classstateObservation_1_1algorithm_1_1LinearAcceleration.html", [
       [ "stateObservation::AccelerometerGyrometer", "classstateObservation_1_1AccelerometerGyrometer.html", null ],
       [ "stateObservation::AccelerometerGyrometerMagnetometer", "classstateObservation_1_1AccelerometerGyrometerMagnetometer.html", null ]
@@ -87,6 +122,9 @@ var hierarchy =
       [ "stateObservation::flexibilityEstimation::ModelBaseEKFFlexEstimatorIMU", "classstateObservation_1_1flexibilityEstimation_1_1ModelBaseEKFFlexEstimatorIMU.html", null ]
     ] ],
     [ "stateObservation::ObserverBase", "classstateObservation_1_1ObserverBase.html", [
+      [ "stateObservation::DelayedMeasurementObserver", "classstateObservation_1_1DelayedMeasurementObserver.html", [
+        [ "stateObservation::DelayedMeasurementComplemFilter", "classstateObservation_1_1DelayedMeasurementComplemFilter.html", null ]
+      ] ],
       [ "stateObservation::ZeroDelayObserver", "classstateObservation_1_1ZeroDelayObserver.html", [
         [ "stateObservation::KalmanFilterBase", "classstateObservation_1_1KalmanFilterBase.html", [
           [ "stateObservation::ExtendedKalmanFilter", "classstateObservation_1_1ExtendedKalmanFilter.html", null ],
@@ -94,7 +132,8 @@ var hierarchy =
         ] ],
         [ "stateObservation::TiltEstimator", "classstateObservation_1_1TiltEstimator.html", [
           [ "stateObservation::TiltEstimatorHumanoid", "classstateObservation_1_1TiltEstimatorHumanoid.html", null ]
-        ] ]
+        ] ],
+        [ "stateObservation::WaikoHumanoid", "classstateObservation_1_1WaikoHumanoid.html", null ]
       ] ]
     ] ],
     [ "stateObservation::KineticsObserver::Opt", "structstateObservation_1_1KineticsObserver_1_1Opt.html", null ],
@@ -110,11 +149,14 @@ var hierarchy =
       [ "stateObservation::AccelerometerGyrometer", "classstateObservation_1_1AccelerometerGyrometer.html", null ],
       [ "stateObservation::AccelerometerGyrometerMagnetometer", "classstateObservation_1_1AccelerometerGyrometerMagnetometer.html", null ]
     ] ],
-    [ "stateObservation::KineticsObserver::Sensor", "structstateObservation_1_1KineticsObserver_1_1Sensor.html", [
-      [ "stateObservation::KineticsObserver::AbsoluteOriSensor", "structstateObservation_1_1KineticsObserver_1_1AbsoluteOriSensor.html", null ],
-      [ "stateObservation::KineticsObserver::AbsolutePoseSensor", "structstateObservation_1_1KineticsObserver_1_1AbsolutePoseSensor.html", null ],
-      [ "stateObservation::KineticsObserver::Contact", "structstateObservation_1_1KineticsObserver_1_1Contact.html", null ],
-      [ "stateObservation::KineticsObserver::IMU", "structstateObservation_1_1KineticsObserver_1_1IMU.html", null ]
+    [ "stateObservation::KineticsObserver::Input::Sensor", "structstateObservation_1_1KineticsObserver_1_1Input_1_1Sensor.html", [
+      [ "stateObservation::KineticsObserver::Input::AbsoluteOriSensor", "structstateObservation_1_1KineticsObserver_1_1Input_1_1AbsoluteOriSensor.html", null ],
+      [ "stateObservation::KineticsObserver::Input::AbsolutePoseSensor", "structstateObservation_1_1KineticsObserver_1_1Input_1_1AbsolutePoseSensor.html", null ],
+      [ "stateObservation::KineticsObserver::Input::Contact", "structstateObservation_1_1KineticsObserver_1_1Input_1_1Contact.html", null ],
+      [ "stateObservation::KineticsObserver::Input::IMU", "structstateObservation_1_1KineticsObserver_1_1Input_1_1IMU.html", null ]
+    ] ],
+    [ "stateObservation::measurements::Sensor", "structstateObservation_1_1measurements_1_1Sensor.html", [
+      [ "stateObservation::measurements::IMU", "structstateObservation_1_1measurements_1_1IMU.html", null ]
     ] ],
     [ "stateObservation::SensorBase", "classstateObservation_1_1SensorBase.html", [
       [ "stateObservation::AlgebraicSensor", "classstateObservation_1_1AlgebraicSensor.html", [
@@ -123,6 +165,7 @@ var hierarchy =
       ] ]
     ] ],
     [ "stateObservation::tools::SimplestStopwatch", "structstateObservation_1_1tools_1_1SimplestStopwatch.html", null ],
+    [ "stateObservation::odometry::LeggedOdometryManager::LeggedOdometryContactsManager::sortByLambda", "structstateObservation_1_1odometry_1_1LeggedOdometryManager_1_1LeggedOdometryContactsManager_1_1sortByLambda.html", null ],
     [ "stateObservation::flexibilityEstimation::IMUElasticLocalFrameDynamicalSystem::state", "structstateObservation_1_1flexibilityEstimation_1_1IMUElasticLocalFrameDynamicalSystem_1_1state.html", null ],
     [ "stateObservation::StateVectorArithmetics", "classstateObservation_1_1StateVectorArithmetics.html", [
       [ "stateObservation::IMUMltpctiveDynamicalSystem", "classstateObservation_1_1IMUMltpctiveDynamicalSystem.html", null ],
@@ -133,5 +176,11 @@ var hierarchy =
       [ "stateObservation::isMatrix< Eigen::Matrix< _Scalar, _Rows, _Cols, _Options, _MaxRows, _MaxCols > >", "structstateObservation_1_1isMatrix_3_01Eigen_1_1Matrix_3_01__Scalar_00_01__Rows_00_01__Cols_00_0ef6b73255092c89cac8fa5ea734359d2.html", null ]
     ] ],
     [ "stateObservation::UnidimLipmDcmEstimator", "classstateObservation_1_1UnidimLipmDcmEstimator.html", null ],
+    [ "Vector", null, [
+      [ "stateObservation::VectorInput", "classstateObservation_1_1VectorInput.html", null ]
+    ] ],
+    [ "Vector1", null, [
+      [ "stateObservation::BidimElasticInvPendulum::BidimElasticInvPendulumInput", "classstateObservation_1_1BidimElasticInvPendulum_1_1BidimElasticInvPendulumInput.html", null ]
+    ] ],
     [ "stateObservation::ZmpTrackingGainEstimator", "classstateObservation_1_1ZmpTrackingGainEstimator.html", null ]
 ];

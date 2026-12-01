@@ -126,10 +126,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:af3c02aec3fc4bfde76769cf0f90d81e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor of a <a class="el" href="structstateObservation_1_1kine_1_1LocalKinematics.html" title="Class facilitating the manipulation of the local kinematics of a frame within another and the associa...">LocalKinematics</a> object given its equivalent in the global frame.  <br /></td></tr>
 <tr class="memitem:a617ebc285a22e8c3a8af6ae9ab81e1b2" id="r_a617ebc285a22e8c3a8af6ae9ab81e1b2"><td class="memItemLeft">LocalKinematics &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a617ebc285a22e8c3a8af6ae9ab81e1b2">operator=</a> (const <a class="el" href="structstateObservation_1_1kine_1_1Kinematics.html">Kinematics</a> &amp;kine)</td></tr>
 <tr class="memdesc:a617ebc285a22e8c3a8af6ae9ab81e1b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">fills the <a class="el" href="structstateObservation_1_1kine_1_1LocalKinematics.html" title="Class facilitating the manipulation of the local kinematics of a frame within another and the associa...">LocalKinematics</a> object given its equivalent in the global frame.  <br /></td></tr>
-<tr class="memitem:afadaf2cb2b2c677ef924eceba252d85e" id="r_afadaf2cb2b2c677ef924eceba252d85e"><td class="memTemplParams" colspan="2">template&lt;typename t = Quaternion&gt; </td></tr>
-<tr class="memitem:afadaf2cb2b2c677ef924eceba252d85e template"><td class="memItemLeft">LocalKinematics &amp;&#160;</td><td class="memItemRight"><a class="el" href="#afadaf2cb2b2c677ef924eceba252d85e">setZero</a> (Flags::Byte=Flags::all)</td></tr>
 <tr class="memitem:ae9ee5412410ec8c9a626889429b234b5" id="r_ae9ee5412410ec8c9a626889429b234b5"><td class="memItemLeft">const LocalKinematics &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ae9ee5412410ec8c9a626889429b234b5">integrate</a> (double dt)</td></tr>
 <tr class="memdesc:ae9ee5412410ec8c9a626889429b234b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">integrates the current local kinematics over the timestep dt.  <br /></td></tr>
+<tr class="memitem:a668a85d36a7ffe38573120e62f9fec05" id="r_a668a85d36a7ffe38573120e62f9fec05"><td class="memItemLeft">const LocalKinematics &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a668a85d36a7ffe38573120e62f9fec05">SE3_integration</a> (double dt)</td></tr>
+<tr class="memdesc:a668a85d36a7ffe38573120e62f9fec05"><td class="mdescLeft">&#160;</td><td class="mdescRight">integrates the current kinematics over the timestep dt using the SE3 integration.  <br /></td></tr>
 <tr class="memitem:aff4097041af592ccae49195a5ee8d201" id="r_aff4097041af592ccae49195a5ee8d201"><td class="memItemLeft">const LocalKinematics &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aff4097041af592ccae49195a5ee8d201">update</a> (const LocalKinematics &amp;newValue, double dt, Flags::Byte=Flags::all)</td></tr>
 <tr class="memdesc:aff4097041af592ccae49195a5ee8d201"><td class="mdescLeft">&#160;</td><td class="mdescRight">updates the current local kinematics (k) with the new ones (k+1).  <br /></td></tr>
 <tr class="memitem:a7a882c28f21adaee182f5ce80d2e0e6d" id="r_a7a882c28f21adaee182f5ce80d2e0e6d"><td class="memItemLeft">LocalKinematics&#160;</td><td class="memItemRight"><a class="el" href="#a7a882c28f21adaee182f5ce80d2e0e6d">getInverse</a> () const</td></tr>
@@ -178,7 +178,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="textblock"><p>Class facilitating the manipulation of the local kinematics of a frame within another and the associated operations. </p>
 <p>The <a class="el" href="structstateObservation_1_1kine_1_1Kinematics.html" title="Class facilitating the manipulation of the kinematics of a frame within another and the associated op...">Kinematics</a> object contains the position, the orientation, the velocities and the accelerations of a frame 1 within another frame 2. The object <a class="el" href="structstateObservation_1_1kine_1_1Kinematics.html" title="Class facilitating the manipulation of the kinematics of a frame within another and the associated op...">Kinematics</a> is the expression of these kinematics in the global frame 2, while the <a class="el" href="structstateObservation_1_1kine_1_1LocalKinematics.html" title="Class facilitating the manipulation of the local kinematics of a frame within another and the associa...">LocalKinematics</a> object is their expression in the local frame 1. </p>
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00677">677</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00693">693</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a9432cc1ba7284d9519cb607de8bfc9ae" name="a9432cc1ba7284d9519cb607de8bfc9ae"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9432cc1ba7284d9519cb607de8bfc9ae">&#9670;&#160;</a></span>LocalKinematics() <span class="overload">[1/5]</span></h2>
@@ -203,7 +203,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00679">679</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00695">695</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 
 </div>
 </div>
@@ -396,26 +396,6 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="afadaf2cb2b2c677ef924eceba252d85e" name="afadaf2cb2b2c677ef924eceba252d85e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afadaf2cb2b2c677ef924eceba252d85e">&#9670;&#160;</a></span>setZero()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename t = Quaternion&gt; </div>
-      <table class="memname">
-        <tr>
-          <td class="memname">LocalKinematics &amp; stateObservation::kine::LocalKinematics::setZero </td>
-          <td>(</td>
-          <td class="paramtype">Flags::Byte</td>          <td class="paramname"><span class="paramname"><em></em></span><span class="paramdefsep"> = </span><span class="paramdefval">Flags::all</span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>initializes at zero all the flagged fields the typename allows to set if the prefered type for rotation is a <a class="el" href="namespacestateObservation.html#a76df2159abbf28e45b50358d0edab068" title="3x3 Scalar Matrix">Matrix3</a> or a <a class="el" href="namespacestateObservation.html#a1d5e7448fab378f14e92403b1c2ef5b2" title="Quaternion.">Quaternion</a> (<a class="el" href="namespacestateObservation.html#a1d5e7448fab378f14e92403b1c2ef5b2" title="Quaternion.">Quaternion</a> by default) </p>
-
-</div>
-</div>
 <a id="ae9ee5412410ec8c9a626889429b234b5" name="ae9ee5412410ec8c9a626889429b234b5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae9ee5412410ec8c9a626889429b234b5">&#9670;&#160;</a></span>integrate()</h2>
 
@@ -447,6 +427,40 @@ template&lt;typename t = Quaternion&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>const <a class="el" href="structstateObservation_1_1kine_1_1LocalKinematics.html" title="Class facilitating the manipulation of the local kinematics of a frame within another and the associa...">LocalKinematics</a> &amp; </dd></dl>
+
+</div>
+</div>
+<a id="a668a85d36a7ffe38573120e62f9fec05" name="a668a85d36a7ffe38573120e62f9fec05"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a668a85d36a7ffe38573120e62f9fec05">&#9670;&#160;</a></span>SE3_integration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const LocalKinematics &amp; stateObservation::kine::LocalKinematics::SE3_integration </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>dt</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>integrates the current kinematics over the timestep dt using the SE3 integration. </p>
+<p>can be used to predict the future kinematics from the current ones. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dt</td><td>the timestep used for the integration </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>const <a class="el" href="structstateObservation_1_1kine_1_1Kinematics.html" title="Class facilitating the manipulation of the kinematics of a frame within another and the associated op...">Kinematics</a> &amp; </dd></dl>
 
 </div>
 </div>
@@ -613,7 +627,7 @@ template&lt;typename t = Quaternion&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00768">768</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00784">784</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 
 </div>
 </div>
@@ -637,7 +651,7 @@ template&lt;typename t = Quaternion&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00769">769</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00785">785</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 
 </div>
 </div>
@@ -661,7 +675,7 @@ template&lt;typename t = Quaternion&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00770">770</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00786">786</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 
 </div>
 </div>
@@ -685,7 +699,7 @@ template&lt;typename t = Quaternion&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00771">771</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00787">787</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 
 </div>
 </div>
@@ -709,7 +723,7 @@ template&lt;typename t = Quaternion&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00772">772</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00788">788</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 
 </div>
 </div>

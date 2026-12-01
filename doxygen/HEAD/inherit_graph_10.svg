@@ -11,11 +11,11 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="classstateObservation_1_1detail_1_1DebugItemDefaultError.html" target="_top" xlink:title=" ">
+<g id="a_Node000000"><a xlink:href="classstateObservation_1_1detail_1_1DebugItemDefaultError_3_01exception_00_01dummy_01_4.html" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="135.25,-46.25 0,-46.25 0,0 135.25,0 135.25,-46.25"/>
 <text text-anchor="start" x="8" y="-32.75" font-family="Helvetica,sans-Serif" font-size="10.00">stateObservation::detail</text>
 <text text-anchor="start" x="8" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">::DebugItemDefaultError</text>
-<text text-anchor="middle" x="67.62" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; i, dummy &gt;</text>
+<text text-anchor="middle" x="67.62" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; exception, dummy &gt;</text>
 </a>
 </g>
 </g>

@@ -112,11 +112,13 @@ Inheritance diagram for stateObservation::LinearKalmanFilter:</div>
 <div class="dynheader">
 Collaboration diagram for stateObservation::LinearKalmanFilter:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classstateObservation_1_1LinearKalmanFilter__coll__graph.svg" width="1344" height="348"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classstateObservation_1_1LinearKalmanFilter__coll__graph.svg" width="1646" height="286"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
+<tr class="memitem:aaffc1ad0ba278858fed78e812a48254b" id="r_aaffc1ad0ba278858fed78e812a48254b"><td class="memItemLeft">typedef <a class="el" href="classstateObservation_1_1VectorInput.html">VectorInput</a>&#160;</td><td class="memItemRight"><a class="el" href="#aaffc1ad0ba278858fed78e812a48254b">InputVector</a></td></tr>
+<tr class="memdesc:aaffc1ad0ba278858fed78e812a48254b"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="#aaffc1ad0ba278858fed78e812a48254b" title="InputVector is the type of the input vector.">InputVector</a> is the type of the input vector.  <br /></td></tr>
 <tr class="memitem:aa0941cd45b2840cf53ebeac7fc97da7e" id="r_aa0941cd45b2840cf53ebeac7fc97da7e"><td class="memItemLeft">typedef <a class="el" href="namespacestateObservation.html#a8075b3a5e1c85f87c8e5c05b60100f1d">Matrix</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa0941cd45b2840cf53ebeac7fc97da7e">Bmatrix</a></td></tr>
 <tr class="memdesc:aa0941cd45b2840cf53ebeac7fc97da7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The type of the matrix linking the input to the state.  <br /></td></tr>
 <tr class="memitem:ad661cfa34bd5af85ec70f0b20547acb2" id="r_ad661cfa34bd5af85ec70f0b20547acb2"><td class="memItemLeft">typedef <a class="el" href="namespacestateObservation.html#a8075b3a5e1c85f87c8e5c05b60100f1d">Matrix</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad661cfa34bd5af85ec70f0b20547acb2">Dmatrix</a></td></tr>
@@ -142,8 +144,6 @@ Public Types</h2></td></tr>
 <tr class="memdesc:a1f4384e4ec12cd4da2dc984688e345c1 inherit pub_types_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#a1f4384e4ec12cd4da2dc984688e345c1" title="StateVector is the type of state vector.">StateVector</a> is the type of state vector.  <br /></td></tr>
 <tr class="memitem:abf28d39d18e070f71bac67695f39e867 inherit pub_types_classstateObservation_1_1ObserverBase" id="r_abf28d39d18e070f71bac67695f39e867"><td class="memItemLeft">typedef <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#abf28d39d18e070f71bac67695f39e867">MeasureVector</a></td></tr>
 <tr class="memdesc:abf28d39d18e070f71bac67695f39e867 inherit pub_types_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#abf28d39d18e070f71bac67695f39e867" title="MeasureVector is the type of measurements vector.">MeasureVector</a> is the type of measurements vector.  <br /></td></tr>
-<tr class="memitem:a5149fd55bc16be4b9b8727854940db74 inherit pub_types_classstateObservation_1_1ObserverBase" id="r_a5149fd55bc16be4b9b8727854940db74"><td class="memItemLeft">typedef <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#a5149fd55bc16be4b9b8727854940db74">InputVector</a></td></tr>
-<tr class="memdesc:a5149fd55bc16be4b9b8727854940db74 inherit pub_types_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#a5149fd55bc16be4b9b8727854940db74" title="InputVector is the type of the input vector.">InputVector</a> is the type of the input vector.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -188,13 +188,29 @@ bool&#160;</td><td class="memItemRight"><b>checkDmatrix</b> (const <a class="el"
 <tr class="memdesc:a3b6c6da2e3c9af6ee7a14883010a9e16"><td class="mdescLeft">&#160;</td><td class="mdescRight">checks whether or not a matrix has the dimensions of the D matrix <br /></td></tr>
 <tr class="memitem:a8dee6b40f29ebf73d002634808401618" id="r_a8dee6b40f29ebf73d002634808401618"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a8dee6b40f29ebf73d002634808401618">setStateSize</a> (Index n)</td></tr>
 <tr class="memitem:a65e1124224f753231201e938b520620a" id="r_a65e1124224f753231201e938b520620a"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a65e1124224f753231201e938b520620a">setMeasureSize</a> (Index m)</td></tr>
-<tr class="memitem:aa729d19bdf6ff34ba2e74b0fc8f5f354" id="r_aa729d19bdf6ff34ba2e74b0fc8f5f354"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#aa729d19bdf6ff34ba2e74b0fc8f5f354">setInputSize</a> (Index p)</td></tr>
+<tr class="memitem:aa729d19bdf6ff34ba2e74b0fc8f5f354" id="r_aa729d19bdf6ff34ba2e74b0fc8f5f354"><td class="memItemLeft"><a id="aa729d19bdf6ff34ba2e74b0fc8f5f354" name="aa729d19bdf6ff34ba2e74b0fc8f5f354"></a>
+virtual void&#160;</td><td class="memItemRight"><b>setInputSize</b> (Index p)</td></tr>
+<tr class="memdesc:aa729d19bdf6ff34ba2e74b0fc8f5f354"><td class="mdescLeft">&#160;</td><td class="mdescRight">Changes the size of the input vector. <br /></td></tr>
+<tr class="memitem:ab8df54788a2523a35e0d8848ea6ba31c" id="r_ab8df54788a2523a35e0d8848ea6ba31c"><td class="memItemLeft"><a id="ab8df54788a2523a35e0d8848ea6ba31c" name="ab8df54788a2523a35e0d8848ea6ba31c"></a>
+virtual Index&#160;</td><td class="memItemRight"><b>getInputSize</b> () const</td></tr>
+<tr class="memdesc:ab8df54788a2523a35e0d8848ea6ba31c"><td class="mdescLeft">&#160;</td><td class="mdescRight">gets the size of the input vector <br /></td></tr>
+<tr class="memitem:a81b0077b0bdfdf65d086d3f19f365637" id="r_a81b0077b0bdfdf65d086d3f19f365637"><td class="memItemLeft"><a id="a81b0077b0bdfdf65d086d3f19f365637" name="a81b0077b0bdfdf65d086d3f19f365637"></a>
+virtual bool&#160;</td><td class="memItemRight"><b>checkInputVector</b> (const <a class="el" href="classstateObservation_1_1ObserverBase.html#a1f4384e4ec12cd4da2dc984688e345c1">StateVector</a> &amp;v) const</td></tr>
+<tr class="memitem:ad37f02d7414f848f6fcb10f5771a86b2" id="r_ad37f02d7414f848f6fcb10f5771a86b2"><td class="memItemLeft"><a id="ad37f02d7414f848f6fcb10f5771a86b2" name="ad37f02d7414f848f6fcb10f5771a86b2"></a>
+virtual <a class="el" href="#aaffc1ad0ba278858fed78e812a48254b">InputVector</a>&#160;</td><td class="memItemRight"><b>inputVectorConstant</b> (double c) const</td></tr>
+<tr class="memdesc:ad37f02d7414f848f6fcb10f5771a86b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a vector of input vector size having duplicated "c" value. <br /></td></tr>
+<tr class="memitem:a3e33809d64400a4ba820a2077a93375f" id="r_a3e33809d64400a4ba820a2077a93375f"><td class="memItemLeft"><a id="a3e33809d64400a4ba820a2077a93375f" name="a3e33809d64400a4ba820a2077a93375f"></a>
+virtual <a class="el" href="#aaffc1ad0ba278858fed78e812a48254b">InputVector</a>&#160;</td><td class="memItemRight"><b>inputVectorRandom</b> () const</td></tr>
+<tr class="memdesc:a3e33809d64400a4ba820a2077a93375f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a vector of input vector size having random values. <br /></td></tr>
+<tr class="memitem:a3a82e61c803df08cc1b86e2c8fe6f1ed" id="r_a3a82e61c803df08cc1b86e2c8fe6f1ed"><td class="memItemLeft"><a id="a3a82e61c803df08cc1b86e2c8fe6f1ed" name="a3a82e61c803df08cc1b86e2c8fe6f1ed"></a>
+virtual <a class="el" href="#aaffc1ad0ba278858fed78e812a48254b">InputVector</a>&#160;</td><td class="memItemRight"><b>inputVectorZero</b> () const</td></tr>
+<tr class="memdesc:a3a82e61c803df08cc1b86e2c8fe6f1ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a vector of input vector size having zero values. <br /></td></tr>
 <tr class="inherit_header pub_methods_classstateObservation_1_1KalmanFilterBase"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classstateObservation_1_1KalmanFilterBase')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classstateObservation_1_1KalmanFilterBase.html">stateObservation::KalmanFilterBase</a></td></tr>
-<tr class="memitem:a3e72944b85832c2891ffc5bdf2b833ce inherit pub_methods_classstateObservation_1_1KalmanFilterBase" id="r_a3e72944b85832c2891ffc5bdf2b833ce"><td class="memItemLeft">
-&#160;</td><td class="memItemRight"><b>KalmanFilterBase</b> ()</td></tr>
-<tr class="memdesc:a3e72944b85832c2891ffc5bdf2b833ce inherit pub_methods_classstateObservation_1_1KalmanFilterBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor. <br /></td></tr>
-<tr class="memitem:a0cfaac8bb175b12993815a448f487a85 inherit pub_methods_classstateObservation_1_1KalmanFilterBase" id="r_a0cfaac8bb175b12993815a448f487a85"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1KalmanFilterBase.html#a0cfaac8bb175b12993815a448f487a85">KalmanFilterBase</a> (Index n, Index m, Index p=0)</td></tr>
-<tr class="memitem:a47922cf0fba31a6ae25f00e79c8b31d3 inherit pub_methods_classstateObservation_1_1KalmanFilterBase" id="r_a47922cf0fba31a6ae25f00e79c8b31d3"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1KalmanFilterBase.html#a47922cf0fba31a6ae25f00e79c8b31d3">KalmanFilterBase</a> (Index n, Index nt, Index m, Index mt, Index p)</td></tr>
+<tr class="memitem:a1a98d9b6b0768d77f877332abcb361d3 inherit pub_methods_classstateObservation_1_1KalmanFilterBase" id="r_a1a98d9b6b0768d77f877332abcb361d3"><td class="memItemLeft">
+&#160;</td><td class="memItemRight"><b>KalmanFilterBase</b> (const std::shared_ptr&lt; <a class="el" href="classstateObservation_1_1IndexedInputArrayInterface.html">IndexedInputArrayInterface</a> &gt; input)</td></tr>
+<tr class="memdesc:a1a98d9b6b0768d77f877332abcb361d3 inherit pub_methods_classstateObservation_1_1KalmanFilterBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor. <br /></td></tr>
+<tr class="memitem:a96c6eb3525c4ffe5b97518d663fdb688 inherit pub_methods_classstateObservation_1_1KalmanFilterBase" id="r_a96c6eb3525c4ffe5b97518d663fdb688"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1KalmanFilterBase.html#a96c6eb3525c4ffe5b97518d663fdb688">KalmanFilterBase</a> (Index n, Index m, const std::shared_ptr&lt; <a class="el" href="classstateObservation_1_1IndexedInputArrayInterface.html">IndexedInputArrayInterface</a> &gt; input)</td></tr>
+<tr class="memitem:af9065cc53cd377d2130cc03b1dbe76b4 inherit pub_methods_classstateObservation_1_1KalmanFilterBase" id="r_af9065cc53cd377d2130cc03b1dbe76b4"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1KalmanFilterBase.html#af9065cc53cd377d2130cc03b1dbe76b4">KalmanFilterBase</a> (Index n, Index nt, Index m, Index mt, const std::shared_ptr&lt; <a class="el" href="classstateObservation_1_1IndexedInputArrayInterface.html">IndexedInputArrayInterface</a> &gt; input)</td></tr>
 <tr class="memitem:aff3e3f4640e238240a6431f64b039d99 inherit pub_methods_classstateObservation_1_1KalmanFilterBase" id="r_aff3e3f4640e238240a6431f64b039d99"><td class="memItemLeft">
 virtual void&#160;</td><td class="memItemRight"><b>setA</b> (const <a class="el" href="classstateObservation_1_1KalmanFilterBase.html#a1adb09e3b7688888ae6346a393b93eaa">Amatrix</a> &amp;A)</td></tr>
 <tr class="memdesc:aff3e3f4640e238240a6431f64b039d99 inherit pub_methods_classstateObservation_1_1KalmanFilterBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the value of the jacobian df/dx. <br /></td></tr>
@@ -364,11 +380,16 @@ const <a class="el" href="namespacestateObservation.html#a8075b3a5e1c85f87c8e5c0
 <tr class="memdesc:a0ffc285174be3099a9e370a775f3e7db inherit pub_methods_classstateObservation_1_1KalmanFilterBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the last Kalman gain matrix <br /></td></tr>
 <tr class="memitem:a662db61eaeec20c77938f9742409499f inherit pub_methods_classstateObservation_1_1KalmanFilterBase" id="r_a662db61eaeec20c77938f9742409499f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1KalmanFilterBase.html#a662db61eaeec20c77938f9742409499f">setStateArithmetics</a> (<a class="el" href="classstateObservation_1_1StateVectorArithmetics.html">StateVectorArithmetics</a> *arith)</td></tr>
 <tr class="inherit_header pub_methods_classstateObservation_1_1ZeroDelayObserver"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classstateObservation_1_1ZeroDelayObserver')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html">stateObservation::ZeroDelayObserver</a></td></tr>
-<tr class="memitem:a67290753c4b0c38046c82ee05f25ea4c inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a67290753c4b0c38046c82ee05f25ea4c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a67290753c4b0c38046c82ee05f25ea4c">ZeroDelayObserver</a> (Index n, Index m, Index p=0)</td></tr>
-<tr class="memitem:ae113ca300d3c114ff862b801bc797397 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_ae113ca300d3c114ff862b801bc797397"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#ae113ca300d3c114ff862b801bc797397">ZeroDelayObserver</a> ()</td></tr>
-<tr class="memdesc:ae113ca300d3c114ff862b801bc797397 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor (default values for n,m,p are zero).  <br /></td></tr>
+<tr class="memitem:a71f4415e719c28e38e6c910937ea6047 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a71f4415e719c28e38e6c910937ea6047"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a71f4415e719c28e38e6c910937ea6047">ZeroDelayObserver</a> (Index n, Index m, const std::shared_ptr&lt; <a class="el" href="classstateObservation_1_1IndexedInputArrayInterface.html">IndexedInputArrayInterface</a> &gt; input)</td></tr>
+<tr class="memitem:adf658c2a2e135a2c0e8d41194a3fc73f inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_adf658c2a2e135a2c0e8d41194a3fc73f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#adf658c2a2e135a2c0e8d41194a3fc73f">ZeroDelayObserver</a> (const std::shared_ptr&lt; <a class="el" href="classstateObservation_1_1IndexedInputArrayInterface.html">IndexedInputArrayInterface</a> &gt; input)</td></tr>
+<tr class="memdesc:adf658c2a2e135a2c0e8d41194a3fc73f inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor (default values for n,m are zero).  <br /></td></tr>
 <tr class="memitem:acd7af6689312c7a0696c4ca39c4aed78 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_acd7af6689312c7a0696c4ca39c4aed78"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#acd7af6689312c7a0696c4ca39c4aed78">~ZeroDelayObserver</a> ()</td></tr>
 <tr class="memdesc:acd7af6689312c7a0696c4ca39c4aed78 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor.  <br /></td></tr>
+<tr class="memitem:ae2e3e434bbaad6d7dd20a9178b37f8e9 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_ae2e3e434bbaad6d7dd20a9178b37f8e9"><td class="memItemLeft">
+&#160;</td><td class="memItemRight"><b>ZeroDelayObserver</b> (const ZeroDelayObserver &amp;)=delete</td></tr>
+<tr class="memdesc:ae2e3e434bbaad6d7dd20a9178b37f8e9 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Not copyable: the copy would share the buffer of inputs. <br /></td></tr>
+<tr class="memitem:a6e1d36f301361bb3e15b3ab20845ee84 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a6e1d36f301361bb3e15b3ab20845ee84"><td class="memItemLeft">
+<a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a71f4415e719c28e38e6c910937ea6047">ZeroDelayObserver</a> &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (const <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a71f4415e719c28e38e6c910937ea6047">ZeroDelayObserver</a> &amp;)=delete</td></tr>
 <tr class="memitem:a8247a916d22411cadd69cf6b0c60c87d inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a8247a916d22411cadd69cf6b0c60c87d"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a8247a916d22411cadd69cf6b0c60c87d">setState</a> (const <a class="el" href="classstateObservation_1_1ObserverBase.html#a1f4384e4ec12cd4da2dc984688e345c1">ObserverBase::StateVector</a> &amp;x_k, TimeIndex k)</td></tr>
 <tr class="memdesc:a8247a916d22411cadd69cf6b0c60c87d inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the value of the state vector at time index k.  <br /></td></tr>
 <tr class="memitem:a6b84739bae21890eab25714837b3fd03 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a6b84739bae21890eab25714837b3fd03"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a6b84739bae21890eab25714837b3fd03">setCurrentState</a> (const <a class="el" href="classstateObservation_1_1ObserverBase.html#a1f4384e4ec12cd4da2dc984688e345c1">ObserverBase::StateVector</a> &amp;x_k)</td></tr>
@@ -380,33 +401,38 @@ const <a class="el" href="namespacestateObservation.html#a8075b3a5e1c85f87c8e5c0
 <tr class="memdesc:ab6bbef08453356a144306e2af73efafd inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the measurement value at the next time index.  <br /></td></tr>
 <tr class="memitem:ae35c495bc1995b239cde4fb20d0b3181 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_ae35c495bc1995b239cde4fb20d0b3181"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#ae35c495bc1995b239cde4fb20d0b3181">clearMeasurements</a> ()</td></tr>
 <tr class="memdesc:ae35c495bc1995b239cde4fb20d0b3181 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all the given values of the measurements.  <br /></td></tr>
-<tr class="memitem:ab8d5d039dfa067c1be6d1594f0a4d84e inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_ab8d5d039dfa067c1be6d1594f0a4d84e"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#ab8d5d039dfa067c1be6d1594f0a4d84e">setInput</a> (const <a class="el" href="classstateObservation_1_1ObserverBase.html#a5149fd55bc16be4b9b8727854940db74">ObserverBase::InputVector</a> &amp;u_k, TimeIndex k)</td></tr>
-<tr class="memitem:a3ccba5bc930793b852967f47978fb540 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a3ccba5bc930793b852967f47978fb540"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a3ccba5bc930793b852967f47978fb540">pushInput</a> (const <a class="el" href="classstateObservation_1_1ObserverBase.html#a5149fd55bc16be4b9b8727854940db74">ObserverBase::InputVector</a> &amp;u_k)</td></tr>
-<tr class="memdesc:a3ccba5bc930793b852967f47978fb540 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the input value at the next time indext.  <br /></td></tr>
+<tr class="memitem:a733594673d38f93ad217c411b2504389 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a733594673d38f93ad217c411b2504389"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a733594673d38f93ad217c411b2504389">setInput</a> (const <a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;u_k, TimeIndex k)</td></tr>
+<tr class="memitem:a201a71c277f6a88a583ccae23af1cf44 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a201a71c277f6a88a583ccae23af1cf44"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a201a71c277f6a88a583ccae23af1cf44">pushInput</a> (const <a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;u_k)</td></tr>
+<tr class="memdesc:a201a71c277f6a88a583ccae23af1cf44 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the input value at the next time indext.  <br /></td></tr>
 <tr class="memitem:acaf69cf480e5392ca50cc030666d3fc2 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_acaf69cf480e5392ca50cc030666d3fc2"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#acaf69cf480e5392ca50cc030666d3fc2">clearInputs</a> ()</td></tr>
 <tr class="memitem:a6132bc68820990e18610bd6dfcf24d37 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a6132bc68820990e18610bd6dfcf24d37"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a6132bc68820990e18610bd6dfcf24d37">clearInputsAndMeasurements</a> ()</td></tr>
 <tr class="memdesc:a6132bc68820990e18610bd6dfcf24d37 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all the given values of the inputs and measurements.  <br /></td></tr>
 <tr class="memitem:a2f8fda2f8c75fbca3985d7872a2d93a5 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a2f8fda2f8c75fbca3985d7872a2d93a5"><td class="memItemLeft">virtual TimeIndex&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a2f8fda2f8c75fbca3985d7872a2d93a5">estimateState</a> ()</td></tr>
 <tr class="memdesc:a2f8fda2f8c75fbca3985d7872a2d93a5 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">run the observer until the measurement vector is depleted.  <br /></td></tr>
-<tr class="memitem:a9a9476e99bc788955a66ecb87eca56c2 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a9a9476e99bc788955a66ecb87eca56c2"><td class="memItemLeft">virtual <a class="el" href="classstateObservation_1_1ObserverBase.html#a1f4384e4ec12cd4da2dc984688e345c1">ObserverBase::StateVector</a>&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a9a9476e99bc788955a66ecb87eca56c2">getEstimatedState</a> (TimeIndex k)</td></tr>
-<tr class="memdesc:a9a9476e99bc788955a66ecb87eca56c2 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">getestimated State  <br /></td></tr>
-<tr class="memitem:ad3a61b221fd4eda7a30019205f138e09 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_ad3a61b221fd4eda7a30019205f138e09"><td class="memItemLeft">virtual <a class="el" href="classstateObservation_1_1ObserverBase.html#a1f4384e4ec12cd4da2dc984688e345c1">ObserverBase::StateVector</a>&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#ad3a61b221fd4eda7a30019205f138e09">getCurrentEstimatedState</a> () const</td></tr>
-<tr class="memdesc:ad3a61b221fd4eda7a30019205f138e09 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the Current Estimated State.  <br /></td></tr>
+<tr class="memitem:a5a348a384d056d2a07e6c0ada87f2633 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a5a348a384d056d2a07e6c0ada87f2633"><td class="memItemLeft">virtual const <a class="el" href="classstateObservation_1_1ObserverBase.html#a1f4384e4ec12cd4da2dc984688e345c1">ObserverBase::StateVector</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a5a348a384d056d2a07e6c0ada87f2633">getEstimatedState</a> (TimeIndex k)</td></tr>
+<tr class="memdesc:a5a348a384d056d2a07e6c0ada87f2633 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">getestimated State  <br /></td></tr>
+<tr class="memitem:a9bcf69dbd40f47ea7e96fb8be9cecf27 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a9bcf69dbd40f47ea7e96fb8be9cecf27"><td class="memItemLeft">virtual const <a class="el" href="classstateObservation_1_1ObserverBase.html#a1f4384e4ec12cd4da2dc984688e345c1">ObserverBase::StateVector</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a9bcf69dbd40f47ea7e96fb8be9cecf27">getCurrentEstimatedState</a> () const</td></tr>
+<tr class="memdesc:a9bcf69dbd40f47ea7e96fb8be9cecf27 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the Current Estimated State.  <br /></td></tr>
+<tr class="memitem:a6b53ba9b2920cb3466f6990862aa15bc inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a6b53ba9b2920cb3466f6990862aa15bc"><td class="memItemLeft">virtual <a class="el" href="classstateObservation_1_1ObserverBase.html#a1f4384e4ec12cd4da2dc984688e345c1">ObserverBase::StateVector</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a6b53ba9b2920cb3466f6990862aa15bc">getCurrentEstimatedState</a> ()</td></tr>
+<tr class="memdesc:a6b53ba9b2920cb3466f6990862aa15bc inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the Current Estimated State.  <br /></td></tr>
 <tr class="memitem:abe08f4022ab1584da59d0acb4abadc3d inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_abe08f4022ab1584da59d0acb4abadc3d"><td class="memItemLeft">
 virtual TimeIndex&#160;</td><td class="memItemRight"><b>getCurrentTime</b> () const</td></tr>
 <tr class="memdesc:abe08f4022ab1584da59d0acb4abadc3d inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the value of the time index of the current state estimation. <br /></td></tr>
-<tr class="memitem:af141608c2857819761637dd236857e30 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_af141608c2857819761637dd236857e30"><td class="memItemLeft">
-<a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a>&#160;</td><td class="memItemRight"><b>getInput</b> (TimeIndex k) const</td></tr>
-<tr class="memdesc:af141608c2857819761637dd236857e30 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the value of the input of the time index k. <br /></td></tr>
+<tr class="memitem:a069099a92013fc640e11cb800c91c982 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a069099a92013fc640e11cb800c91c982"><td class="memItemLeft">
+const <a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;&#160;</td><td class="memItemRight"><b>getInput</b> (TimeIndex k) const</td></tr>
+<tr class="memdesc:a069099a92013fc640e11cb800c91c982 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the value of the input of the time index k. <br /></td></tr>
+<tr class="memitem:adcf0b815df872ad1dc1d4c3ac240a907 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_adcf0b815df872ad1dc1d4c3ac240a907"><td class="memItemLeft">
+<a class="el" href="classstateObservation_1_1InputBase.html">InputBase</a> &amp;&#160;</td><td class="memItemRight"><b>getInput</b> (TimeIndex k)</td></tr>
+<tr class="memdesc:adcf0b815df872ad1dc1d4c3ac240a907 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the value of the input of the time index k. <br /></td></tr>
 <tr class="memitem:a0e2cb6c901cff55a196b187da8bff0ed inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a0e2cb6c901cff55a196b187da8bff0ed"><td class="memItemLeft">
 virtual TimeSize&#160;</td><td class="memItemRight"><b>getInputsNumber</b> () const</td></tr>
 <tr class="memdesc:a0e2cb6c901cff55a196b187da8bff0ed inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of available inputs. <br /></td></tr>
 <tr class="memitem:a55f70e3ee35420852efef749630dfaa6 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a55f70e3ee35420852efef749630dfaa6"><td class="memItemLeft">
 virtual TimeIndex&#160;</td><td class="memItemRight"><b>getInputTime</b> () const</td></tr>
 <tr class="memdesc:a55f70e3ee35420852efef749630dfaa6 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the time index of the last given input. <br /></td></tr>
-<tr class="memitem:a4816b197ccfccf2186810321d1ccb845 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_a4816b197ccfccf2186810321d1ccb845"><td class="memItemLeft">
-<a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a>&#160;</td><td class="memItemRight"><b>getMeasurement</b> (TimeIndex k) const</td></tr>
-<tr class="memdesc:a4816b197ccfccf2186810321d1ccb845 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the measurement of the time index k. <br /></td></tr>
+<tr class="memitem:ad89cd416a8b39d28fc0d05da6cd37b12 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_ad89cd416a8b39d28fc0d05da6cd37b12"><td class="memItemLeft">
+const <a class="el" href="namespacestateObservation.html#af12c1d00c2ef533fe40f8ceb1b45ef0d">Vector</a> &amp;&#160;</td><td class="memItemRight"><b>getMeasurement</b> (TimeIndex k) const</td></tr>
+<tr class="memdesc:ad89cd416a8b39d28fc0d05da6cd37b12 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the measurement of the time index k. <br /></td></tr>
 <tr class="memitem:aa48669294dadf74a5aa6a6644ff44bd8 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver" id="r_aa48669294dadf74a5aa6a6644ff44bd8"><td class="memItemLeft">
 virtual TimeIndex&#160;</td><td class="memItemRight"><b>getMeasurementTime</b> () const</td></tr>
 <tr class="memdesc:aa48669294dadf74a5aa6a6644ff44bd8 inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the time index of the last given measurement. <br /></td></tr>
@@ -414,10 +440,11 @@ virtual TimeIndex&#160;</td><td class="memItemRight"><b>getMeasurementTime</b> (
 virtual TimeSize&#160;</td><td class="memItemRight"><b>getMeasurementsNumber</b> () const</td></tr>
 <tr class="memdesc:a0ae3ebd03bd517d3abca7926beecf65b inherit pub_methods_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the number of regitered measurements. <br /></td></tr>
 <tr class="inherit_header pub_methods_classstateObservation_1_1ObserverBase"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classstateObservation_1_1ObserverBase')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classstateObservation_1_1ObserverBase.html">stateObservation::ObserverBase</a></td></tr>
-<tr class="memitem:aa937a38361b807f4d1fca6d79d9cc73f inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_aa937a38361b807f4d1fca6d79d9cc73f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#aa937a38361b807f4d1fca6d79d9cc73f">ObserverBase</a> (Index n, Index m, Index p=0)</td></tr>
+<tr class="memitem:ace79a87bdea57c2962e5c1fc8c459c2a inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_ace79a87bdea57c2962e5c1fc8c459c2a"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#ace79a87bdea57c2962e5c1fc8c459c2a">ObserverBase</a> (Index n, Index m)</td></tr>
+<tr class="memdesc:ace79a87bdea57c2962e5c1fc8c459c2a inherit pub_methods_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">InputVector is the type of the input vector.  <br /></td></tr>
 <tr class="memitem:a63edca8f6eb7df4af113e0ee534cde94 inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_a63edca8f6eb7df4af113e0ee534cde94"><td class="memItemLeft">
 &#160;</td><td class="memItemRight"><b>ObserverBase</b> ()</td></tr>
-<tr class="memdesc:a63edca8f6eb7df4af113e0ee534cde94 inherit pub_methods_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">default constructor (default values for n,m,p are zero) <br /></td></tr>
+<tr class="memdesc:a63edca8f6eb7df4af113e0ee534cde94 inherit pub_methods_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">default constructor (default values for n,m are zero) <br /></td></tr>
 <tr class="memitem:a4e6e83453223086b348fde29cca652ae inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_a4e6e83453223086b348fde29cca652ae"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#a4e6e83453223086b348fde29cca652ae">~ObserverBase</a> ()</td></tr>
 <tr class="memdesc:a4e6e83453223086b348fde29cca652ae inherit pub_methods_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor.  <br /></td></tr>
 <tr class="memitem:af4615bbfca2ea0291f89581463022777 inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_af4615bbfca2ea0291f89581463022777"><td class="memItemLeft">
@@ -426,9 +453,6 @@ virtual Index&#160;</td><td class="memItemRight"><b>getStateSize</b> () const</t
 <tr class="memitem:a33a84875bcb68696e54130f3a21ccbc3 inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_a33a84875bcb68696e54130f3a21ccbc3"><td class="memItemLeft">
 virtual Index&#160;</td><td class="memItemRight"><b>getMeasureSize</b> () const</td></tr>
 <tr class="memdesc:a33a84875bcb68696e54130f3a21ccbc3 inherit pub_methods_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">gets the size of the measurement vector <br /></td></tr>
-<tr class="memitem:a97bf85204bfd97ffcfd0cac730ca284c inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_a97bf85204bfd97ffcfd0cac730ca284c"><td class="memItemLeft">
-virtual Index&#160;</td><td class="memItemRight"><b>getInputSize</b> () const</td></tr>
-<tr class="memdesc:a97bf85204bfd97ffcfd0cac730ca284c inherit pub_methods_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">gets the size of the input vector <br /></td></tr>
 <tr class="memitem:a6dc5c870bbd655ade60fdd5843e983f7 inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_a6dc5c870bbd655ade60fdd5843e983f7"><td class="memItemLeft">virtual <a class="el" href="classstateObservation_1_1ObserverBase.html#a1f4384e4ec12cd4da2dc984688e345c1">StateVector</a>&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#a6dc5c870bbd655ade60fdd5843e983f7">stateVectorConstant</a> (double c) const</td></tr>
 <tr class="memitem:a57784dd6e8312fb2cb32f75eb6139900 inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_a57784dd6e8312fb2cb32f75eb6139900"><td class="memItemLeft">
 virtual <a class="el" href="classstateObservation_1_1ObserverBase.html#a1f4384e4ec12cd4da2dc984688e345c1">StateVector</a>&#160;</td><td class="memItemRight"><b>stateVectorRandom</b> () const</td></tr>
@@ -451,18 +475,6 @@ virtual <a class="el" href="classstateObservation_1_1ObserverBase.html#abf28d39d
 <tr class="memitem:a93a5ce8acdf83772080fd7929ff53af4 inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_a93a5ce8acdf83772080fd7929ff53af4"><td class="memItemLeft">
 virtual bool&#160;</td><td class="memItemRight"><b>checkMeasureVector</b> (const <a class="el" href="classstateObservation_1_1ObserverBase.html#abf28d39d18e070f71bac67695f39e867">MeasureVector</a> &amp;) const</td></tr>
 <tr class="memdesc:a93a5ce8acdf83772080fd7929ff53af4 inherit pub_methods_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells whether or not the vector has the dimensions of a measurement vector. <br /></td></tr>
-<tr class="memitem:aa3ddeb50150d36eb99822fcf146d3711 inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_aa3ddeb50150d36eb99822fcf146d3711"><td class="memItemLeft">
-virtual <a class="el" href="classstateObservation_1_1ObserverBase.html#a5149fd55bc16be4b9b8727854940db74">InputVector</a>&#160;</td><td class="memItemRight"><b>inputVectorConstant</b> (double c) const</td></tr>
-<tr class="memdesc:aa3ddeb50150d36eb99822fcf146d3711 inherit pub_methods_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a vector of input vector size having duplicated "c" value. <br /></td></tr>
-<tr class="memitem:a497ad2bde0d0cf65762603ee73195f04 inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_a497ad2bde0d0cf65762603ee73195f04"><td class="memItemLeft">
-virtual <a class="el" href="classstateObservation_1_1ObserverBase.html#a5149fd55bc16be4b9b8727854940db74">InputVector</a>&#160;</td><td class="memItemRight"><b>inputVectorRandom</b> () const</td></tr>
-<tr class="memdesc:a497ad2bde0d0cf65762603ee73195f04 inherit pub_methods_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a vector of input vector size having random values. <br /></td></tr>
-<tr class="memitem:a8e1c76e1a7bd7a8296e78a6668eb6860 inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_a8e1c76e1a7bd7a8296e78a6668eb6860"><td class="memItemLeft">
-virtual <a class="el" href="classstateObservation_1_1ObserverBase.html#a5149fd55bc16be4b9b8727854940db74">InputVector</a>&#160;</td><td class="memItemRight"><b>inputVectorZero</b> () const</td></tr>
-<tr class="memdesc:a8e1c76e1a7bd7a8296e78a6668eb6860 inherit pub_methods_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a vector of input vector size having zero values. <br /></td></tr>
-<tr class="memitem:a9ca0d6719a6a4056a71c0b73e3c8a383 inherit pub_methods_classstateObservation_1_1ObserverBase" id="r_a9ca0d6719a6a4056a71c0b73e3c8a383"><td class="memItemLeft">
-virtual bool&#160;</td><td class="memItemRight"><b>checkInputVector</b> (const <a class="el" href="classstateObservation_1_1ObserverBase.html#a5149fd55bc16be4b9b8727854940db74">InputVector</a> &amp;) const</td></tr>
-<tr class="memdesc:a9ca0d6719a6a4056a71c0b73e3c8a383 inherit pub_methods_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells whether or not the vector has the dimensions of a input vector. <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -486,6 +498,7 @@ Protected Attributes</h2></td></tr>
 <tr class="memdesc:a1a0446468e7972218e14427d9cb45972"><td class="mdescLeft">&#160;</td><td class="mdescRight">The container of the Input-State matrix.  <br /></td></tr>
 <tr class="memitem:af81ee626839283e30e3c3ad676dc2fb7" id="r_af81ee626839283e30e3c3ad676dc2fb7"><td class="memItemLeft"><a class="el" href="namespacestateObservation.html#a8075b3a5e1c85f87c8e5c05b60100f1d">Matrix</a>&#160;</td><td class="memItemRight"><a class="el" href="#af81ee626839283e30e3c3ad676dc2fb7">b_</a></td></tr>
 <tr class="memdesc:af81ee626839283e30e3c3ad676dc2fb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The container of the Input-Measurement matrix.  <br /></td></tr>
+<tr class="memitem:a66913dc2be3cc9354cae4a1e3613662b" id="r_a66913dc2be3cc9354cae4a1e3613662b"><td class="memItemLeft">Index&#160;</td><td class="memItemRight"><a class="el" href="#a66913dc2be3cc9354cae4a1e3613662b">p_</a></td></tr>
 <tr class="inherit_header pro_attribs_classstateObservation_1_1KalmanFilterBase"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_attribs_classstateObservation_1_1KalmanFilterBase')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="classstateObservation_1_1KalmanFilterBase.html">stateObservation::KalmanFilterBase</a></td></tr>
 <tr class="memitem:aa249c7136a7b222c84343577c582a9c0 inherit pro_attribs_classstateObservation_1_1KalmanFilterBase" id="r_aa249c7136a7b222c84343577c582a9c0"><td class="memItemLeft">Index&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1KalmanFilterBase.html#aa249c7136a7b222c84343577c582a9c0">nt_</a></td></tr>
 <tr class="memdesc:aa249c7136a7b222c84343577c582a9c0 inherit pro_attribs_classstateObservation_1_1KalmanFilterBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">the size of tangent space of the state space  <br /></td></tr>
@@ -515,15 +528,13 @@ struct <a class="el" href="structstateObservation_1_1KalmanFilterBase_1_1optimiz
 <tr class="memdesc:a8117ab4e9354603b9233fe5c316639b9 inherit pro_attribs_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">while the measurements and iputs are put in lists  <br /></td></tr>
 <tr class="memitem:a6c19c097d2780bb922eee1da1cd15b35 inherit pro_attribs_classstateObservation_1_1ZeroDelayObserver" id="r_a6c19c097d2780bb922eee1da1cd15b35"><td class="memItemLeft">IndexedVectorArray&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a6c19c097d2780bb922eee1da1cd15b35">y_</a></td></tr>
 <tr class="memdesc:a6c19c097d2780bb922eee1da1cd15b35 inherit pro_attribs_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Container for the measurements.  <br /></td></tr>
-<tr class="memitem:a586b3f05416f37af3d8604b0e444cded inherit pro_attribs_classstateObservation_1_1ZeroDelayObserver" id="r_a586b3f05416f37af3d8604b0e444cded"><td class="memItemLeft">IndexedVectorArray&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a586b3f05416f37af3d8604b0e444cded">u_</a></td></tr>
-<tr class="memdesc:a586b3f05416f37af3d8604b0e444cded inherit pro_attribs_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Container for the inputs.  <br /></td></tr>
+<tr class="memitem:a787f9e2fe7cd0b0d7d4f94312c96942c inherit pro_attribs_classstateObservation_1_1ZeroDelayObserver" id="r_a787f9e2fe7cd0b0d7d4f94312c96942c"><td class="memItemLeft">std::shared_ptr&lt; <a class="el" href="classstateObservation_1_1IndexedInputArrayInterface.html">IndexedInputArrayInterface</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a787f9e2fe7cd0b0d7d4f94312c96942c">u_</a></td></tr>
+<tr class="memdesc:a787f9e2fe7cd0b0d7d4f94312c96942c inherit pro_attribs_classstateObservation_1_1ZeroDelayObserver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Container for the inputs.  <br /></td></tr>
 <tr class="inherit_header pro_attribs_classstateObservation_1_1ObserverBase"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_attribs_classstateObservation_1_1ObserverBase')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="classstateObservation_1_1ObserverBase.html">stateObservation::ObserverBase</a></td></tr>
 <tr class="memitem:aaca1412cabd5d5ba82af27a6c11dd785 inherit pro_attribs_classstateObservation_1_1ObserverBase" id="r_aaca1412cabd5d5ba82af27a6c11dd785"><td class="memItemLeft">Index&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#aaca1412cabd5d5ba82af27a6c11dd785">n_</a></td></tr>
 <tr class="memdesc:aaca1412cabd5d5ba82af27a6c11dd785 inherit pro_attribs_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">stateSize is the size of the state vector  <br /></td></tr>
 <tr class="memitem:ad44535d044d6bf6e9637b86c52ab8720 inherit pro_attribs_classstateObservation_1_1ObserverBase" id="r_ad44535d044d6bf6e9637b86c52ab8720"><td class="memItemLeft">Index&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#ad44535d044d6bf6e9637b86c52ab8720">m_</a></td></tr>
 <tr class="memdesc:ad44535d044d6bf6e9637b86c52ab8720 inherit pro_attribs_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">measureSize is the size of measurements vector  <br /></td></tr>
-<tr class="memitem:a0ab2de4a694d2ef3e28b687c1a65579b inherit pro_attribs_classstateObservation_1_1ObserverBase" id="r_a0ab2de4a694d2ef3e28b687c1a65579b"><td class="memItemLeft">Index&#160;</td><td class="memItemRight"><a class="el" href="classstateObservation_1_1ObserverBase.html#a0ab2de4a694d2ef3e28b687c1a65579b">p_</a></td></tr>
-<tr class="memdesc:a0ab2de4a694d2ef3e28b687c1a65579b inherit pro_attribs_classstateObservation_1_1ObserverBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">inputSize is the size of the input vector  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -537,8 +548,26 @@ Additional Inherited Members</h2></td></tr>
 
  y_k=C_k x_k + D_k u_k + w_k
 </pre> 
-<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00047">47</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00048">48</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
+<a id="aaffc1ad0ba278858fed78e812a48254b" name="aaffc1ad0ba278858fed78e812a48254b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaffc1ad0ba278858fed78e812a48254b">&#9670;&#160;</a></span>InputVector</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef <a class="el" href="classstateObservation_1_1VectorInput.html">VectorInput</a> <a class="el" href="#aaffc1ad0ba278858fed78e812a48254b">stateObservation::LinearKalmanFilter::InputVector</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><a class="el" href="#aaffc1ad0ba278858fed78e812a48254b" title="InputVector is the type of the input vector.">InputVector</a> is the type of the input vector. </p>
+
+<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00064">64</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
+
+</div>
+</div>
 <a id="aa0941cd45b2840cf53ebeac7fc97da7e" name="aa0941cd45b2840cf53ebeac7fc97da7e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa0941cd45b2840cf53ebeac7fc97da7e">&#9670;&#160;</a></span>Bmatrix</h2>
 
@@ -553,7 +582,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>The type of the matrix linking the input to the state. </p>
 
-<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00060">60</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00067">67</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
 
 </div>
 </div>
@@ -571,7 +600,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>The type of the matrix linking the input to the measurement. </p>
 
-<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00063">63</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00070">70</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
 
 </div>
 </div>
@@ -613,7 +642,7 @@ Additional Inherited Members</h2></td></tr>
 <li>p : size of the input vector </li>
 </ul>
 
-<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00054">54</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00055">55</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
 
 </div>
 </div>
@@ -642,7 +671,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Default constructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00057">57</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00061">61</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
 
 </div>
 </div>
@@ -700,34 +729,6 @@ Additional Inherited Members</h2></td></tr>
 <p>changes the dimension of the measurement vector: resets the internal container for the measurement vectors and the containers for the matrices C, D, R </p>
 
 <p>Reimplemented from <a class="el" href="classstateObservation_1_1KalmanFilterBase.html#ab67b5ddb096384082292a5f1971168d0">stateObservation::KalmanFilterBase</a>.</p>
-
-</div>
-</div>
-<a id="aa729d19bdf6ff34ba2e74b0fc8f5f354" name="aa729d19bdf6ff34ba2e74b0fc8f5f354"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa729d19bdf6ff34ba2e74b0fc8f5f354">&#9670;&#160;</a></span>setInputSize()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual void stateObservation::LinearKalmanFilter::setInputSize </td>
-          <td>(</td>
-          <td class="paramtype">Index</td>          <td class="paramname"><span class="paramname"><em>p</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>changes the dimension of the input vector: resets the internal container for the input vectors and the containers for the matrices B, D </p>
-
-<p>Reimplemented from <a class="el" href="classstateObservation_1_1ZeroDelayObserver.html#a0f96c9bc6577b51e35c520719c5c965b">stateObservation::ZeroDelayObserver</a>.</p>
 
 </div>
 </div>
@@ -816,7 +817,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>The container of the Input-State matrix. </p>
 
-<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00124">124</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00143">143</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
 
 </div>
 </div>
@@ -842,7 +843,31 @@ Additional Inherited Members</h2></td></tr>
 
 <p>The container of the Input-Measurement matrix. </p>
 
-<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00127">127</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00146">146</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a66913dc2be3cc9354cae4a1e3613662b" name="a66913dc2be3cc9354cae4a1e3613662b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66913dc2be3cc9354cae4a1e3613662b">&#9670;&#160;</a></span>p_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Index stateObservation::LinearKalmanFilter::p_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="linear-kalman-filter_8hpp_source.html#l00149">149</a> of file <a class="el" href="linear-kalman-filter_8hpp_source.html">linear-kalman-filter.hpp</a>.</p>
 
 </div>
 </div>

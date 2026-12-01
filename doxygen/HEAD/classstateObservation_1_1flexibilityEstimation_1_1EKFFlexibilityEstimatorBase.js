@@ -1,6 +1,6 @@
 var classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase =
 [
-    [ "EKFFlexibilityEstimatorBase", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#a57bd701cf7b1e71380fe0a91e1fb2b91", null ],
+    [ "EKFFlexibilityEstimatorBase", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#acc3c2a4a40535ae8bcd7c444d878943f", null ],
     [ "~EKFFlexibilityEstimatorBase", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#a6d51a6b07fe1d2154dd6424016a923fc", null ],
     [ "setFlexibilityGuess", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#a25f59bf9ae780f40e7c00540bff2bce5", null ],
     [ "setFlexibilityCovariance", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#ae69973109b5ac7976be43beb14744edf", null ],
@@ -10,8 +10,8 @@ var classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBas
     [ "getProcessNoiseCovariance", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#a3dfbc349f2428b6f32b4c8d5bd1a6fc5", null ],
     [ "getMeasurementNoiseCovariance", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#af501021b695aff014743018ec65ed710", null ],
     [ "setMeasurement", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#af29afe44ee2bbed391e5eb90136dda8d", null ],
-    [ "setInput", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#a75ecd41d3950f5f453d3011314dea6ee", null ],
-    [ "setMeasurementInput", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#aaaef07360e95fffcf3750e9cab460f2d", null ],
+    [ "setInput", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#a7e05bf968d3206c94505c8cfd0d5ae7b", null ],
+    [ "setMeasurementInput", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#ad26c3835ad9680ff17fa730f3c8adae2", null ],
     [ "getFlexibilityVector", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#a3ae0d856c791a167d04dcd1178e1a05e", null ],
     [ "getFlexibility", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#a0d2194dee95a78daba44e7f4e099321a", null ],
     [ "getEKF", "classstateObservation_1_1flexibilityEstimation_1_1EKFFlexibilityEstimatorBase.html#a3e08fdac8a9652bce389f487e390cfe4", null ],

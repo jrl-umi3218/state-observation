@@ -128,6 +128,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:abf46a017cf1080e1caa28905e629ffda"><td class="mdescLeft">&#160;</td><td class="mdescRight">fills the <a class="el" href="structstateObservation_1_1kine_1_1Kinematics.html" title="Class facilitating the manipulation of the kinematics of a frame within another and the associated op...">Kinematics</a> object given its equivalent in the local frame.  <br /></td></tr>
 <tr class="memitem:a800cf533b73fb948f5b22488176a3e18" id="r_a800cf533b73fb948f5b22488176a3e18"><td class="memItemLeft">const Kinematics &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a800cf533b73fb948f5b22488176a3e18">integrate</a> (double dt)</td></tr>
 <tr class="memdesc:a800cf533b73fb948f5b22488176a3e18"><td class="mdescLeft">&#160;</td><td class="mdescRight">integrates the current kinematics over the timestep dt.  <br /></td></tr>
+<tr class="memitem:acae2e564c2b4b6738f42b9237ec7be0a" id="r_acae2e564c2b4b6738f42b9237ec7be0a"><td class="memItemLeft">const Kinematics &amp;&#160;</td><td class="memItemRight"><a class="el" href="#acae2e564c2b4b6738f42b9237ec7be0a">SE3_integration</a> (const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;vl_dt, const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;omega_l_dt)</td></tr>
+<tr class="memdesc:acae2e564c2b4b6738f42b9237ec7be0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">integrates the current kinematics over the timestep dt using the SE3 integration.  <br /></td></tr>
 <tr class="memitem:a1ecc6088283b3f4b7554decc88e4a68a" id="r_a1ecc6088283b3f4b7554decc88e4a68a"><td class="memItemLeft">const Kinematics &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a1ecc6088283b3f4b7554decc88e4a68a">update</a> (const Kinematics &amp;newValue, double dt, Flags::Byte=Flags::all)</td></tr>
 <tr class="memdesc:a1ecc6088283b3f4b7554decc88e4a68a"><td class="mdescLeft">&#160;</td><td class="mdescRight">updates the current kinematics (k) with the new ones (k+1).  <br /></td></tr>
 <tr class="memitem:add84ab592a47926089deb76546e3fd01" id="r_add84ab592a47926089deb76546e3fd01"><td class="memItemLeft">Kinematics&#160;</td><td class="memItemRight"><a class="el" href="#add84ab592a47926089deb76546e3fd01">getInverse</a> () const</td></tr>
@@ -172,7 +174,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="textblock"><p>Class facilitating the manipulation of the kinematics of a frame within another and the associated operations. </p>
 <p>The <a class="el" href="structstateObservation_1_1kine_1_1Kinematics.html" title="Class facilitating the manipulation of the kinematics of a frame within another and the associated op...">Kinematics</a> object contains the position, the orientation, the velocities and the accelerations of a frame 1 within another frame 2. The object <a class="el" href="structstateObservation_1_1kine_1_1Kinematics.html" title="Class facilitating the manipulation of the kinematics of a frame within another and the associated op...">Kinematics</a> is the expression of these kinematics in the global frame 2, while the <a class="el" href="structstateObservation_1_1kine_1_1LocalKinematics.html" title="Class facilitating the manipulation of the local kinematics of a frame within another and the associa...">LocalKinematics</a> object is their expression in the local frame 1. </p>
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00584">584</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00592">592</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a7afe734002c6abe2b5fc76e35a842f6c" name="a7afe734002c6abe2b5fc76e35a842f6c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7afe734002c6abe2b5fc76e35a842f6c">&#9670;&#160;</a></span>Kinematics() <span class="overload">[1/5]</span></h2>
@@ -197,7 +199,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00587">587</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00595">595</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 
 </div>
 </div>
@@ -408,6 +410,46 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="acae2e564c2b4b6738f42b9237ec7be0a" name="acae2e564c2b4b6738f42b9237ec7be0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acae2e564c2b4b6738f42b9237ec7be0a">&#9670;&#160;</a></span>SE3_integration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const Kinematics &amp; stateObservation::kine::Kinematics::SE3_integration </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>vl_dt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacestateObservation.html#a48b631a657b372795575083586eed2b7">Vector3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>omega_l_dt</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>integrates the current kinematics over the timestep dt using the SE3 integration. </p>
+<p>can be used to predict the future kinematics from the current ones. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dt</td><td>the timestep used for the integration </td></tr>
+    <tr><td class="paramname">vl_dt</td><td>local linear velocity times dt </td></tr>
+    <tr><td class="paramname">omega_l_dt</td><td>local angular velocity times dt </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>const <a class="el" href="structstateObservation_1_1kine_1_1Kinematics.html" title="Class facilitating the manipulation of the kinematics of a frame within another and the associated op...">Kinematics</a> &amp; </dd></dl>
+
+</div>
+</div>
 <a id="a1ecc6088283b3f4b7554decc88e4a68a" name="a1ecc6088283b3f4b7554decc88e4a68a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1ecc6088283b3f4b7554decc88e4a68a">&#9670;&#160;</a></span>update()</h2>
 
@@ -571,7 +613,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00669">669</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="rigid-body-kinematics_8hpp_source.html#l00685">685</a> of file <a class="el" href="rigid-body-kinematics_8hpp_source.html">rigid-body-kinematics.hpp</a>.</p>
 
 </div>
 </div>

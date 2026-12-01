@@ -67,14 +67,15 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"accelerometer-gyrometer-magnetometer_8hpp.html",
-"classstateObservation_1_1IMUDynamicalSystem.html#aadbece06a3272cb7eb391dda7daa872c",
-"classstateObservation_1_1KalmanFilterBase.html#a7776cbd6a7db09309fde06f1649e0328",
-"classstateObservation_1_1KineticsObserver.html#a69bf79e786c3d670853c5c24c5fbdf2a",
-"classstateObservation_1_1LipmDcmEstimator.html#a3d37c23836d259b96c1b3a10d313cbcf",
-"classstateObservation_1_1UnidimLipmDcmEstimator.html#a676f0f92bdc63f9c2d47db22d4479f9f",
-"classstateObservation_1_1flexibilityEstimation_1_1IMUFixedContactDynamicalSystem.html#aed5a4ad7ea15f5ce486dad24aef6ba3d",
-"structstateObservation_1_1CheckNaN.html"
+"Contact_8hpp_source.html",
+"classstateObservation_1_1ExtendedKalmanFilter.html#a783fccdfabbbb9393c9962c096d53eda",
+"classstateObservation_1_1IndexedMatrixArrayT.html",
+"classstateObservation_1_1KalmanFilterBase.html#aac2130c6d78753c6e798c8f8a1440804",
+"classstateObservation_1_1KineticsObserver.html#a7bfed24ff4a7aceb40d5d28519b497f1",
+"classstateObservation_1_1LipmDcmEstimator.html#a2bf92e58acf90a4a42586948b38c51ff",
+"classstateObservation_1_1WaikoHumanoid.html#a693ce7a9398e948aa9fc3a091ea5a1e2",
+"classstateObservation_1_1flexibilityEstimation_1_1IMUFixedContactDynamicalSystem.html#a39bea4349f5ffff0824deb6941315c1d",
+"namespacestateObservation.html#afcf925e9d95458823cbfd15f8462e9bd"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

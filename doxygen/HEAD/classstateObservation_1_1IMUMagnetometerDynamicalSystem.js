@@ -2,8 +2,8 @@ var classstateObservation_1_1IMUMagnetometerDynamicalSystem =
 [
     [ "IMUMagnetometerDynamicalSystem", "classstateObservation_1_1IMUMagnetometerDynamicalSystem.html#ae2ef186b4c92eaf59421142b3786a088", null ],
     [ "~IMUMagnetometerDynamicalSystem", "classstateObservation_1_1IMUMagnetometerDynamicalSystem.html#a16cc37f7d92bd6ac29357933f637a416", null ],
-    [ "stateDynamics", "classstateObservation_1_1IMUMagnetometerDynamicalSystem.html#a9bbf84c3905c5c4ec55d4636400396ca", null ],
-    [ "measureDynamics", "classstateObservation_1_1IMUMagnetometerDynamicalSystem.html#a97785ac511307120875aa044b949c1db", null ],
+    [ "stateDynamics", "classstateObservation_1_1IMUMagnetometerDynamicalSystem.html#ae5850e862258a4d5bf42f7d321ec807b", null ],
+    [ "measureDynamics", "classstateObservation_1_1IMUMagnetometerDynamicalSystem.html#a36d104effd7995b711ae24b24985a209", null ],
     [ "setProcessNoise", "classstateObservation_1_1IMUMagnetometerDynamicalSystem.html#ac56845ec6b4efe006f52dd926a080251", null ],
     [ "resetProcessNoise", "classstateObservation_1_1IMUMagnetometerDynamicalSystem.html#aca222272ef61908e62aa7b1eadb7320e", null ],
     [ "getProcessNoise", "classstateObservation_1_1IMUMagnetometerDynamicalSystem.html#ad723b19ae44855747e774bed281f298e", null ],
