@@ -1,5 +1,5 @@
 <map id="stateObservation::odometry::LoContact" name="stateObservation::odometry::LoContact">
 <area shape="rect" id="Node000001" title="&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;—Contacts&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;—" alt="" coords="23,98,227,143"/>
 <area shape="rect" id="Node000002" href="$structstateObservation_1_1measurements_1_1Contact.html" title=" " alt="" coords="5,5,245,50"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,66,128,98,122,98,122,66"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,64,127,99,123,97,123,68"/>
 </map>

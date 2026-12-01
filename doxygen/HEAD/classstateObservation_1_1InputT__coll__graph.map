@@ -1,5 +1,5 @@
 <map id="stateObservation::InputT&lt; InputType &gt;" name="stateObservation::InputT&lt; InputType &gt;">
 <area shape="rect" id="Node000001" title="Input with specified type." alt="" coords="17,81,200,126"/>
 <area shape="rect" id="Node000002" href="$classstateObservation_1_1InputBase.html" title="Base class for inputs, necessary to do polymorphism." alt="" coords="5,5,212,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,49,111,80,106,80,106,49"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,47,111,81,106,79,107,51"/>
 </map>

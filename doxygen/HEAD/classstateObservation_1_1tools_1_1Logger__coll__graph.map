@@ -1,20 +1,20 @@
 <map id="stateObservation::tools::Logger" name="stateObservation::tools::Logger">
 <area shape="rect" id="Node000001" title=" " alt="" coords="250,604,423,649"/>
 <area shape="rect" id="Node000002" title=" " alt="" coords="354,242,441,270"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="399,285,392,394,375,531,370,557,363,581,351,605,347,602,358,579,365,555,370,531,386,393,394,285"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="398,283,392,394,375,531,370,557,363,581,351,606,347,601,358,579,365,555,370,531,386,393,395,287"/>
 <area shape="rect" id="Node000005" href="$structstateObservation_1_1tools_1_1Logger_1_1log__s.html" title=" " alt="" coords="187,352,360,396"/>
-<area shape="poly" id="edge9_Node000005_Node000002" title=" " alt="" coords="351,280,316,305,298,328,285,352,280,350,293,325,312,301,348,275"/>
+<area shape="poly" id="edge9_Node000005_Node000002" title=" " alt="" coords="348,279,316,305,298,328,284,353,280,349,293,325,312,301,352,276"/>
 <area shape="rect" id="Node000003" title=" " alt="" coords="332,132,471,176"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="403,192,401,242,395,242,397,192"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="401,190,401,243,396,241,399,194"/>
 <area shape="rect" id="Node000004" title=" " alt="" coords="190,469,360,531"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="299,543,328,602,323,605,294,546"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="277,412,277,469,272,469,271,412"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="298,542,328,604,323,603,295,547"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="275,409,277,470,272,468,272,414"/>
 <area shape="rect" id="Node000006" href="$classstateObservation_1_1IndexedMatrixArrayT.html" title=" " alt="" coords="131,234,323,279"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="233,294,242,327,256,350,252,352,237,329,228,295"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="231,292,242,327,257,351,251,351,237,329,230,297"/>
 <area shape="rect" id="Node000007" href="$classstateObservation_1_1IndexedObjectArrayT.html" title="This class describes a structure that enables to store array of objects with time indexation." alt="" coords="111,123,308,185"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="220,200,226,233,220,234,215,201"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="218,197,226,234,220,233,217,203"/>
 <area shape="rect" id="Node000008" href="$classstateObservation_1_1IndexedObjectArrayBase.html" title="This class describes a structure that enables to store array of objects with time indexation." alt="" coords="5,5,198,50"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="132,60,185,121,181,124,128,63"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="130,59,186,122,181,123,130,64"/>
 <area shape="rect" id="Node000009" title=" " alt="" coords="222,14,413,42"/>
-<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="299,55,237,125,233,121,295,51"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="295,55,238,124,233,121,298,51"/>
 </map>

@@ -1,9 +1,9 @@
 <map id="stateObservation::IndexedInputArrayInterface" name="stateObservation::IndexedInputArrayInterface">
 <area shape="rect" id="Node000001" title="Class that DECLARES all the neccessary functions for the handling of an array of indexed inputs." alt="" coords="246,44,438,89"/>
 <area shape="rect" id="Node000003" href="$classstateObservation_1_1IndexedInputArrayT.html" title=" " alt="" coords="486,5,687,50"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="453,46,485,41,486,46,454,51"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="453,46,488,43,483,44,454,51"/>
 <area shape="rect" id="Node000004" href="$classstateObservation_1_1IndexedInputArrayT.html" title="Array of type&#45;specified indexed input objects. Uses polymorphism to manage the list for any input typ..." alt="" coords="490,74,683,136"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="454,81,490,87,490,92,453,87"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="453,81,493,90,487,90,453,87"/>
 <area shape="rect" id="Node000002" href="$classstateObservation_1_1IndexedObjectArrayBase.html" title="This class describes a structure that enables to store array of objects with time indexation." alt="" coords="5,44,198,89"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,64,245,64,245,69,213,69"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,64,248,66,243,67,213,69"/>
 </map>

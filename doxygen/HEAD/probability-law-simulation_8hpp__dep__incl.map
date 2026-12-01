@@ -1,43 +1,43 @@
 <map id="/build/source/include/state&#45;observation/tools/probability&#45;law&#45;simulation.hpp" name="/build/source/include/state&#45;observation/tools/probability&#45;law&#45;simulation.hpp">
 <area shape="rect" id="Node000001" title=" " alt="" coords="1631,5,1856,67"/>
 <area shape="rect" id="Node000002" href="$rigid-body-kinematics_8hpp.html" title="Implements integrators for the kinematics, in terms or rotations and translations." alt="" coords="1645,115,1842,177"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1746,83,1746,114,1741,114,1741,83"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1745,80,1745,116,1741,113,1742,85"/>
 <area shape="rect" id="Node000003" href="$imu-dynamical-system_8hpp.html" title="The file describes the dynamical system defined by an inertial measurement unit (IMU) fixed on a rigi..." alt="" coords="5,233,263,295"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1630,153,1329,162,939,178,555,199,396,213,276,227,237,235,236,230,275,222,396,207,555,194,939,172,1329,157,1630,147"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1627,151,1329,162,939,178,555,199,396,213,276,227,237,235,235,230,275,222,396,207,555,194,939,172,1329,157,1632,150"/>
 <area shape="rect" id="Node000005" href="$imu-magnetometer-dynamical-system_8hpp.html" title="The file describes the dynamical system defined by an inertial measurement unit (IMU) fixed on a rigi..." alt="" coords="287,225,565,303"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="1630,151,1431,155,1169,168,874,190,725,207,578,227,566,229,565,224,578,222,724,202,874,185,1168,162,1431,150,1630,145"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="1627,148,1431,155,1169,168,874,190,725,207,578,227,567,229,565,224,578,222,724,202,874,185,1168,162,1431,150,1632,148"/>
 <area shape="rect" id="Node000006" href="$imu-mltpctive-dynamical-system_8hpp_source.html" title=" " alt="" coords="590,225,833,303"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="1630,153,1474,160,1278,173,1061,195,845,227,834,229,833,224,844,222,1061,190,1277,168,1474,154,1630,147"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="1627,150,1474,160,1278,173,1061,195,845,227,834,229,833,224,844,222,1061,190,1277,168,1474,154,1632,150"/>
 <area shape="rect" id="Node000008" href="$kinetics-observer_8hpp.html" title="Unified Kinetics estimator." alt="" coords="856,233,1097,295"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="1630,158,1389,183,1249,203,1109,227,1076,235,1074,230,1108,222,1248,197,1389,178,1629,153"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="1627,156,1389,183,1249,203,1109,227,1076,235,1074,230,1108,222,1248,197,1389,178,1632,155"/>
 <area shape="rect" id="Node000009" href="$lipm-dcm-estimator_8hpp.html" title=" " alt="" coords="1121,233,1379,295"/>
-<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="1630,173,1391,227,1359,235,1358,230,1389,222,1629,168"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="1627,171,1391,227,1359,235,1358,230,1389,222,1632,170"/>
 <area shape="rect" id="Node000010" href="$zmp-tracking-gain-estimator_8hpp_source.html" title=" " alt="" coords="1402,225,1610,303"/>
-<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="1669,186,1587,226,1584,222,1667,181"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="1671,183,1586,227,1584,222,1666,185"/>
 <area shape="rect" id="Node000011" href="$imu-elastic-local-frame-dynamical-system_8hpp_source.html" title=" " alt="" coords="1634,225,1853,303"/>
-<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="1746,192,1746,224,1741,224,1741,192"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="1745,190,1745,226,1741,223,1742,194"/>
 <area shape="rect" id="Node000014" href="$imu-fixed-contact-dynamical-system_8hpp.html" title="Definitions of the dynamical system of a robot flexibility with an IMU sensor." alt="" coords="1878,225,2092,303"/>
-<area shape="poly" id="edge13_Node000002_Node000014" title=" " alt="" coords="1821,181,1905,222,1903,226,1819,186"/>
+<area shape="poly" id="edge13_Node000002_Node000014" title=" " alt="" coords="1820,181,1907,224,1901,224,1819,186"/>
 <area shape="rect" id="Node000017" href="$stable-imu-fixed-contact-dynamical-system_8hpp_source.html" title=" " alt="" coords="2116,225,2344,303"/>
-<area shape="poly" id="edge16_Node000002_Node000017" title=" " alt="" coords="1857,167,2104,222,2116,225,2115,230,2103,227,1856,172"/>
+<area shape="poly" id="edge16_Node000002_Node000017" title=" " alt="" coords="1857,167,2104,222,2118,228,2113,228,2103,227,1857,172"/>
 <area shape="rect" id="Node000018" href="$tilt-estimator-humanoid_8hpp.html" title="Version of the Tilt Estimator that implements all the necessary functions to perform the estimation f..." alt="" coords="2368,233,2577,295"/>
-<area shape="poly" id="edge17_Node000002_Node000018" title=" " alt="" coords="1857,152,2089,176,2224,196,2357,222,2388,230,2386,235,2356,227,2223,202,2089,182,1857,158"/>
+<area shape="poly" id="edge17_Node000002_Node000018" title=" " alt="" coords="1857,152,2089,176,2224,196,2357,222,2390,233,2384,232,2356,227,2223,202,2089,182,1857,158"/>
 <area shape="rect" id="Node000019" href="$waiko-humanoid_8hpp.html" title=" " alt="" coords="2601,233,2803,295"/>
-<area shape="poly" id="edge18_Node000002_Node000019" title=" " alt="" coords="1857,146,2004,152,2188,165,2390,188,2591,222,2621,230,2620,235,2589,227,2389,193,2187,171,2004,158,1856,152"/>
+<area shape="poly" id="edge18_Node000002_Node000019" title=" " alt="" coords="1856,146,2004,152,2188,165,2390,188,2591,222,2623,233,2618,232,2589,227,2389,193,2187,171,2004,158,1857,152"/>
 <area shape="rect" id="Node000020" href="$IMU_8hpp_source.html" title=" " alt="" coords="2826,233,3071,295"/>
-<area shape="poly" id="edge19_Node000002_Node000020" title=" " alt="" coords="1857,145,2041,150,2281,162,2548,185,2683,201,2816,222,2852,230,2851,235,2815,227,2683,207,2547,190,2280,167,2041,155,1857,150"/>
+<area shape="poly" id="edge19_Node000002_Node000020" title=" " alt="" coords="1857,145,2041,150,2281,162,2548,185,2683,201,2816,222,2854,233,2849,232,2815,227,2683,207,2547,190,2280,167,2041,155,1857,150"/>
 <area shape="rect" id="Node000021" href="$legged-odometry-manager_8hpp_source.html" title=" " alt="" coords="3094,225,3299,303"/>
-<area shape="poly" id="edge20_Node000002_Node000021" title=" " alt="" coords="1857,147,2133,156,2487,170,2833,192,2975,206,3084,222,3095,224,3094,230,3083,227,2975,211,2832,198,2487,176,2133,161,1857,153"/>
+<area shape="poly" id="edge20_Node000002_Node000021" title=" " alt="" coords="1857,147,2133,156,2487,170,2833,192,2975,206,3084,222,3097,227,3092,227,3083,227,2975,211,2832,198,2487,176,2133,161,1857,153"/>
 <area shape="rect" id="Node000004" href="$imu-attitude-trajectory-reconstruction_8hpp.html" title="Gives an implementation of attitude estimation for IMU reconstruction with or without given input...." alt="" coords="30,351,238,430"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="137,311,137,351,131,351,131,311"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="135,308,137,351,131,350,133,313"/>
 <area shape="rect" id="Node000007" href="$imu-multiplicative-attitude-reconstruction_8hpp_source.html" title=" " alt="" coords="607,351,816,430"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="714,319,714,351,709,351,709,319"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="713,317,714,352,709,349,710,321"/>
 <area shape="rect" id="Node000012" href="$model-base-ekf-flex-estimator-imu_8hpp.html" title="Declares the class of the estimation of the flexibility using an extended Kalman filter and a fixed c..." alt="" coords="1641,351,1846,430"/>
-<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="1746,319,1746,351,1741,351,1741,319"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="1745,317,1745,353,1741,349,1742,321"/>
 <area shape="rect" id="Node000013" href="$offline-model-base-flex-estimation_8hpp_source.html" title=" " alt="" coords="1639,478,1848,557"/>
-<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="1746,446,1746,477,1741,477,1741,446"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="1745,444,1745,479,1741,476,1741,448"/>
 <area shape="rect" id="Node000015" href="$fixed-contact-ekf-flex-estimator-imu_8hpp.html" title="Declares the class of the estimation of the flexibility using an extended Kalman filter and a fixed c..." alt="" coords="1880,351,2090,430"/>
-<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="1987,319,1987,351,1982,351,1982,319"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="1986,317,1987,353,1983,349,1983,321"/>
 <area shape="rect" id="Node000016" href="$offline-ekf-flexibility-estimation_8hpp.html" title="Gives an implementation of flexibility estimation for IMU reconstruction with or without given input ..." alt="" coords="1880,478,2089,557"/>
-<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="1987,446,1987,477,1982,477,1982,446"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="1987,444,1987,479,1983,476,1983,448"/>
 </map>

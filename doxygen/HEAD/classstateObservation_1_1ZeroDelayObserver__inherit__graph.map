@@ -1,17 +1,17 @@
 <map id="stateObservation::ZeroDelayObserver" name="stateObservation::ZeroDelayObserver">
 <area shape="rect" id="Node000001" title="Defines the base class of online zero delay observers. Zero delay observers are the classical state o..." alt="" coords="286,139,495,183"/>
 <area shape="rect" id="Node000003" href="$classstateObservation_1_1KalmanFilterBase.html" title="It mostly implements the equations of Kalman filtering It is suitablle by derivation to be used incas..." alt="" coords="571,75,762,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="503,132,570,117,571,122,505,137"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="504,132,568,120,573,119,505,137"/>
 <area shape="rect" id="Node000006" href="$classstateObservation_1_1TiltEstimator.html" title="Description is pending." alt="" coords="554,147,779,175"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="511,158,553,158,553,164,511,164"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="511,158,556,161,551,161,511,164"/>
 <area shape="rect" id="Node000008" href="$classstateObservation_1_1WaikoHumanoid.html" title=" " alt="" coords="543,199,790,227"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="511,181,590,196,589,201,510,186"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="510,181,592,199,587,198,510,186"/>
 <area shape="rect" id="Node000002" href="$classstateObservation_1_1ObserverBase.html" title="The base class for observers. The observer is destinated to any dynamical system with a vector state ..." alt="" coords="5,147,238,175"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="253,158,285,158,285,164,253,164"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="253,158,288,161,283,161,254,164"/>
 <area shape="rect" id="Node000004" href="$classstateObservation_1_1ExtendedKalmanFilter.html" title=" " alt="" coords="850,5,1052,50"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="775,68,856,48,857,53,777,73"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="775,68,854,51,859,50,777,73"/>
 <area shape="rect" id="Node000005" href="$classstateObservation_1_1LinearKalmanFilter.html" title="The class of a Linear Kalman filter." alt="" coords="860,75,1042,119"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="778,94,860,94,860,100,778,100"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="778,94,863,97,857,97,778,100"/>
 <area shape="rect" id="Node000007" href="$classstateObservation_1_1TiltEstimatorHumanoid.html" title="Version of the Tilt Estimator for humanoid robots." alt="" coords="838,144,1064,189"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="795,161,838,162,838,167,795,166"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="795,161,841,164,835,164,795,166"/>
 </map>
