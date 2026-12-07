@@ -62,6 +62,6 @@ doxygen_add_docs(doc ${PROJECT_SOURCE_DIR}/doc ${PROJECT_SOURCE_DIR}/include ALL
 if(INSTALL_DOCUMENTATION)
   install(
     DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/html/
-    DESTINATION ${CMAKE_INSTALL_PREFIX}/share/doc/state-observation/doxygen-html
+    DESTINATION ${CMAKE_INSTALL_DOCDIR}/share/doc/state-observation/doxygen-html
     COMPONENT doc)
 endif()

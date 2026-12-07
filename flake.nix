@@ -7,6 +7,17 @@
     inputs:
     inputs.mc-rtc-nix.lib.mkFlakoboros inputs (
       { lib, ... }:
+      let
+        cppStandards = [
+          "17"
+          "20"
+        ];
+        mkCppOverlay = std: _final: prev: {
+          state-observation = prev.state-observation.overrideAttrs {
+            cmakeFlags = prev.state-observation.cmakeFlags ++ [ "-DCMAKE_CXX_STANDARD=${std}" ];
+          };
+        };
+      in
       {
         overrideAttrs.state-observation =
           { drv-prev, pkgs-final, ... }:
@@ -32,6 +43,7 @@
             env.FONTCONFIG_FILE = "${pkgs-final.fontconfig.out}/etc/fonts/fonts.conf";
             doCheck = true;
           };
+        extends = lib.foldl' (acc: std: acc // { "cpp${std}" = mkCppOverlay std; }) { } cppStandards;
       }
     );
 }
