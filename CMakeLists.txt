@@ -30,6 +30,11 @@ project(
   HOMEPAGE_URL "https://github.com/jrl-umi3218/state-observation"
   LANGUAGES CXX)
 
+if(NOT DEFINED CMAKE_CXX_VERSION)
+  set(CMAKE_CXX_VERSION 17)
+endif()
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
 jrl_configure_defaults()
 
 set(CMAKE_CXX_VISIBILITY_PRESET hidden)
